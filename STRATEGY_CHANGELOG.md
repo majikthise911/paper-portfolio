@@ -5,6 +5,18 @@ Trade fills stay in `state/ledger.jsonl`. This file is the human-readable histor
 
 Format per entry: date (America/New_York), what changed, why, Jordan approval note, effective when.
 
+## 2026-11-30 (midday), Value + quality: new screen, live satellite replaces MR satellite, new shadow
+
+- **Sleeve:** Momentum equity (rule_version 5). Momentum core (70%) untouched; next monthly rebalance 12/07.
+- **Trigger:** Jordan 11/30 shared the @InTheAssembly "Best vs worst value" chart (485 S&P 500 names ranked on 4 valuation and 3 profitability measures) and said "if you think it's worth it then do it."
+- **New screen:** `scripts/value_quality_screen.py` ranks today's S&P 500 (Wikipedia list) on earnings yield, sales/price, book/price, EBITDA/market cap, net margin, EBITDA margin and ROE (yfinance TTM), percentile ranks averaged within each group, combined = mean of the two. Output `reports/value_quality_screen.json` (502 of 503 ranked). Top 20 lines up with the chart's top-left cluster (APA, FIS, EIX, CF, EOG, FSLR, OXY, MU, NEM, ALL, EQT, TROW...).
+- **Backtest (`reports/value_quality_backtest_2026-11-30.json`):** rough point-in-time, quarterly, 10 bps, 2023-04-03 to 2026-11-27, annual statements with a 90-day lag, market cap from split-adjusted price x today's share count. Top-20 CAGR 21.05% (max DD -17.51%, vol 17.5%) vs SPY 18.58% (-18.76%, 15.3%), live-like momentum 13.80% (-21.12%, 15.7%), and an equal-weight book of the same current constituents 20.59% (-17.84%, 14.3%). Last 2y: 20.51% vs SPY 11.60%, momentum 3.62%, EW universe 15.05%. Last 1y: 27.61% vs 9.13%, -4.57%, 20.23%. Lost to SPY and EW in 2023 (6.1% vs 17.0%). Biases: universe is today's members (survivorship; the EW-universe control nets most of it, and against it the edge is only +0.5 pt CAGR over the full window, +5 to +7 pts over the last 1 to 2 years); annual data is staler than TTM; yfinance restatements. Today's-top-20 held over trailing windows (look-ahead, bound only): 1y +33.2%, 3y +112.9%.
+- **Decision:** beats SPY and momentum clearly on the rough point-in-time test, so it gets money, but only satellite money because most of the edge over SPY is shared with plain equal weight. The MR satellite (-2.6% on cost since 11/02, judge was 12/07) is retired a week early on capital-allocation grounds, since the satellite budget is capped at 10% and the momentum sleeve had only about $3.7k above its 20% cash floor. Free cash alone could not fund 15 names.
+- **Trades 12:58 ET (yfinance 1m):** sold GLD, EEM, IWM, AVGO, GOOGL, QQQ, NVDA, JPM (all MR, realized $-283.15). Bought 15 VQ names at ~$658 each (9.83% of NAV), tagged book=vq_satellite. Post-trade cash 22.08%, max name 10.86%, max sector 22.77%, AAPL+MSFT+NVDA 18.65%, energy total 13.41% (XLE plus 5 VQ energy names). Details `reports/rebalance_vq_2026-11-30.json`.
+- **New shadow:** `state/shadow_value_quality.json`, top 20 at 4% each (80% invested), started 12:59 ET from live equity NAV $99,202.18. Marked daily by `scripts/mark.py` and on every `scripts/dashboard.py` run (one row per date), shown on the scoreboard as kind `value_quality`.
+- **Jordan approval:** Standing order 2026-10-05 plus 11/30 chat.
+- **How we judge:** Checkpoint 12/14, judge 12/28. Satellite: kill if its return on cost trails the momentum core by >3 pts since 11/30 or it is down >8% on cost. Shadow: promote toward a 30-40% core slice at the 2027-01-04 rebalance if it leads live equity by >2 pts with no more than 1 pt extra drawdown; kill if it trails by >2 pts. Quarterly rebalance otherwise, next 2027-03-01.
+
 ## 2026-11-23, Weekly pass: RS alt filter dropped, new SPY-core equity shadow
 
 - **Sleeve:** all (live rules unchanged: equity momentum v4 monthly + MR satellite, crypto v2, Active v9)

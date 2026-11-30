@@ -65,9 +65,9 @@
     "jordan_may_override": true,
     "standing_order": "2026-10-05 chat: Jordan authorized Paper to decide trade and rule changes from research, book what seems best, and update afterward. Jordan can still override."
   },
-  "rule_version": 4,
+  "rule_version": 5,
   "mr_satellite": {
-    "enabled": true,
+    "enabled": false,
     "adopted": "2026-11-02",
     "target_pct_of_nav": 0.1,
     "n": 8,
@@ -77,6 +77,26 @@
     "drift_band": 0.25,
     "book_tag": "mr_satellite",
     "script": "scripts/mr_satellite.py",
-    "momentum_target_pct_of_nav": 0.7
+    "momentum_target_pct_of_nav": 0.7,
+    "retired": "2026-11-30",
+    "retired_note": "Retired 11/30 midday to free the 10% satellite budget for the value + quality satellite. -2.6% on cost at retirement; all 8 names sold (realized $-283.15 on the sale). Do not run scripts/mr_satellite.py."
+  },
+  "vq_satellite": {
+    "enabled": true,
+    "adopted": "2026-11-30",
+    "target_pct_of_nav": 0.1,
+    "n": 15,
+    "select": "top 15 by combined rank in reports/value_quality_screen.json (scripts/value_quality_screen.py: 4 valuation + 3 profitability percentile ranks, S&P 500, TTM), excluding momentum holdings",
+    "weighting": "equal, whole shares rounded to nearest",
+    "cadence": "quarterly, first Monday of Mar/Jun/Sep/Dec after 09:30 ET (next 2027-03-01); hard caps enforced any week",
+    "book_tag": "vq_satellite",
+    "booking": "reports/book_vq_2026-11-30.py",
+    "momentum_target_pct_of_nav": 0.7,
+    "review": {
+      "checkpoint": "2026-12-14",
+      "judge": "2026-12-28",
+      "kill_if": "satellite return on cost trails the momentum core by more than 3 pts since 11/30, or is down more than 8% on cost",
+      "source": "reports/value_quality_backtest_2026-11-30.json"
+    }
   }
 }

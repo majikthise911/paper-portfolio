@@ -179,6 +179,14 @@ def main():
     print(f"wrote {report_path}")
     print(f"updated {PORTFOLIO}")
 
+    # Value + quality shadow (2026-11-30): daily mark, never fatal.
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from value_quality_shadow import mark as vq_mark
+        vq_mark()
+    except Exception as e:  # pragma: no cover
+        print(f"WARN: value_quality shadow mark failed: {e}", file=sys.stderr)
+
 
 if __name__ == "__main__":
     main()

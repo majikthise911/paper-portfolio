@@ -37,9 +37,10 @@
       "control": "Momentum book inside the same sleeve",
       "started": "2026-11-02",
       "decide": "2026-12-07",
-      "status": "live",
-      "result_text": "11/30: bottom 8 unchanged (IWM, QQQ, JPM, EEM, AVGO, GLD, GOOGL, NVDA), all inside the 25% band, no fills. Satellite 8.1% of equity NAV. P&L since 11/02 -2.58% of cost (unrealized $-369.33, realized $151.51). 1y backtest weekly mean reversion +18.33% (DD -10.45%) vs SPY +9.06%, but 3m -3.99%. Decide 12/07.",
-      "rule": "Keep if satellite return since 11/02 beats the momentum book with no more than 1 pt extra sleeve drawdown; kill if it trails momentum by more than 2 pts."
+      "status": "killed",
+      "result_text": "KILLED 11/30 midday (a week before its 12/07 judge, on capital-allocation grounds, not its own rule): -2.6% on cost since 11/02 with the bottom-8 unchanged, and the 10% satellite budget has a better use. All 8 names sold 12:58 ET, realized $-283.15 on the sale (lifetime about $-131.64 with the $151.51 realized earlier). Budget moved to the value + quality satellite.",
+      "rule": "Keep if satellite return since 11/02 beats the momentum book with no more than 1 pt extra sleeve drawdown; kill if it trails momentum by more than 2 pts.",
+      "decided": "2026-11-30"
     },
     {
       "id": "weekly_shadow_book",
@@ -130,6 +131,31 @@
       "status": "shadow",
       "rule": "Promote over the plain trend gate if it leads it by >1 pt with no more than 1 pt extra Monday drawdown; kill if it trails the plain gate by >1 pt or the Kronos BTC label is missing on 2 Mondays.",
       "result_text": "Started 11/30 09:32 ET from live v2 NAV $18,468.86: BTC 50% at $59,290.79, 50% cash. Today BTC is 17.1% below its 200d SMA and Kronos BTC paths are all up (agree 1.00, median +8.4% over 10 days)."
+    },
+    {
+      "id": "vq_satellite",
+      "name": "Value + quality satellite (live, 10% of momentum equity)",
+      "sleeve": "Momentum equity",
+      "hypothesis": "Top 15 S&P 500 names by combined valuation + profitability rank, equal weight, beat the momentum core and the retired MR satellite.",
+      "control": "Momentum core (book=momentum) in the same sleeve",
+      "started": "2026-11-30",
+      "decide": "2026-12-28",
+      "status": "live",
+      "rule": "Checkpoint 12/14. Kill at or after 12/28 if satellite return on cost trails the momentum core by more than 3 pts since 11/30, or if it is down more than 8% on cost at any mark.",
+      "result_text": "Funded 11/30 12:58 ET: sold the 8 MR names, bought 15 names (~$658 each, 9.83% of NAV), cash 22.08%. Backtest (rough point-in-time, annual data, survivorship-biased): top-20 CAGR 21.05% vs SPY 18.58%, momentum 13.80%, equal-weight current constituents 20.59% since 2023-04."
+    },
+    {
+      "id": "equity_value_quality_shadow",
+      "name": "Value + quality top-20 at 80% invested (equity shadow)",
+      "sleeve": "Momentum equity",
+      "hypothesis": "A full-sleeve value + quality book (top 20 at 4% each, 20% cash, quarterly) beats the live momentum equity sleeve.",
+      "control": "Live momentum equity sleeve (70% momentum + 10% vq satellite)",
+      "started": "2026-11-30",
+      "decide": "2026-12-28",
+      "status": "shadow",
+      "live": "value_quality",
+      "rule": "Checkpoint 12/14, judge 12/28. Promote (raise VQ toward a 30-40% core slice at the 2027-01-04 rebalance) if it leads live equity by >2 pts with no more than 1 pt extra drawdown; kill if it trails by >2 pts.",
+      "result_text": "Started 11/30 12:59 ET from live equity NAV $99,202.18. Marked daily by scripts/mark.py and on every dashboard run."
     }
   ],
   "history": [
@@ -192,6 +218,12 @@
       "name": "Mean-reversion satellite",
       "outcome": "promoted to live",
       "note": "Still led all methods; funded at 10% per the trial rule."
+    },
+    {
+      "date": "2026-11-30",
+      "name": "Mean-reversion satellite",
+      "outcome": "killed",
+      "note": "Replaced by the value + quality satellite (-2.6% on cost)."
     }
   ]
 }
