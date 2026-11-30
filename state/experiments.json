@@ -38,7 +38,7 @@
       "started": "2026-11-02",
       "decide": "2026-12-07",
       "status": "live",
-      "result_text": "11/23: bottom 8 now JPM, IWM, QQQ, AVGO, EEM, GOOGL, GLD, NVDA. Sold 7 XLI (out of bottom 8, realized -$55.28), bought 3 JPM @ $318.22. Satellite 8.3% of equity NAV. Decide 12/07.",
+      "result_text": "11/30: bottom 8 unchanged (IWM, QQQ, JPM, EEM, AVGO, GLD, GOOGL, NVDA), all inside the 25% band, no fills. Satellite 8.1% of equity NAV. P&L since 11/02 -2.58% of cost (unrealized $-369.33, realized $151.51). 1y backtest weekly mean reversion +18.33% (DD -10.45%) vs SPY +9.06%, but 3m -3.99%. Decide 12/07.",
       "rule": "Keep if satellite return since 11/02 beats the momentum book with no more than 1 pt extra sleeve drawdown; kill if it trails momentum by more than 2 pts."
     },
     {
@@ -52,7 +52,7 @@
       "status": "running",
       "rule": "Revert to weekly if live trails the shadow by more than 1.5 pts or adds more than 1 pt drawdown over the 4 monthly rebalances 11/02 to 02/01. First judge 11/02.",
       "live": "weekly_shadow",
-      "result_text": "11/23 (09:33 ET): live monthly -4.66% vs weekly shadow -4.29% since 10/19 (gap -0.37 pts, inside 1.5). Like-for-like Monday drawdown fixed: live -4.66% vs shadow -4.29% (0.37 pts more, inside 1). Shadow sold XLE (rank >10), bought TLT. Judge 12/07."
+      "result_text": "11/30 (09:33 ET): live monthly -2.79% vs weekly shadow -2.25% since 10/19 (gap -0.54 pts, inside 1.5). Monday drawdown live -4.66% vs shadow -4.29% (0.37 pts, inside 1). Shadow sold MSFT (rank 15), bought XLU. 1y backtest: monthly top-8 -11.57% vs weekly buffered -3.00%. Judge 12/07."
     },
     {
       "id": "active_rotation_funding",
@@ -62,9 +62,10 @@
       "control": "Active v8 behavior (entries skipped below $1,000)",
       "started": "2026-11-02",
       "decide": "2026-11-30",
-      "status": "running",
+      "status": "won",
       "rule": "Kill if rotations lose money on net over 4 weeks and Active falls behind the 50/50 baseline.",
-      "result_text": "11/23: still 2 rotations (AMZN to XLRE 11/10, XLB to XLU 11/13), none since. Rotation sells realized +$770.89, but the bought legs gave back: XLRE closed 11/19 at -$512.68, XLU about -$326 unrealized, so the pairs net about -$68. Active household still about +$13.9k vs the 50/50 baseline, so the kill rule (net loss AND behind baseline) is not met. Decide 11/30."
+      "result_text": "DECIDED 11/30: KEEP v9. Two rotations in 4 weeks (AMZN to XLRE 11/10, XLB to XLU 11/13). Rotation sells realized +$770.89; bought legs: XLRE closed 11/19 at -$512.68, XLU open at about -$29, so the pairs net about +$229. Active equity -1.64% vs SPY -5.14% since start (Friday close) and Active household about $13.3k ahead of the 50/50 baseline. Kill rule (net loss AND behind baseline) not met on either leg. Rotation stays live as part of Active rules.",
+      "decided": "2026-11-30"
     },
     {
       "id": "crypto_kronos_regime",
@@ -75,7 +76,7 @@
       "started": "2026-11-02",
       "decide": "2026-12-07",
       "status": "shadow",
-      "result_text": "11/23: Marvin offline, no regime log; shadow marked at prior 80% BTC, not resized (third straight Monday). Shadow -14.59% vs live v2 -14.35% since 11/02 (gap -0.25 pts). Last readable labels (11/09) were all choppy or trending down. Decide 12/07; if the log is still unreadable then, judge on what exists or extend.",
+      "result_text": "11/30: Kronos cron on Marvin has written nothing since 11/09; ran it by hand at 08:53 ET. BTC, ETH, SOL, AVAX tight and up; LINK choppy down, so LINK's slot moves to BTC. Shadow resized to 65% BTC / 35% cash. Shadow -19.16% vs live v2 -17.79% since 11/02 (gap -1.37 pts, past the -1 pt kill line). Decide 12/07; kill then unless the gap is back inside -1 pt.",
       "rule": "Promote if it leads v2 by more than 1.5 pts with no more than 2 pts extra drawdown; kill if it trails by more than 1 pt or the regime label never changes.",
       "live": "kronos"
     },
@@ -90,7 +91,7 @@
       "status": "shadow",
       "rule": "Promote to a live satellite or core replacement study if it leads the live equity sleeve by >2 pts with no more than 1.5 pts extra drawdown; kill if it trails by >2 pts.",
       "live": "eq_weight_80",
-      "result_text": "11/23: shadow -3.28% vs live equity -2.87% since 11/09 (gap -0.41 pts). Decide 12/07."
+      "result_text": "11/30: shadow -1.87% vs live equity -0.97% since 11/09 (gap -0.9 pts). Decide 12/07."
     },
     {
       "id": "crypto_btc_trend_gate",
@@ -103,7 +104,7 @@
       "status": "shadow",
       "live": "trend_gate",
       "rule": "Promote if it leads v2 by more than 1.5 pts with no more drawdown; kill if it trails by more than 1 pt.",
-      "result_text": "11/23: BTC $63,697 is 11.8% below its 200d SMA ($72,245), gate stays on (40% BTC, 60% cash). Shadow -0.32% vs live v2 +0.23% since 11/16 (gap -0.55 pts); pre-open the gap was +2.2 pts before the morning crypto bounce. Decide 12/14."
+      "result_text": "11/30: BTC $59,290.79 is 17.08% below its 200d SMA ($71,499.74); gate stays on (40% BTC, 60% cash). Shadow -3.08% vs live v2 -3.8% since 11/16 (gap +0.72 pts); Monday drawdown -3.08% vs -4.02%. Decide 12/14."
     },
     {
       "id": "equity_spy_core_40",
@@ -116,10 +117,28 @@
       "status": "shadow",
       "live": "spy_core",
       "rule": "Checkpoint 12/07. Promote at the 2027-01-04 first-Monday rebalance if it leads live equity by >1 pt with no more than 1 pt extra Monday drawdown; kill if it trails by >1.5 pts.",
-      "result_text": "Started 11/23 09:33 ET from live equity NAV $97,352.77: SPY 40%, BRK-B, AAPL, XLP, XLV 10% each. Backtest (monthly, 10 bps): 1y +0.59% vs control -1.85%; 2y +11.94% vs +4.86%; 3y +40.60% vs +34.30%; 5y +52.75% vs +47.26%; 3m -7.65% vs -7.32%; 6m -10.39% vs -10.11%. Drawdown about equal, turnover about 40% lower."
+      "result_text": "11/30: shadow 1.72% vs live equity 1.96% since 11/23 (gap -0.24 pts). Checkpoint 12/07, judge 2027-01-04. Started 11/23 from $97,352.77: SPY 40%, BRK-B, AAPL, XLP, XLV 10% each, 20% cash."
+    },
+    {
+      "id": "crypto_gate_kronos",
+      "name": "Trend gate + Kronos BTC override (crypto)",
+      "sleeve": "Momentum crypto",
+      "hypothesis": "Inside the BTC 200d trend gate, lifting BTC from 40% to 50% when Kronos BTC paths are tight and up catches rebounds without giving up the gate's drawdown protection.",
+      "control": "Plain BTC 200d trend gate shadow (and live v2)",
+      "started": "2026-11-30",
+      "decide": "2026-12-28",
+      "status": "shadow",
+      "rule": "Promote over the plain trend gate if it leads it by >1 pt with no more than 1 pt extra Monday drawdown; kill if it trails the plain gate by >1 pt or the Kronos BTC label is missing on 2 Mondays.",
+      "result_text": "Started 11/30 09:32 ET from live v2 NAV $18,468.86: BTC 50% at $59,290.79, 50% cash. Today BTC is 17.1% below its 200d SMA and Kronos BTC paths are all up (agree 1.00, median +8.4% over 10 days)."
     }
   ],
   "history": [
+    {
+      "date": "2026-11-30",
+      "name": "Active equity rotation funding (rule v9)",
+      "outcome": "won",
+      "note": "Kept. Rotation pairs net about +$229 over 4 weeks and Active stays about $13.3k ahead of the 50/50 baseline."
+    },
     {
       "date": "2026-11-23",
       "name": "Relative-strength alt filter",

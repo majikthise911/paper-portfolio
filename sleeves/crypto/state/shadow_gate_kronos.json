@@ -1,0 +1,34 @@
+{
+  "method": "Crypto trend gate plus Kronos BTC override. When BTC is below its 200d SMA, hold 40% BTC and 60% cash (no alts), but raise BTC to 50% when Kronos-small BTC paths are tight (agree >= 65%, |median|/IQR >= 0.5) and the median is up. When BTC is above its 200d SMA, follow live v2 targets. Resized each Monday from the latest regime log. Simulated, never booked.",
+  "start": "2026-11-30",
+  "start_nav": 18468.86,
+  "start_prices": {
+    "BTC-USD": 59290.7891
+  },
+  "targets": {
+    "BTC-USD": 0.5
+  },
+  "shares": {
+    "BTC-USD": 0.155748
+  },
+  "cash": 9234.44,
+  "peak_nav": 18468.86,
+  "gate_state": {
+    "btc_below_sma200": true,
+    "btc_vs_sma200_pct": -17.08,
+    "kronos_btc": "trending up (agree 1.00, snr 2.19, median +8.4% over 10d)"
+  },
+  "history": [
+    {
+      "date": "2026-11-30",
+      "nav": 18468.86,
+      "live_v2_nav": 18468.86,
+      "trend_gate_nav": 18606.95,
+      "targets": {
+        "BTC-USD": 0.5
+      }
+    }
+  ],
+  "judge": "Judge 2026-12-28 (4 Mondays). Promote over the plain trend gate if it leads it by >1 pt with no more than 1 pt extra Monday drawdown; kill if it trails the plain gate by >1 pt or the Kronos BTC label is unavailable on 2 Mondays.",
+  "as_of": "2026-11-30T09:33:41-05:00"
+}

@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-11-30T08:53:13-05:00",
+  "sleeve": "crypto",
+  "rule": "btc_core_plus_momentum_top2 v2",
+  "mode": "propose",
+  "executed": false,
+  "nav": 18443.67,
+  "cash_before": 6745.72,
+  "targets": {
+    "BTC-USD": 0.5,
+    "LINK-USD": 0.15
+  },
+  "satellites": [
+    "LINK-USD"
+  ],
+  "satellite_ranks": {
+    "LINK-USD": -0.413961
+  },
+  "trades": [
+    {
+      "ticker": "BTC-USD",
+      "side": "BUY",
+      "shares": 0.006475,
+      "reason": "new_or_topup",
+      "price": 59210.941406,
+      "dollars": 383.39
+    }
+  ],
+  "holds": [
+    {
+      "ticker": "LINK-USD",
+      "weight": 0.155042,
+      "target": 0.15,
+      "reason": "within_band"
+    }
+  ],
+  "buys_scaled_to_cash_floor": false,
+  "cash_after": 6362.33,
+  "cash_after_pct": 0.34496,
+  "failed_to_price": [],
+  "notes": "Proposal only. Book under the 2026-10-05 standing order at live prices."
+}

@@ -1,67 +1,67 @@
 {
-  "as_of": "2026-11-23T09:33:07-05:00",
+  "as_of": "2026-11-30T09:32:33-05:00",
   "method": "Crypto v2 plus Kronos-small regime filter: each day Kronos-small samples 100 paths per coin for the next 10 days. An alt keeps its 15% slot only if its paths are tight (>=65% agree with the median direction and |median|/IQR >= 0.5) and the median is up; otherwise the slot goes to BTC. Shadow re-sized each Monday from the latest regime log, never booked.",
   "start_nav": 22464.91,
-  "cash": 4350.39,
+  "cash": 6356.14,
   "shares": {
-    "BTC-USD": 0.232919
+    "BTC-USD": 0.19909
   },
   "peak_nav": 22464.91,
-  "regime_log": "/Volumes/Marvin SSD/Projects/kronos/regime_log/2026-11-09.json",
+  "regime_log": "/Volumes/Marvin SSD/Projects/kronos/regime_log/2026-11-30.json",
   "regime_today": {
     "BTC-USD": {
-      "last_close": 74593.6172,
-      "median_ret": -0.034,
-      "iqr": 0.0674,
-      "p10": -0.107,
-      "p90": 0.0136,
-      "agree": 0.85,
-      "snr": 0.504,
+      "last_close": 59191.2305,
+      "median_ret": 0.0842,
+      "iqr": 0.0384,
+      "p10": 0.0451,
+      "p90": 0.1354,
+      "agree": 1.0,
+      "snr": 2.191,
       "regime": "trending",
-      "up": false
+      "up": true
     },
     "ETH-USD": {
-      "last_close": 2121.8601,
-      "median_ret": -0.0283,
-      "iqr": 0.0784,
-      "p10": -0.0983,
-      "p90": 0.0439,
-      "agree": 0.64,
-      "snr": 0.361,
-      "regime": "choppy",
-      "up": false
+      "last_close": 1642.95,
+      "median_ret": 0.1328,
+      "iqr": 0.067,
+      "p10": 0.0614,
+      "p90": 0.1933,
+      "agree": 1.0,
+      "snr": 1.982,
+      "regime": "trending",
+      "up": true
     },
     "SOL-USD": {
-      "last_close": 86.47,
-      "median_ret": 0.0027,
-      "iqr": 0.0781,
-      "p10": -0.0805,
-      "p90": 0.0739,
-      "agree": 0.53,
-      "snr": 0.035,
-      "regime": "choppy",
+      "last_close": 70.61,
+      "median_ret": 0.0901,
+      "iqr": 0.0741,
+      "p10": 0.0296,
+      "p90": 0.1698,
+      "agree": 0.96,
+      "snr": 1.216,
+      "regime": "trending",
       "up": true
     },
     "AVAX-USD": {
-      "last_close": 8.637,
-      "median_ret": -0.0307,
-      "iqr": 0.0818,
-      "p10": -0.1302,
-      "p90": 0.0378,
-      "agree": 0.73,
-      "snr": 0.375,
-      "regime": "choppy",
-      "up": false
+      "last_close": 6.355,
+      "median_ret": 0.1008,
+      "iqr": 0.0845,
+      "p10": 0.0317,
+      "p90": 0.1837,
+      "agree": 0.95,
+      "snr": 1.193,
+      "regime": "trending",
+      "up": true
     },
     "LINK-USD": {
-      "last_close": 10.628,
-      "median_ret": -0.0755,
-      "iqr": 0.0914,
-      "p10": -0.1393,
-      "p90": 0.0335,
-      "agree": 0.78,
-      "snr": 0.827,
-      "regime": "trending",
+      "last_close": 9.033,
+      "median_ret": -0.0449,
+      "iqr": 0.0907,
+      "p10": -0.1264,
+      "p90": 0.0286,
+      "agree": 0.77,
+      "snr": 0.496,
+      "regime": "choppy",
       "up": false
     }
   },
@@ -100,6 +100,22 @@
       "nav": 19186.69,
       "live_v2_nav": 19242.26,
       "note": "Marvin offline; no regime log. Marked at prior targets, not resized."
+    },
+    {
+      "date": "2026-11-30",
+      "nav": 18160.34,
+      "live_v2_nav": 18468.86,
+      "targets": {
+        "BTC-USD": 0.65
+      },
+      "regime": {
+        "BTC-USD": "trending up",
+        "ETH-USD": "trending up",
+        "SOL-USD": "trending up",
+        "AVAX-USD": "trending up",
+        "LINK-USD": "choppy down"
+      },
+      "note": "Regime log from a manual Kronos run on Marvin; daily cron has written nothing since 11/09."
     }
   ],
   "judge": "Judge 2026-12-07 (5 Mondays). Promote if shadow leads live v2 by >1.5 pts with no more than 2 pts extra drawdown; kill if it trails by >1 pt or the regime label never changes.",

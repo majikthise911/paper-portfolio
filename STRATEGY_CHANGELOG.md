@@ -244,3 +244,12 @@ Format per entry: date (America/New_York), what changed, why, Jordan approval no
 
 **How to judge:** Crypto v2 is closed (won). RS filter decides 11/23. Weekly-vs-monthly, MR satellite, Kronos, and the new equal-weight shadow decide 12/07. Active v9 decides 11/30.
 
+
+
+## 2026-11-30: Weekly pass (Active v9 kept; Kronos re-run; gate + Kronos shadow)
+
+**Observation:** Active v9 rotation funding hit its judge date. Two rotations in four weeks (AMZN to XLRE, XLB to XLU). Rotation sells realized +$770.89, the bought legs gave back about $542, so the pairs net about +$229. Active equity is -1.74% vs SPY -4.62% since its start, and Active household is $13,059 ahead of the 50/50 baseline. The Kronos cron on Marvin has written no regime log since 11/09; a manual run at 08:53 ET worked (BTC, ETH, SOL, AVAX tight and up; LINK choppy down). BTC is 17.1% below its 200d SMA.
+
+**Logic:** v9 kill rule (net loss AND behind baseline) is not met on either leg, so v9 stays as a permanent Active rule. Crypto v2 weekly rebalance booked under the 10/05 standing order: BUY 0.006478 BTC @ $59,290.79 ($384.09) to restore the 50% core; LINK held in band; ETH, SOL, AVAX still fail the 252d filter so the second alt slot stays cash. MR satellite: bottom 8 unchanged and all inside the 25% band, no fills. Momentum equity mark-only (rule v4, next rebalance 12/07). Kronos shadow resized from the new log (65% BTC, 35% cash). New shadow started: BTC trend gate plus Kronos BTC override (50% BTC instead of 40% when Kronos BTC paths are tight and up).
+
+**How to judge:** Gate + Kronos shadow judged 2026-12-28 against the plain trend gate (promote if it leads by >1 pt with no more than 1 pt extra drawdown; kill if it trails by >1 pt or the Kronos label is missing on 2 Mondays). Weekly shadow, MR satellite, equal-weight 80%, and Kronos judge 12/07. Trend gate 12/14. SPY core checkpoint 12/07, judge 2027-01-04.

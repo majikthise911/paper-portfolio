@@ -1,0 +1,175 @@
+{
+ "equity_1y": {
+  "start": "2025-11-25",
+  "end": "2026-11-27",
+  "results": [
+   {
+    "method": "weekly_mom_top8",
+    "total_ret": -5.87,
+    "max_dd": -14.68,
+    "turnover_x": 9.45,
+    "cost_drag_10bps": 1.89
+   },
+   {
+    "method": "weekly_mom_top8_buffer10",
+    "total_ret": -3.0,
+    "max_dd": -13.16,
+    "turnover_x": 6.4,
+    "cost_drag_10bps": 1.28
+   },
+   {
+    "method": "monthly_mom_top8",
+    "total_ret": -11.57,
+    "max_dd": -21.5,
+    "turnover_x": 4.78,
+    "cost_drag_10bps": 0.96
+   },
+   {
+    "method": "weekly_meanrev_bottom8",
+    "total_ret": 18.33,
+    "max_dd": -10.45,
+    "turnover_x": 10.94,
+    "cost_drag_10bps": 2.19
+   },
+   {
+    "method": "equal_weight_universe_80pct_monthly",
+    "total_ret": 7.28,
+    "max_dd": -7.06,
+    "turnover_x": 0.63,
+    "cost_drag_10bps": 0.13
+   },
+   {
+    "method": "SPY_buy_hold_100pct",
+    "total_ret": 9.06,
+    "max_dd": -11.46,
+    "turnover_x": 0,
+    "cost_drag_10bps": 0.0
+   },
+   {
+    "method": "SPY_buy_hold_80pct_approx",
+    "total_ret": 7.25
+   }
+  ]
+ },
+ "equity_3m": {
+  "start": "2026-08-28",
+  "results": [
+   {
+    "method": "weekly_mom_top8",
+    "total_ret": -3.58,
+    "max_dd": -8.48,
+    "turnover_x": 2.76,
+    "cost_drag_10bps": 0.55
+   },
+   {
+    "method": "weekly_mom_top8_buffer10",
+    "total_ret": -3.44,
+    "max_dd": -8.49,
+    "turnover_x": 1.89,
+    "cost_drag_10bps": 0.38
+   },
+   {
+    "method": "monthly_mom_top8",
+    "total_ret": -8.68,
+    "max_dd": -14.33,
+    "turnover_x": 1.71,
+    "cost_drag_10bps": 0.34
+   },
+   {
+    "method": "weekly_meanrev_bottom8",
+    "total_ret": -3.99,
+    "max_dd": -10.77,
+    "turnover_x": 2.6,
+    "cost_drag_10bps": 0.52
+   },
+   {
+    "method": "SPY_buy_hold_100pct",
+    "total_ret": -5.1,
+    "max_dd": -11.46,
+    "turnover_x": 0,
+    "cost_drag_10bps": 0.0
+   }
+  ]
+ },
+ "crypto_1y": {
+  "start": "2025-11-30",
+  "end": "2026-11-30",
+  "results": [
+   {
+    "method": "weekly_mom_top4",
+    "total_ret": -47.56,
+    "max_dd": -52.69,
+    "turnover_x": 6.74,
+    "cost_drag_10bps": 1.35
+   },
+   {
+    "method": "weekly_mom_top4_buffer",
+    "total_ret": -45.33,
+    "max_dd": -50.67,
+    "turnover_x": 5.57,
+    "cost_drag_10bps": 1.11
+   },
+   {
+    "method": "monthly_mom_top4",
+    "total_ret": -45.54,
+    "max_dd": -50.16,
+    "turnover_x": 2.46,
+    "cost_drag_10bps": 0.49
+   },
+   {
+    "method": "weekly_mom_top2",
+    "total_ret": -48.04,
+    "max_dd": -52.81,
+    "turnover_x": 6.59,
+    "cost_drag_10bps": 1.32
+   },
+   {
+    "method": "equal_weight_5_80pct_monthly",
+    "total_ret": -33.01,
+    "max_dd": -42.41,
+    "turnover_x": 0.66,
+    "cost_drag_10bps": 0.13
+   },
+   {
+    "method": "BTC_buy_hold_100pct",
+    "total_ret": -34.59,
+    "max_dd": -39.59,
+    "turnover_x": 0,
+    "cost_drag_10bps": 0.0
+   }
+  ]
+ },
+ "crypto_3m": {
+  "start": "2026-08-31",
+  "results": [
+   {
+    "method": "weekly_mom_top4",
+    "total_ret": -22.87,
+    "max_dd": -33.59,
+    "turnover_x": 2.53,
+    "cost_drag_10bps": 0.51
+   },
+   {
+    "method": "monthly_mom_top4",
+    "total_ret": -24.19,
+    "max_dd": -33.86,
+    "turnover_x": 1.04,
+    "cost_drag_10bps": 0.21
+   },
+   {
+    "method": "BTC_buy_hold_100pct",
+    "total_ret": -24.73,
+    "max_dd": -32.11,
+    "turnover_x": 0,
+    "cost_drag_10bps": 0.0
+   }
+  ]
+ },
+ "spot": {
+  "JPM": 322.9599914550781,
+  "XLV": 184.1999969482422,
+  "QQQ": 650.989990234375,
+  "XLK": 160.14999389648438,
+  "SPY": 728.3200073242188
+ }
+}

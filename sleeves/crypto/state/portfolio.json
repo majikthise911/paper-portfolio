@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-11-30T08:13:13-05:00",
+  "as_of": "2026-11-30T09:33:46-05:00",
   "currency": "USD",
   "sleeve": "crypto",
-  "cash": 6745.72,
+  "cash": 6361.63,
   "positions": {
     "BTC-USD": {
-      "shares": 0.14927,
-      "avg_cost": 81962.2161,
-      "cost_basis": 12234.5,
+      "shares": 0.155748,
+      "avg_cost": 81019.2747,
+      "cost_basis": 12618.59,
       "sector": "layer1",
       "opened_at": "2026-10-12T09:31:47-04:00",
-      "last_price": 59571.011719,
-      "market_value": 8892.16
+      "last_price": 59327.988281,
+      "market_value": 9240.22
     },
     "LINK-USD": {
       "shares": 315.970767,
@@ -19,19 +19,19 @@
       "cost_basis": 2879.76,
       "sector": "oracle",
       "opened_at": "2026-11-16T08:50:35-05:00",
-      "last_price": 9.068,
-      "market_value": 2865.22
+      "last_price": 9.099,
+      "market_value": 2875.02
     }
   },
-  "nav": 18503.11,
+  "nav": 18476.86,
   "starting_capital": 25000.0,
-  "notes": "Rule v2 weekly rebalance 2026-11-23: sold ETH (252d -26.9% fails secondary filter); only LINK passes, so the second alt slot sits in cash. BTC and LINK within band.",
+  "notes": "Rule v2 weekly rebalance 2026-11-30: BTC core topped up to 50%; LINK held in band; only LINK passes the filters, so the second alt slot sits in cash.",
   "peak_nav": 26907.7,
-  "btc_last_close": 59571.0117,
-  "total_pnl": -6496.89,
-  "total_pnl_pct": -25.9876,
-  "drawdown_pct": -31.2349,
-  "last_trade_batch": "crypto_v2_2026-11-23",
+  "btc_last_close": 59327.9883,
+  "total_pnl": -6523.14,
+  "total_pnl_pct": -26.0926,
+  "drawdown_pct": -31.3324,
+  "last_trade_batch": "crypto_v2_2026-11-30",
   "seed_confirmed_usd": 25000.0,
   "universe_confirmed": [
     "BTC-USD",
