@@ -29,17 +29,12 @@ N, INVESTED = 20, 0.80
 
 
 def live_prices(tickers):
-    import yfinance as yf
+    from price_cache import minute_last
     out = {}
     for t in tickers:
-        try:
-            h = yf.Ticker(t).history(period="1d", interval="1m")
-            if h.empty:
-                h = yf.Ticker(t).history(period="5d", interval="1d")
-            if not h.empty:
-                out[t] = round(float(h["Close"].dropna().iloc[-1]), 4)
-        except Exception as e:  # keep going; stale names fall back to last price
-            print(f"WARN vq price {t}: {e}", file=sys.stderr)
+        px = minute_last(t)
+        if px is not None:
+            out[t] = round(float(px), 4)
     return out
 
 

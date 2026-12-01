@@ -23,9 +23,14 @@ Flags:
 from __future__ import annotations
 
 import argparse
+import os
 import subprocess
 import sys
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
+
+TZ = ZoneInfo("America/New_York")
 
 ROOT = Path(__file__).resolve().parents[1]
 ACTIVE_RUN = ROOT / "sleeves" / "active" / "scripts" / "run_active.py"
@@ -43,7 +48,17 @@ def main() -> int:
     ap.add_argument("--skip-active", action="store_true")
     ap.add_argument("--active-dry-run", action="store_true")
     ap.add_argument("--skip-dashboard", action="store_true")
+    ap.add_argument(
+        "--fresh-prices",
+        action="store_true",
+        help="Bypass the last-price cache (also auto-set during 3:00-4:00 PM ET)",
+    )
     args = ap.parse_args()
+
+    # Booking and the 3:23 PM Active evaluation must not reuse cached quotes.
+    from price_cache import in_active_eval_window
+    if args.fresh_prices or in_active_eval_window(datetime.now(TZ)):
+        os.environ["PAPER_FRESH_PRICES"] = "1"
 
     py = sys.executable
     rc = 0

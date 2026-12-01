@@ -8,7 +8,7 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-import yfinance as yf
+from price_cache import last_close
 
 ROOT = Path(__file__).resolve().parents[1]
 SLEEVE = ROOT / "sleeves" / "crypto"
@@ -29,24 +29,6 @@ def save_json(path: Path, data):
         json.dump(data, f, indent=2)
         f.write("\n")
 
-
-def last_close(ticker: str):
-    """Return last available close or None if fetch fails."""
-    try:
-        import math
-        hist = yf.Ticker(ticker).history(period="5d", auto_adjust=True)
-        if hist is None or hist.empty:
-            return None
-        close = hist["Close"].dropna()
-        if close.empty:
-            return None
-        px = float(close.iloc[-1])
-        if math.isnan(px) or math.isinf(px):
-            return None
-        return px
-    except Exception as e:
-        print(f"WARN: failed to price {ticker}: {e}", file=sys.stderr)
-        return None
 
 def main():
     REPORTS.mkdir(parents=True, exist_ok=True)

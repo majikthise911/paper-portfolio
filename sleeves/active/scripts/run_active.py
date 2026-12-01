@@ -62,6 +62,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import os
 import json
 import math
 import sys
@@ -986,7 +987,14 @@ def main() -> int:
         action="store_true",
         help="Equity daily mode: ignore eval window/marker (use with --dry-run for tests)",
     )
+    ap.add_argument(
+        "--fresh-prices",
+        action="store_true",
+        help="Bypass the last-price cache (fills already fetch fresh quotes)",
+    )
     args = ap.parse_args()
+    if args.fresh_prices:
+        os.environ["PAPER_FRESH_PRICES"] = "1"
 
     results = {}
     if args.sleeve in ("equity", "both"):
