@@ -1,89 +1,89 @@
 {
-  "as_of": "2026-12-01T11:29:07-05:00",
+  "as_of": "2026-12-01T15:29:43-05:00",
   "currency": "USD",
   "sleeve": "active_equity",
-  "cash": 19485.42,
+  "cash": 19515.95,
   "positions": {
     "BRK-B": {
       "shares": 27,
       "avg_cost": 541.950012,
       "cost_basis": 14632.65,
-      "last_price": 576.925,
-      "market_value": 15576.97,
+      "last_price": 575.525,
+      "market_value": 15539.18,
       "sector": "financials",
       "opened_at": "2026-10-23T15:30:08.889600-04:00",
-      "unrealized_pnl": 886.4,
+      "unrealized_pnl": 906.53,
       "stop_price": 498.594011,
-      "weight": 0.159508
+      "weight": 0.159538
     },
     "XLP": {
       "shares": 167,
       "avg_cost": 88.25,
       "cost_basis": 14737.75,
-      "last_price": 90.79,
-      "market_value": 15161.93,
+      "last_price": 90.38,
+      "market_value": 15093.46,
       "sector": "consumer_staples",
       "opened_at": "2026-10-23T15:30:08.889600-04:00",
-      "unrealized_pnl": 384.94,
+      "unrealized_pnl": 355.71,
       "stop_price": 81.19,
-      "weight": 0.155434
+      "weight": 0.154962
     },
     "XLU": {
       "shares": 128,
       "avg_cost": 43.955002,
       "cost_basis": 5626.24,
-      "last_price": 43.695,
-      "market_value": 5592.96,
+      "last_price": 43.85,
+      "market_value": 5612.8,
       "sector": "utilities",
       "opened_at": "2026-11-13T15:26:58.811195-05:00",
-      "unrealized_pnl": -88.95,
+      "unrealized_pnl": -13.44,
       "stop_price": 40.438602,
-      "weight": 0.056913
+      "weight": 0.057626
     },
     "AAPL": {
       "shares": 42,
       "avg_cost": 348.859985,
       "cost_basis": 14652.12,
-      "last_price": 350.7,
-      "market_value": 14729.4,
+      "last_price": 350.785,
+      "market_value": 14732.97,
       "sector": "tech",
       "opened_at": "2026-11-19T15:32:43.425464-05:00",
-      "unrealized_pnl": 101.22,
+      "unrealized_pnl": 78.96,
       "stop_price": 320.951186,
-      "weight": 0.151638
-    },
-    "TLT": {
-      "shares": 178,
-      "avg_cost": 81.450104,
-      "cost_basis": 14498.12,
-      "last_price": 79.96,
-      "market_value": 14232.88,
-      "sector": "bonds",
-      "opened_at": "2026-11-20T15:28:27.913742-05:00",
-      "unrealized_pnl": 41.81,
-      "stop_price": 74.934096,
-      "weight": 0.149445
+      "weight": 0.151242
     },
     "XLY": {
       "shares": 105,
       "avg_cost": 117.480003,
       "cost_basis": 12335.4,
-      "last_price": 120.92,
-      "market_value": 12696.6,
+      "last_price": 121.035,
+      "market_value": 12708.68,
       "sector": "consumer_disc",
       "opened_at": "2026-11-23T15:30:28.638724-05:00",
-      "unrealized_pnl": 0.0,
+      "unrealized_pnl": 373.28,
       "stop_price": 108.081603,
-      "weight": 0.126786
+      "weight": 0.130478
+    },
+    "XLC": {
+      "shares": 128,
+      "avg_cost": 110.934998,
+      "cost_basis": 14199.68,
+      "last_price": 110.935,
+      "market_value": 14199.68,
+      "sector": "communication",
+      "opened_at": "2026-12-01T15:29:39.184890-05:00",
+      "unrealized_pnl": 0.0,
+      "stop_price": 102.060198,
+      "weight": 0.145786
     }
   },
-  "nav": 97476.16,
+  "nav": 97402.71,
   "starting_capital": 100000.0,
   "peak_nav": 102937.13,
-  "spy_last_close": 738.6701,
-  "total_pnl": -2523.84,
-  "total_pnl_pct": -2.5238,
-  "drawdown_pct": -5.3052,
-  "last_trade_batch": "active_auto_2026-11-23_153028",
-  "notes": "Active auto-book 2026-11-23T15:30:28.638724-05:00: 1 BUY / 0 SELL under standing order. Strategy equity_daily_ema_trend. Paper only."
+  "spy_last_close": 739.26,
+  "total_pnl": -2597.29,
+  "total_pnl_pct": -2.5973,
+  "drawdown_pct": -5.3765,
+  "last_trade_batch": "active_auto_2026-12-01_152939",
+  "notes": "Active auto-book 2026-12-01T15:29:39.184890-05:00: 1 BUY / 1 SELL under standing order. Strategy equity_daily_ema_trend. Paper only."
 }
