@@ -71,7 +71,7 @@
     "GEN": 130.78861
   },
   "cash": 19840.44,
-  "peak_nav": 99706.52,
+  "peak_nav": 99732.08,
   "history": [
     {
       "date": "2026-11-30",
@@ -90,40 +90,49 @@
       "vq_satellite_value": 9843.22,
       "vq_satellite_ret_on_cost_pct": 0.93,
       "spy_ret_pct": 0.58
+    },
+    {
+      "date": "2026-12-02",
+      "ts": "2026-12-02T08:29:10-05:00",
+      "nav": 99732.08,
+      "live_nav": 99376.84,
+      "vq_satellite_value": 9839.29,
+      "vq_satellite_ret_on_cost_pct": 0.89,
+      "spy_ret_pct": 0.57
     }
   ],
   "screen": "reports/value_quality_screen.json",
   "backtest": "reports/value_quality_backtest_2026-11-30.json",
   "next_rebalance": "2027-03-01",
   "judge": "Checkpoint 2026-12-14, judge 2026-12-28. Promote (raise the live vq_satellite toward a 30-40% core slice at the 2027-01-04 rebalance) if the shadow leads live equity by >2 pts with no more than 1 pt extra drawdown; kill the shadow if it trails live equity by >2 pts.",
-  "as_of": "2026-12-01T15:29:56-05:00",
+  "as_of": "2026-12-02T08:29:10-05:00",
   "last_prices": {
-    "APA": 47.625,
-    "SNDK": 92.69,
-    "FIS": 26.62,
+    "APA": 47.595,
+    "SNDK": 93.84,
+    "FIS": 26.7,
     "EIX": 62.52,
-    "EXE": 87.67,
-    "CF": 120.42,
-    "EOG": 153.245,
-    "FSLR": 155.475,
-    "OXY": 55.93,
-    "MU": 734.805,
-    "NEM": 106.655,
-    "ALL": 262.2051,
-    "EQT": 52.565,
-    "TROW": 104.755,
-    "ECHO": 94.3,
-    "CPT": 97.53,
-    "ACGL": 105.88,
-    "DVN": 44.665,
-    "STZ": 142.22,
-    "GEN": 30.355
+    "EXE": 87.81,
+    "CF": 120.48,
+    "EOG": 152.64,
+    "FSLR": 155.69,
+    "OXY": 55.86,
+    "MU": 732.0,
+    "NEM": 106.09,
+    "ALL": 261.78,
+    "EQT": 52.495,
+    "TROW": 104.81,
+    "ECHO": 93.595,
+    "CPT": 98.07,
+    "ACGL": 105.66,
+    "DVN": 44.49,
+    "STZ": 143.61,
+    "GEN": 30.45
   },
   "latest": {
-    "shadow_ret_pct": 0.51,
-    "live_ret_pct": 0.24,
-    "lead_pts": 0.27,
+    "shadow_ret_pct": 0.53,
+    "live_ret_pct": 0.18,
+    "lead_pts": 0.36,
     "shadow_dd_pct": 0.0,
-    "live_dd_pct": 0.0
+    "live_dd_pct": -0.06
   }
 }
