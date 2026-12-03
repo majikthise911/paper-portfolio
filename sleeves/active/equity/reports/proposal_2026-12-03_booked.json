@@ -1,0 +1,227 @@
+{
+  "signal_mode": "daily",
+  "mark_only": false,
+  "as_of": "2026-12-03T15:27:59.351527-05:00",
+  "mode": "auto_book",
+  "executed": true,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 97106.12,
+  "cash_before": 19515.95,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 2,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "BRK-B",
+      "close": 573.215027,
+      "ema_fast": 575.706675,
+      "ema_slow": 566.123473,
+      "strength": 1.097139,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLU",
+      "close": 44.689999,
+      "ema_fast": 43.902628,
+      "ema_slow": 43.335622,
+      "strength": 0.968389,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLP",
+      "close": 91.644997,
+      "ema_fast": 91.3923,
+      "ema_slow": 90.108208,
+      "strength": 0.906972,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    },
+    {
+      "ticker": "TSLA",
+      "close": 425.200012,
+      "ema_fast": 404.820482,
+      "ema_slow": 390.130957,
+      "strength": 0.812048,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLY",
+      "close": 120.695,
+      "ema_fast": 119.542519,
+      "ema_slow": 117.849621,
+      "strength": 0.675941,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 43.845001,
+      "ema_fast": 43.687435,
+      "ema_slow": 43.454826,
+      "strength": 0.369769,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 108.489998,
+      "ema_fast": 107.656158,
+      "ema_slow": 106.906571,
+      "strength": 0.311792,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLV",
+      "close": 182.25,
+      "ema_fast": 182.806605,
+      "ema_slow": 181.840001,
+      "strength": 0.277271,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLI",
+      "close": 172.550003,
+      "ema_fast": 167.489687,
+      "ema_slow": 166.995075,
+      "strength": 0.143861,
+      "bullish_cross": true,
+      "bearish_cross": false,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLB",
+      "close": 52.125,
+      "ema_fast": 51.427963,
+      "ema_slow": 51.34831,
+      "strength": 0.081604,
+      "bullish_cross": true,
+      "bearish_cross": false,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    },
+    {
+      "ticker": "AMZN",
+      "close": 258.51001,
+      "ema_fast": 257.888886,
+      "ema_slow": 257.245097,
+      "strength": 0.065371,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [
+    {
+      "ticker": "AAPL",
+      "side": "SELL",
+      "shares": 42.0,
+      "price": 345.920013,
+      "dollars": 14528.64,
+      "sector": "tech",
+      "reason": "daily_ema_trend_broken",
+      "signal": "ema_trend_exit",
+      "stop_price": 320.951186,
+      "ema_fast": 351.019998,
+      "ema_slow": 348.121845,
+      "last_bar": "2026-12-03 00:00:00-05:00",
+      "cap_exempt": true,
+      "realized_pnl": -123.48
+    },
+    {
+      "ticker": "XLI",
+      "side": "BUY",
+      "shares": 84.0,
+      "price": 172.550003,
+      "dollars": 14494.2,
+      "sector": "industrials",
+      "reason": "ema_bullish_cross",
+      "signal": "ema_trend_long",
+      "stop_price": 158.746003,
+      "ema_fast": 167.489687,
+      "ema_slow": 166.995075,
+      "strength": 0.143861,
+      "bullish_cross": true,
+      "last_bar": "2026-12-03 00:00:00-05:00"
+    }
+  ],
+  "notes": [
+    "rotation_skip_margin:XLB:0.08_vs_XLY:0.68",
+    "entry_skip_below_min_order:XLB:budget_$129.16<min_$1,000",
+    "rotation_skip_margin:TSLA:0.81_vs_XLY:0.68",
+    "entry_skip_too_small:TSLA",
+    "rotation_skip_margin:XLRE:0.37_vs_XLY:0.68",
+    "entry_skip_below_min_order:XLRE:budget_$129.16<min_$1,000",
+    "rotation_skip_margin:XLV:0.28_vs_XLY:0.68",
+    "entry_skip_too_small:XLV",
+    "rotation_skip_margin:AMZN:0.07_vs_XLY:0.68",
+    "entry_skip_too_small:AMZN"
+  ],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "entries_today_at_book": 0,
+  "entries_today_after": 1,
+  "exits_today_after": 1,
+  "booked_fills": [
+    {
+      "ticker": "AAPL",
+      "side": "SELL",
+      "shares": 42,
+      "price": 345.920013,
+      "dollars": 14528.64,
+      "sector": "tech",
+      "realized_pnl": -123.48,
+      "reason": "daily_ema_trend_broken",
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    },
+    {
+      "ticker": "XLI",
+      "side": "BUY",
+      "shares": 84,
+      "price": 172.550003,
+      "dollars": 14494.2,
+      "sector": "industrials",
+      "reason": "ema_bullish_cross",
+      "stop_price": 158.746003,
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    }
+  ],
+  "nav_after": 97106.12,
+  "cash_after": 19550.39,
+  "summary": {
+    "n_planned": 2,
+    "n_buys": 1,
+    "n_sells": 1,
+    "booked": true,
+    "cash_after": 19550.39,
+    "nav_after": 97106.12
+  }
+}
