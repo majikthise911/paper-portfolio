@@ -1,7 +1,7 @@
 # Active active_equity scan 2026-12-04
 
 - **Strategy:** equity_daily_ema_trend
-- **As of:** 2026-12-04T11:26:20.738620-05:00
+- **As of:** 2026-12-04T15:30:31.192775-05:00
 - **Mode:** auto_book
 - **executed:** false
 - **Session:** US_RTH
@@ -15,7 +15,14 @@
 
 ## Notes
 
-- daily_mode_mark_only:outside_eval_window_15:00-16:00
+- rotation_skip_margin:TSLA:0.80_vs_XLC:0.31
+- entry_skip_too_small:TSLA
+- rotation_skip_margin:XLRE:0.47_vs_XLC:0.31
+- entry_skip_below_min_order:XLRE:budget_$135.20<min_$1,000
+- rotation_skip_margin:XLV:0.34_vs_XLC:0.31
+- entry_skip_too_small:XLV
+- rotation_skip_margin:XLB:0.21_vs_XLC:0.31
+- entry_skip_below_min_order:XLB:budget_$135.20<min_$1,000
 
 ## Governance
 
