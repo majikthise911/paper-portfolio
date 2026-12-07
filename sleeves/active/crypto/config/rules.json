@@ -79,5 +79,25 @@
     },
     "min_cash_pct": 0.2,
     "note": "v7 2026-10-12: 15m crypto scanner disabled in run_active.py. Satellite 4h EMA logic not implemented yet, so satellite stays disabled (sleeve is 60% BTC / 40% cash)."
+  },
+  "btc_accum": {
+    "enabled": true,
+    "adopted": "2026-12-04",
+    "started": "2026-12-07",
+    "judge": "2027-03-01",
+    "target_usd": 11546.28,
+    "tranche_usd": 2886.57,
+    "schedule": [
+      "2026-12-07",
+      "2026-12-14",
+      "2026-12-21",
+      "2026-12-28"
+    ],
+    "extra_tranche": "one extra on the first Monday after any daily BTC-USD close < $40,000",
+    "stop": null,
+    "lot": "positions['BTC-USD'].lots.btc_accum",
+    "floor_choice": "exempt from this sleeve's 20% cash floor (floor math uses NAV excluding the lot); Active equity min_cash_pct lowered by transferred dollars",
+    "book": "sleeves/active/btc_accum/state/book.json",
+    "script": "reports/book_2026-12-07_crypto.py (copy and set TR for later tranches)"
   }
 }

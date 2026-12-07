@@ -1,0 +1,41 @@
+{
+  "ts": "2026-12-07T09:01:13-05:00",
+  "crypto_v2": {
+    "fills": [
+      {
+        "ticker": "BTC-USD",
+        "side": "BUY",
+        "shares": 0.015663,
+        "price": 46646.7188,
+        "dollars": 730.63,
+        "bar": "2026-12-07T09:01:00-05:00"
+      }
+    ],
+    "nav_before": 15991.49,
+    "nav_after": 15991.49,
+    "cash_after": 5631.0,
+    "cash_pct": 35.21
+  },
+  "btc_accum": {
+    "active_equity_nav": 97161.1,
+    "active_crypto_nav": 18301.7,
+    "active_household": 115462.8,
+    "target": 11546.28,
+    "tranche": 2886.57,
+    "fill": {
+      "ticker": "BTC-USD",
+      "side": "BUY",
+      "shares": 0.061882,
+      "price": 46646.7188,
+      "dollars": 2886.59,
+      "bar": "2026-12-07T09:01:00-05:00",
+      "book": "btc_accum",
+      "tranche": "tranche_1"
+    },
+    "ae_cash_after": 16663.8,
+    "ae_nav_after": 94274.51,
+    "ac_nav_after": 21188.29,
+    "floor_before": 0.2,
+    "floor_after": 0.1755
+  }
+}

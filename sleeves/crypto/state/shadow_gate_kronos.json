@@ -9,14 +9,14 @@
     "BTC-USD": 0.5
   },
   "shares": {
-    "BTC-USD": 0.155748
+    "BTC-USD": 0.177737
   },
-  "cash": 9234.44,
+  "cash": 8217.77,
   "peak_nav": 18468.86,
   "gate_state": {
     "btc_below_sma200": true,
-    "btc_vs_sma200_pct": -17.08,
-    "kronos_btc": "trending up (agree 1.00, snr 2.19, median +8.4% over 10d)"
+    "btc_vs_sma200_pct": -34.46,
+    "kronos_btc": "trending up (agree 1.00, snr 5.39, median +33.1% over 10d)"
   },
   "history": [
     {
@@ -27,8 +27,18 @@
       "targets": {
         "BTC-USD": 0.5
       }
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 16435.52,
+      "live_v2_nav": 15991.49,
+      "trend_gate_nav": 16968.11,
+      "targets": {
+        "BTC-USD": 0.5
+      }
     }
   ],
   "judge": "Judge 2026-12-28 (4 Mondays). Promote over the plain trend gate if it leads it by >1 pt with no more than 1 pt extra Monday drawdown; kill if it trails the plain gate by >1 pt or the Kronos BTC label is unavailable on 2 Mondays.",
-  "as_of": "2026-11-30T09:33:41-05:00"
+  "as_of": "2026-12-07T09:33:12-05:00",
+  "status": "killed 2026-12-07"
 }

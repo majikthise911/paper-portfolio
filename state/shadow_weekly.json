@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-11-30T09:32:33-05:00",
+  "as_of": "2026-12-07T09:33:12-05:00",
   "method": "weekly 63d momentum + top-10 rank buffer, simulated each Monday, never booked",
   "start_nav": 102112.88,
-  "cash": 19982.75,
+  "cash": 19816.96,
   "shares": {
     "META": 20,
     "XLV": 52,
@@ -10,8 +10,8 @@
     "TSLA": 23,
     "AAPL": 27,
     "XLP": 58,
-    "TLT": 146,
-    "XLU": 274
+    "XLU": 274,
+    "XLY": 101
   },
   "start_prices": {
     "META": 705.69,
@@ -137,6 +137,29 @@
       ],
       "live_nav": 99263.45,
       "judge_gap_pts": -0.54
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 99005.49,
+      "nav_after": 99005.48,
+      "trades": [
+        [
+          "SELL",
+          "TLT",
+          146,
+          80.46
+        ],
+        [
+          "BUY",
+          "XLY",
+          101,
+          117.95
+        ]
+      ],
+      "live_nav": 97424.11,
+      "judge_gap_pts": -1.55,
+      "note": "Same-timestamp gap (09:32 prices for both books) was -1.44 pts; the saved -1.55 mixes the 09:32 live NAV with 09:34 shadow prices. Judged on -1.44: keep monthly.",
+      "judge_gap_pts_same_ts": -1.44
     }
   ],
   "judge": "Revert monthly if it trails this shadow by >1.5 pts or adds >1 pt drawdown over the 4 monthly rebalances 2026-11-02 to 2027-02-01."

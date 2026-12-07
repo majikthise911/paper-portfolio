@@ -1,0 +1,108 @@
+{
+  "weekly_shadow": {
+    "shadow_nav": 99005.49,
+    "shadow_ret_pct": -3.04,
+    "live_nav_pre": 97424.11,
+    "live_ret_pct": -4.59,
+    "gap_pts": -1.55,
+    "live_monday_dd_pct": -4.66,
+    "shadow_monday_dd_pct": -4.29,
+    "trades": [
+      [
+        "SELL",
+        "TLT",
+        146,
+        80.46
+      ],
+      [
+        "BUY",
+        "XLY",
+        101,
+        117.95
+      ]
+    ]
+  },
+  "btc_daily_closes_since_1204": {
+    "2026-12-04": 45358.29,
+    "2026-12-05": 43018.34,
+    "2026-12-06": 46408.95,
+    "2026-12-07": 46235.43
+  },
+  "kronos": {
+    "shadow_nav": 15561.15,
+    "ret_pct": -30.73,
+    "live_v2_nav": 15991.49,
+    "live_ret_pct": -28.82,
+    "gap_vs_v2_pts": -1.92,
+    "targets_next": {
+      "BTC-USD": 0.5,
+      "LINK-USD": 0.15
+    },
+    "regime": {
+      "BTC-USD": "trending up",
+      "ETH-USD": "trending up",
+      "SOL-USD": "trending up",
+      "AVAX-USD": "trending up",
+      "LINK-USD": "trending up"
+    },
+    "shadow_monday_dd_pct": -30.73,
+    "v2_monday_dd_pct": -28.82
+  },
+  "trend_gate": {
+    "nav": 16968.11,
+    "ret_pct": -11.62,
+    "live_v2_nav": 15991.49,
+    "live_ret_pct": -16.7,
+    "gap_vs_v2_pts": 5.09,
+    "btc": 46235.4297,
+    "sma200": 70545.7,
+    "btc_vs_sma200_pct": -34.46,
+    "targets": {
+      "BTC-USD": 0.4
+    },
+    "shadow_monday_dd_pct": -11.62,
+    "v2_monday_dd_pct": -16.89
+  },
+  "gate_kronos": {
+    "nav": 16435.52,
+    "ret_pct": -11.01,
+    "trend_gate_ret_since_1130_pct": -8.81,
+    "live_v2_ret_pct": -13.41,
+    "targets": {
+      "BTC-USD": 0.5
+    },
+    "kronos_btc": "trending up (agree 1.00, snr 5.39, median +33.1% over 10d)",
+    "shadow_monday_dd_pct": -11.01,
+    "gap_vs_plain_gate_pts": -2.2
+  },
+  "eq_weight_80": {
+    "nav": 97442.23,
+    "ret_pct": -2.78,
+    "live_ret_pct": -2.8,
+    "gap_pts": 0.02,
+    "shadow_monday_dd_pct": -3.32,
+    "live_monday_dd_pct": -3.54
+  },
+  "spy_core": {
+    "nav": 98634.51,
+    "ret_pct": 1.32,
+    "live_ret_pct": 0.07,
+    "gap_pts": 1.24,
+    "targets_next": {
+      "SPY": 0.4,
+      "BRK-B": 0.1,
+      "AAPL": 0.1,
+      "XLP": 0.1,
+      "XLV": 0.1
+    },
+    "shadow_monday_dd_pct": -0.4,
+    "live_monday_dd_pct": -1.85
+  },
+  "vq_satellite": {
+    "value": 9689.85,
+    "cost": 9752.48,
+    "ret_on_cost_pct": -0.64,
+    "momentum_core_ret_since_1130_close_pct": -2.03,
+    "gap_pts": 1.39
+  }
+}

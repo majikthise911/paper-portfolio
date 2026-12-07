@@ -1,0 +1,117 @@
+{
+  "ts": "2026-12-07T09:32:33-05:00",
+  "nav_before": 97424.11,
+  "sells": [
+    "MSFT",
+    "XLE",
+    "XLK"
+  ],
+  "keep": [
+    "META",
+    "AAPL",
+    "XLV",
+    "BRK-B",
+    "TSLA"
+  ],
+  "buys": [
+    "XLP",
+    "XLY",
+    "XLU"
+  ],
+  "buy_scale": 1.0,
+  "fills": [
+    {
+      "ticker": "MSFT",
+      "side": "SELL",
+      "shares": 21,
+      "price": 453.4951,
+      "dollars": 9523.4,
+      "bar": "2026-12-07T09:32:00-05:00",
+      "book": "momentum",
+      "realized_pnl": -845.98
+    },
+    {
+      "ticker": "XLE",
+      "side": "SELL",
+      "shares": 160,
+      "price": 63.26,
+      "dollars": 10121.6,
+      "bar": "2026-12-07T09:32:00-05:00",
+      "book": "momentum",
+      "realized_pnl": -168.0
+    },
+    {
+      "ticker": "XLK",
+      "side": "SELL",
+      "shares": 25,
+      "price": 156.415,
+      "dollars": 3910.38,
+      "bar": "2026-12-07T09:32:00-05:00",
+      "book": "momentum",
+      "realized_pnl": -967.88
+    },
+    {
+      "ticker": "XLP",
+      "side": "BUY",
+      "shares": 91,
+      "price": 93.555,
+      "dollars": 8513.51,
+      "bar": "2026-12-07T09:32:00-05:00",
+      "book": "momentum"
+    },
+    {
+      "ticker": "XLY",
+      "side": "BUY",
+      "shares": 72,
+      "price": 117.875,
+      "dollars": 8487.0,
+      "bar": "2026-12-07T09:32:00-05:00",
+      "book": "momentum"
+    },
+    {
+      "ticker": "XLU",
+      "side": "BUY",
+      "shares": 191,
+      "price": 44.4,
+      "dollars": 8480.4,
+      "bar": "2026-12-07T09:32:00-05:00",
+      "book": "momentum"
+    }
+  ],
+  "cash_before": 21901.6,
+  "cash_after": 19976.07,
+  "nav_after": 97424.13,
+  "weights": {
+    "META": 11.18,
+    "AAPL": 8.23,
+    "XLV": 8.39,
+    "BRK-B": 7.82,
+    "TSLA": 7.78,
+    "APA": 0.66,
+    "SNDK": 0.64,
+    "FIS": 0.66,
+    "EIX": 0.73,
+    "EXE": 0.69,
+    "CF": 0.75,
+    "EOG": 0.62,
+    "FSLR": 0.6,
+    "OXY": 0.67,
+    "MU": 0.68,
+    "NEM": 0.7,
+    "ALL": 0.57,
+    "EQT": 0.67,
+    "TROW": 0.65,
+    "ECHO": 0.65,
+    "XLP": 8.74,
+    "XLY": 8.71,
+    "XLU": 8.7
+  },
+  "checks": {
+    "cash_pct": 20.5,
+    "max_name": 11.18,
+    "sector_etf_pct": 34.54,
+    "aapl_msft_nvda": 8.23,
+    "momentum_pct": 69.55,
+    "vq_pct": 9.94
+  }
+}

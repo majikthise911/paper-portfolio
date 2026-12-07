@@ -16,7 +16,7 @@
     "max_single_name_pct": 0.15,
     "max_sector_etf_sleeve_pct": 0.4,
     "max_invested_pct": 0.8,
-    "min_cash_pct": 0.2,
+    "min_cash_pct": 0.1755,
     "max_tech_megacap_sleeve_pct": 0.3,
     "tech_megacap_tickers": [
       "AAPL",
@@ -31,7 +31,8 @@
     "exits_exempt_from_daily_cap": false,
     "liquidate_dust_positions": true,
     "reentry_cooldown_bars": 4,
-    "entry_open_delay_minutes": 30
+    "entry_open_delay_minutes": 30,
+    "min_cash_note": "2026-12-07: lowered from 0.2 by the btc_accum transfer (same dollar floor minus satellite cash). Recomputed each tranche. See sleeves/active/btc_accum/state/book.json."
   },
   "rebalance": {
     "cadence": "daily",

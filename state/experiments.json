@@ -49,11 +49,11 @@
       "hypothesis": "Monthly rebalancing does as well as weekly with less turnover.",
       "control": "Weekly 63d momentum + top-10 buffer, simulated, never booked",
       "started": "2026-10-19",
-      "decide": "2026-12-07",
+      "decide": "2027-01-04",
       "status": "running",
       "rule": "Revert to weekly if live trails the shadow by more than 1.5 pts or adds more than 1 pt drawdown over the 4 monthly rebalances 11/02 to 02/01. First judge 11/02.",
       "live": "weekly_shadow",
-      "result_text": "11/30 (09:33 ET): live monthly -2.79% vs weekly shadow -2.25% since 10/19 (gap -0.54 pts, inside 1.5). Monday drawdown live -4.66% vs shadow -4.29% (0.37 pts, inside 1). Shadow sold MSFT (rank 15), bought XLU. 1y backtest: monthly top-8 -11.57% vs weekly buffered -3.00%. Judge 12/07."
+      "result_text": "12/07 judge (2 of 4): KEEP monthly, barely. Same 09:32 prices: live monthly -4.59% vs weekly shadow -3.15% since 10/19 (gap -1.44 pts, revert line -1.5). Monday drawdown live -4.66% vs shadow -4.29% (0.37 pts, line 1). A 09:34 re-mark read -1.55 but mixed timestamps, so the same-time number is used. 1y backtest still favors monthly (-2.94% vs weekly buffered -4.27%); 3m favors weekly. Shadow sold TLT, bought XLY. Next judges 01/04 and 02/01; revert at the next judge if the gap is past -1.5."
     },
     {
       "id": "active_rotation_funding",
@@ -76,10 +76,11 @@
       "control": "Live crypto v2",
       "started": "2026-11-02",
       "decide": "2026-12-07",
-      "status": "shadow",
-      "result_text": "11/30: Kronos cron on Marvin has written nothing since 11/09; ran it by hand at 08:53 ET. BTC, ETH, SOL, AVAX tight and up; LINK choppy down, so LINK's slot moves to BTC. Shadow resized to 65% BTC / 35% cash. Shadow -19.16% vs live v2 -17.79% since 11/02 (gap -1.37 pts, past the -1 pt kill line). Decide 12/07; kill then unless the gap is back inside -1 pt.",
+      "status": "killed",
+      "result_text": "KILLED 12/07: shadow -30.73% vs live v2 -28.82% since 11/02 (gap -1.92 pts, kill line -1). Manual Kronos run 08:54 ET (cron silent since 11/09). Labels flipped to all coins trending up with BTC median +33% over 10 days right after a 21% weekly drop, which looks like a model artifact, not a signal.",
       "rule": "Promote if it leads v2 by more than 1.5 pts with no more than 2 pts extra drawdown; kill if it trails by more than 1 pt or the regime label never changes.",
-      "live": "kronos"
+      "live": "kronos",
+      "decided": "2026-12-07"
     },
     {
       "id": "equity_equal_weight_80",
@@ -89,10 +90,11 @@
       "control": "Live monthly momentum book (70%) + MR satellite (10%)",
       "started": "2026-11-09",
       "decide": "2026-12-07",
-      "status": "shadow",
+      "status": "dropped",
       "rule": "Promote to a live satellite or core replacement study if it leads the live equity sleeve by >2 pts with no more than 1.5 pts extra drawdown; kill if it trails by >2 pts.",
       "live": "eq_weight_80",
-      "result_text": "11/30: shadow -1.87% vs live equity -0.97% since 11/09 (gap -0.9 pts). Decide 12/07."
+      "result_text": "DECIDED 12/07: DROP (no edge). Shadow -2.78% vs live equity -2.8% since 11/09 (gap 0.02 pts; promote needed +2, kill -2). Monday drawdown -3.32% vs -3.54%. Four weeks, no separation. 1y backtest still +5.77% vs monthly momentum -2.94%, but the SPY core shadow tests the same diversification idea with a better live record.",
+      "decided": "2026-12-07"
     },
     {
       "id": "crypto_btc_trend_gate",
@@ -105,7 +107,7 @@
       "status": "shadow",
       "live": "trend_gate",
       "rule": "Promote if it leads v2 by more than 1.5 pts with no more drawdown; kill if it trails by more than 1 pt.",
-      "result_text": "11/30: BTC $59,290.79 is 17.08% below its 200d SMA ($71,499.74); gate stays on (40% BTC, 60% cash). Shadow -3.08% vs live v2 -3.8% since 11/16 (gap +0.72 pts); Monday drawdown -3.08% vs -4.02%. Decide 12/14."
+      "result_text": "12/07: BTC $46,235.43 is 34.46% below its 200d SMA ($70,545.70); gate on (40% BTC, 60% cash). Shadow -11.62% vs live v2 -16.7% since 11/16 (gap +5.09 pts, promote bar +1.5); Monday drawdown -11.62% vs -16.89%. Promote bar already met; judge 12/14 holds so one crash week does not decide it."
     },
     {
       "id": "equity_spy_core_40",
@@ -118,7 +120,7 @@
       "status": "shadow",
       "live": "spy_core",
       "rule": "Checkpoint 12/07. Promote at the 2027-01-04 first-Monday rebalance if it leads live equity by >1 pt with no more than 1 pt extra Monday drawdown; kill if it trails by >1.5 pts.",
-      "result_text": "11/30: shadow 1.72% vs live equity 1.96% since 11/23 (gap -0.24 pts). Checkpoint 12/07, judge 2027-01-04. Started 11/23 from $97,352.77: SPY 40%, BRK-B, AAPL, XLP, XLV 10% each, 20% cash."
+      "result_text": "12/07 checkpoint: shadow +1.32% vs live equity +0.07% since 11/23 (gap +1.24 pts, promote bar +1). Monday drawdown -0.4% vs -1.85%. Resized at today's first-Monday prices: SPY 40%, BRK-B, AAPL, XLP, XLV 10% each, 20% cash (all four still top 6). Judge 2027-01-04."
     },
     {
       "id": "crypto_gate_kronos",
@@ -128,9 +130,10 @@
       "control": "Plain BTC 200d trend gate shadow (and live v2)",
       "started": "2026-11-30",
       "decide": "2026-12-28",
-      "status": "shadow",
+      "status": "killed",
       "rule": "Promote over the plain trend gate if it leads it by >1 pt with no more than 1 pt extra Monday drawdown; kill if it trails the plain gate by >1 pt or the Kronos BTC label is missing on 2 Mondays.",
-      "result_text": "Started 11/30 09:32 ET from live v2 NAV $18,468.86: BTC 50% at $59,290.79, 50% cash. Today BTC is 17.1% below its 200d SMA and Kronos BTC paths are all up (agree 1.00, median +8.4% over 10 days)."
+      "result_text": "KILLED 12/07 (early, kill losers fast): gate + Kronos -11.01% vs plain gate -8.81% since 11/30 (gap -2.2 pts, kill line -1). Kronos BTC said tight and up on 11/30 and BTC fell about 21%; the Kronos regime trial is also killed and its cron is unreliable.",
+      "decided": "2026-12-07"
     },
     {
       "id": "vq_satellite",
@@ -142,7 +145,7 @@
       "decide": "2026-12-28",
       "status": "live",
       "rule": "Checkpoint 12/14. Kill at or after 12/28 if satellite return on cost trails the momentum core by more than 3 pts since 11/30, or if it is down more than 8% on cost at any mark.",
-      "result_text": "Funded 11/30 12:58 ET: sold the 8 MR names, bought 15 names (~$658 each, 9.83% of NAV), cash 22.08%. Backtest (rough point-in-time, annual data, survivorship-biased): top-20 CAGR 21.05% vs SPY 18.58%, momentum 13.80%, equal-weight current constituents 20.59% since 2023-04."
+      "result_text": "12/07: satellite -0.64% on cost vs momentum core -2.03% since the 11/30 close (gap +1.39 pts; kill if it trails by >3 or is down >8%). Not touched by the monthly rebalance. Checkpoint 12/14, judge 12/28."
     },
     {
       "id": "equity_value_quality_shadow",
@@ -156,6 +159,18 @@
       "live": "value_quality",
       "rule": "Checkpoint 12/14, judge 12/28. Promote (raise VQ toward a 30-40% core slice at the 2027-01-04 rebalance) if it leads live equity by >2 pts with no more than 1 pt extra drawdown; kill if it trails by >2 pts.",
       "result_text": "Started 11/30 12:59 ET from live equity NAV $99,202.18. Marked daily by scripts/mark.py and on every dashboard run."
+    },
+    {
+      "id": "btc_accum",
+      "name": "BTC accumulation satellite (Active, 10% of household)",
+      "sleeve": "Active crypto",
+      "status": "live",
+      "hypothesis": "Buying BTC in 4 weekly tranches after a large drawdown beats holding the same cash by the 2027-03-01 judge.",
+      "control": "Same cash held at 0%",
+      "started": "2026-12-07",
+      "decide": "2027-03-01",
+      "rule": "Target 10% of Active household NAV measured 12/07 ($11,546.28; tranche $2,886.57). Buy BTC-USD on 12/07, 12/14, 12/21, 12/28, plus one extra tranche the first Monday after any daily BTC close below $40,000 (one in total). No stop. Funded from Active equity idle cash by transfer to Active crypto; held as lot btc_accum in the Active crypto BTC-USD position. Floor choice: Active equity min_cash_pct lowered by the transferred dollars each tranche (0.20 to 0.1755 after tranche 1); satellite exempt from the Active crypto 20% floor.",
+      "result_text": "12/07 tranche 1: BUY 0.061882 BTC @ $46,646.72 = $2,886.59. Book: sleeves/active/btc_accum/state/book.json. Lowest daily close since 12/04 was $43,018 (no extra tranche)."
     }
   ],
   "history": [
