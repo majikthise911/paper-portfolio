@@ -1,0 +1,203 @@
+{
+  "signal_mode": "daily",
+  "mark_only": false,
+  "as_of": "2026-12-08T15:33:04.479897-05:00",
+  "mode": "auto_book",
+  "executed": true,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 93909.75,
+  "cash_before": 16479.64,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 2,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "BRK-B",
+      "close": 577.349976,
+      "ema_fast": 576.974625,
+      "ema_slow": 568.420074,
+      "strength": 0.969316,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-08 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLP",
+      "close": 92.135002,
+      "ema_fast": 91.839585,
+      "ema_slow": 90.525026,
+      "strength": 0.937729,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-08 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLU",
+      "close": 43.805,
+      "ema_fast": 43.980935,
+      "ema_slow": 43.474206,
+      "strength": 0.878864,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-08 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 112.129997,
+      "ema_fast": 108.864309,
+      "ema_slow": 107.495658,
+      "strength": 0.558417,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-08 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 44.105,
+      "ema_fast": 43.924459,
+      "ema_slow": 43.594626,
+      "strength": 0.542992,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-08 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLV",
+      "close": 185.490005,
+      "ema_fast": 184.011468,
+      "ema_slow": 182.500852,
+      "strength": 0.465172,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-08 00:00:00-05:00"
+    },
+    {
+      "ticker": "AAPL",
+      "close": 353.230011,
+      "ema_fast": 350.655541,
+      "ema_slow": 348.454146,
+      "strength": 0.299915,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-08 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 661.929993,
+      "ema_fast": 635.832663,
+      "ema_slow": 634.792646,
+      "strength": 0.042273,
+      "bullish_cross": true,
+      "bearish_cross": false,
+      "last_bar": "2026-12-08 00:00:00-05:00"
+    },
+    {
+      "ticker": "AMZN",
+      "close": 259.850006,
+      "ema_fast": 257.471228,
+      "ema_slow": 257.153748,
+      "strength": 0.035207,
+      "bullish_cross": true,
+      "bearish_cross": false,
+      "last_bar": "2026-12-08 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [
+    {
+      "ticker": "XLI",
+      "side": "SELL",
+      "shares": 84.0,
+      "price": 166.830002,
+      "dollars": 14013.72,
+      "sector": "industrials",
+      "reason": "daily_ema_trend_broken",
+      "signal": "ema_trend_exit",
+      "stop_price": 158.746003,
+      "ema_fast": 167.643265,
+      "ema_slow": 167.172443,
+      "last_bar": "2026-12-08 00:00:00-05:00",
+      "cap_exempt": true,
+      "realized_pnl": -480.48
+    },
+    {
+      "ticker": "META",
+      "side": "BUY",
+      "shares": 21.0,
+      "price": 661.929993,
+      "dollars": 13900.53,
+      "sector": "communication",
+      "reason": "ema_bullish_cross",
+      "signal": "ema_trend_long",
+      "stop_price": 608.975594,
+      "ema_fast": 635.832663,
+      "ema_slow": 634.792646,
+      "strength": 0.042273,
+      "bullish_cross": true,
+      "last_bar": "2026-12-08 00:00:00-05:00"
+    }
+  ],
+  "notes": [
+    "rotation_skip_margin:AMZN:0.04_vs_XLC:0.56",
+    "entry_skip_too_small:AMZN",
+    "rotation_skip_margin:XLV:0.47_vs_XLC:0.56",
+    "entry_skip_too_small:XLV",
+    "rotation_skip_margin:AAPL:0.30_vs_XLC:0.56",
+    "entry_skip_too_small:AAPL"
+  ],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "entries_today_at_book": 0,
+  "entries_today_after": 1,
+  "exits_today_after": 1,
+  "booked_fills": [
+    {
+      "ticker": "XLI",
+      "side": "SELL",
+      "shares": 84,
+      "price": 166.830002,
+      "dollars": 14013.72,
+      "sector": "industrials",
+      "realized_pnl": -480.48,
+      "reason": "daily_ema_trend_broken",
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    },
+    {
+      "ticker": "META",
+      "side": "BUY",
+      "shares": 21,
+      "price": 661.929993,
+      "dollars": 13900.53,
+      "sector": "communication",
+      "reason": "ema_bullish_cross",
+      "stop_price": 608.975594,
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    }
+  ],
+  "nav_after": 93909.75,
+  "cash_after": 16592.83,
+  "summary": {
+    "n_planned": 2,
+    "n_buys": 1,
+    "n_sells": 1,
+    "booked": true,
+    "cash_after": 16592.83,
+    "nav_after": 93909.75
+  }
+}
