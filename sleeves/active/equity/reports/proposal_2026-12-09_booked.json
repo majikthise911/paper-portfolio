@@ -1,0 +1,191 @@
+{
+  "signal_mode": "daily",
+  "mark_only": false,
+  "as_of": "2026-12-09T15:24:13.014396-05:00",
+  "mode": "auto_book",
+  "executed": true,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 92777.71,
+  "cash_before": 16592.83,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 2,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "BRK-B",
+      "close": 569.424988,
+      "ema_fast": 575.604942,
+      "ema_slow": 568.486115,
+      "strength": 0.800835,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLP",
+      "close": 90.934998,
+      "ema_fast": 91.652057,
+      "ema_slow": 90.542121,
+      "strength": 0.787623,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 110.43,
+      "ema_fast": 109.095426,
+      "ema_slow": 107.663243,
+      "strength": 0.589806,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 43.849998,
+      "ema_fast": 43.905714,
+      "ema_slow": 43.60899,
+      "strength": 0.490668,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLV",
+      "close": 183.029999,
+      "ema_fast": 183.775003,
+      "ema_slow": 182.511453,
+      "strength": 0.389924,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "AAPL",
+      "close": 349.454987,
+      "ema_fast": 350.559238,
+      "ema_slow": 348.568205,
+      "strength": 0.272907,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "TLT",
+      "close": 81.370003,
+      "ema_fast": 80.698762,
+      "ema_slow": 80.614524,
+      "strength": 0.105432,
+      "bullish_cross": true,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 644.47998,
+      "ema_fast": 637.210027,
+      "ema_slow": 635.338572,
+      "strength": 0.076449,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [
+    {
+      "ticker": "XLU",
+      "side": "SELL",
+      "shares": 128.0,
+      "price": 43.325001,
+      "dollars": 5545.6,
+      "sector": "utilities",
+      "reason": "daily_ema_trend_broken",
+      "signal": "ema_trend_exit",
+      "stop_price": 40.438602,
+      "ema_fast": 43.84903,
+      "ema_slow": 43.459449,
+      "last_bar": "2026-12-09 00:00:00-05:00",
+      "cap_exempt": true,
+      "realized_pnl": -80.64
+    },
+    {
+      "ticker": "TLT",
+      "side": "BUY",
+      "shares": 71.0,
+      "price": 81.370003,
+      "dollars": 5777.27,
+      "sector": "bonds",
+      "reason": "ema_bullish_cross",
+      "signal": "ema_trend_long",
+      "stop_price": 74.860403,
+      "ema_fast": 80.698762,
+      "ema_slow": 80.614524,
+      "strength": 0.105432,
+      "bullish_cross": true,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    }
+  ],
+  "notes": [
+    "rotation_skip_margin:XLV:0.39_vs_XLC:0.59",
+    "entry_skip_too_small:XLV",
+    "rotation_skip_margin:AAPL:0.27_vs_XLC:0.59",
+    "entry_skip_too_small:AAPL"
+  ],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "entries_today_at_book": 0,
+  "entries_today_after": 1,
+  "exits_today_after": 1,
+  "booked_fills": [
+    {
+      "ticker": "XLU",
+      "side": "SELL",
+      "shares": 128,
+      "price": 43.325001,
+      "dollars": 5545.6,
+      "sector": "utilities",
+      "realized_pnl": -80.64,
+      "reason": "daily_ema_trend_broken",
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    },
+    {
+      "ticker": "TLT",
+      "side": "BUY",
+      "shares": 71,
+      "price": 81.370003,
+      "dollars": 5777.27,
+      "sector": "bonds",
+      "reason": "ema_bullish_cross",
+      "stop_price": 74.860403,
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    }
+  ],
+  "nav_after": 92777.71,
+  "cash_after": 16361.16,
+  "summary": {
+    "n_planned": 2,
+    "n_buys": 1,
+    "n_sells": 1,
+    "booked": true,
+    "cash_after": 16361.16,
+    "nav_after": 92777.71
+  }
+}
