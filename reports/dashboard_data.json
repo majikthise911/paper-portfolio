@@ -1,327 +1,327 @@
 {
-  "as_of": "2026-12-09T08:25:52-05:00",
-  "as_of_display": "2026-12-09 08:25:52 EST",
+  "as_of": "2026-12-09T11:30:14-05:00",
+  "as_of_display": "2026-12-09 11:30:14 EST",
   "currency": "USD",
   "household": {
-    "nav": 113883.01,
+    "nav": 113590.49,
     "starting_capital": 125000.0,
-    "total_pnl": -11116.99,
-    "total_pnl_pct": -8.8936
+    "total_pnl": -11409.51,
+    "total_pnl_pct": -9.1276
   },
   "equity": {
-    "as_of": "2026-12-09T08:25:52-05:00",
-    "nav": 97369.78,
+    "as_of": "2026-12-09T11:30:14-05:00",
+    "nav": 96887.27,
     "cash": 19976.07,
-    "invested": 77393.71,
-    "invested_pct": 79.4843,
-    "cash_weight_pct": 20.5157,
+    "invested": 76911.2,
+    "invested_pct": 79.3822,
+    "cash_weight_pct": 20.6178,
     "starting_capital": 100000.0,
-    "total_pnl": -2630.22,
-    "total_pnl_pct": -2.6302,
-    "unrealized_pnl_total": 5.81,
+    "total_pnl": -3112.73,
+    "total_pnl_pct": -3.1127,
+    "unrealized_pnl_total": -476.71,
     "peak_nav": 104118.18,
-    "drawdown_pct": -6.4815,
+    "drawdown_pct": -6.9449,
     "benchmark": "SPY",
-    "bench_last_close": 724.36,
+    "bench_last_close": 724.23,
     "holdings": [
       {
         "ticker": "AAPL",
         "shares": 23.0,
         "avg_cost": 336.13,
         "cost_basis": 7730.99,
-        "last_price": 354.05,
-        "market_value": 8143.15,
-        "unrealized_pnl": 412.16,
-        "unrealized_pnl_pct": 5.3313,
+        "last_price": 352.035,
+        "market_value": 8096.81,
+        "unrealized_pnl": 365.82,
+        "unrealized_pnl_pct": 4.7318,
         "sector": "tech",
         "stale": false,
-        "weight_pct": 8.3631
+        "weight_pct": 8.3569
       },
       {
         "ticker": "ALL",
         "shares": 2.0,
         "avg_cost": 266.78,
         "cost_basis": 533.56,
-        "last_price": 266.73,
-        "market_value": 533.46,
-        "unrealized_pnl": -0.1,
-        "unrealized_pnl_pct": -0.0187,
+        "last_price": 266.37,
+        "market_value": 532.74,
+        "unrealized_pnl": -0.82,
+        "unrealized_pnl_pct": -0.1537,
         "sector": "financials",
         "stale": false,
-        "weight_pct": 0.5479
+        "weight_pct": 0.5499
       },
       {
         "ticker": "APA",
         "shares": 14.0,
         "avg_cost": 47.07,
         "cost_basis": 658.98,
-        "last_price": 44.69,
-        "market_value": 625.66,
-        "unrealized_pnl": -33.32,
-        "unrealized_pnl_pct": -5.0563,
+        "last_price": 44.805,
+        "market_value": 627.27,
+        "unrealized_pnl": -31.71,
+        "unrealized_pnl_pct": -4.812,
         "sector": "energy",
         "stale": false,
-        "weight_pct": 0.6426
+        "weight_pct": 0.6474
       },
       {
         "ticker": "BRK-B",
         "shares": 13.0,
         "avg_cost": 530.52,
         "cost_basis": 6896.76,
-        "last_price": 577.37,
-        "market_value": 7505.81,
-        "unrealized_pnl": 609.05,
-        "unrealized_pnl_pct": 8.831,
+        "last_price": 572.64,
+        "market_value": 7444.32,
+        "unrealized_pnl": 547.56,
+        "unrealized_pnl_pct": 7.9394,
         "sector": "financials",
         "stale": false,
-        "weight_pct": 7.7086
+        "weight_pct": 7.6835
       },
       {
         "ticker": "CF",
         "shares": 6.0,
         "avg_cost": 118.79,
         "cost_basis": 712.74,
-        "last_price": 116.58,
-        "market_value": 699.48,
-        "unrealized_pnl": -13.26,
-        "unrealized_pnl_pct": -1.8604,
+        "last_price": 118.315,
+        "market_value": 709.89,
+        "unrealized_pnl": -2.85,
+        "unrealized_pnl_pct": -0.3999,
         "sector": "materials",
         "stale": false,
-        "weight_pct": 0.7184
+        "weight_pct": 0.7327
       },
       {
         "ticker": "ECHO",
         "shares": 7.0,
         "avg_cost": 91.355,
         "cost_basis": 639.49,
-        "last_price": 94.93,
-        "market_value": 664.51,
-        "unrealized_pnl": 25.02,
-        "unrealized_pnl_pct": 3.9125,
+        "last_price": 95.87,
+        "market_value": 671.09,
+        "unrealized_pnl": 31.6,
+        "unrealized_pnl_pct": 4.9414,
         "sector": "communication_services",
         "stale": false,
-        "weight_pct": 0.6825
+        "weight_pct": 0.6927
       },
       {
         "ticker": "EIX",
         "shares": 11.0,
         "avg_cost": 62.42,
         "cost_basis": 686.62,
-        "last_price": 63.45,
-        "market_value": 697.95,
-        "unrealized_pnl": 11.33,
-        "unrealized_pnl_pct": 1.6501,
+        "last_price": 63.37,
+        "market_value": 697.07,
+        "unrealized_pnl": 10.45,
+        "unrealized_pnl_pct": 1.5219,
         "sector": "utilities",
         "stale": false,
-        "weight_pct": 0.7168
+        "weight_pct": 0.7195
       },
       {
         "ticker": "EOG",
         "shares": 4.0,
         "avg_cost": 152.06,
         "cost_basis": 608.24,
-        "last_price": 149.72,
-        "market_value": 598.88,
-        "unrealized_pnl": -9.36,
-        "unrealized_pnl_pct": -1.5389,
+        "last_price": 149.42,
+        "market_value": 597.68,
+        "unrealized_pnl": -10.56,
+        "unrealized_pnl_pct": -1.7362,
         "sector": "energy",
         "stale": false,
-        "weight_pct": 0.6151
+        "weight_pct": 0.6169
       },
       {
         "ticker": "EQT",
         "shares": 13.0,
         "avg_cost": 52.2895,
         "cost_basis": 679.76,
-        "last_price": 50.46,
-        "market_value": 655.98,
-        "unrealized_pnl": -23.78,
-        "unrealized_pnl_pct": -3.4983,
+        "last_price": 51.44,
+        "market_value": 668.72,
+        "unrealized_pnl": -11.04,
+        "unrealized_pnl_pct": -1.6241,
         "sector": "energy",
         "stale": false,
-        "weight_pct": 0.6737
+        "weight_pct": 0.6902
       },
       {
         "ticker": "EXE",
         "shares": 8.0,
         "avg_cost": 87.48,
         "cost_basis": 699.84,
-        "last_price": 83.82,
-        "market_value": 670.56,
-        "unrealized_pnl": -29.28,
-        "unrealized_pnl_pct": -4.1838,
+        "last_price": 85.33,
+        "market_value": 682.64,
+        "unrealized_pnl": -17.2,
+        "unrealized_pnl_pct": -2.4577,
         "sector": "energy",
         "stale": false,
-        "weight_pct": 0.6887
+        "weight_pct": 0.7046
       },
       {
         "ticker": "FIS",
         "shares": 24.0,
         "avg_cost": 27.645,
         "cost_basis": 663.48,
-        "last_price": 25.19,
-        "market_value": 604.56,
-        "unrealized_pnl": -58.92,
-        "unrealized_pnl_pct": -8.8804,
+        "last_price": 24.8657,
+        "market_value": 596.78,
+        "unrealized_pnl": -66.7,
+        "unrealized_pnl_pct": -10.0535,
         "sector": "financials",
         "stale": false,
-        "weight_pct": 0.6209
+        "weight_pct": 0.616
       },
       {
         "ticker": "FSLR",
         "shares": 4.0,
         "avg_cost": 150.49,
         "cost_basis": 601.96,
-        "last_price": 145.04,
-        "market_value": 580.16,
-        "unrealized_pnl": -21.8,
-        "unrealized_pnl_pct": -3.6215,
+        "last_price": 146.4,
+        "market_value": 585.6,
+        "unrealized_pnl": -16.36,
+        "unrealized_pnl_pct": -2.7178,
         "sector": "information_technology",
         "stale": false,
-        "weight_pct": 0.5958
+        "weight_pct": 0.6044
       },
       {
         "ticker": "META",
         "shares": 17.0,
         "avg_cost": 677.5,
         "cost_basis": 11517.5,
-        "last_price": 660.62,
-        "market_value": 11230.54,
-        "unrealized_pnl": -286.96,
-        "unrealized_pnl_pct": -2.4915,
+        "last_price": 651.7,
+        "market_value": 11078.9,
+        "unrealized_pnl": -438.6,
+        "unrealized_pnl_pct": -3.8081,
         "sector": "communication",
         "stale": false,
-        "weight_pct": 11.5339
+        "weight_pct": 11.4348
       },
       {
         "ticker": "MU",
         "shares": 1.0,
         "avg_cost": 703.055,
         "cost_basis": 703.05,
-        "last_price": 665.15,
-        "market_value": 665.15,
-        "unrealized_pnl": -37.9,
-        "unrealized_pnl_pct": -5.3908,
+        "last_price": 734.675,
+        "market_value": 734.67,
+        "unrealized_pnl": 31.62,
+        "unrealized_pnl_pct": 4.4983,
         "sector": "information_technology",
         "stale": false,
-        "weight_pct": 0.6831
+        "weight_pct": 0.7583
       },
       {
         "ticker": "NEM",
         "shares": 6.0,
         "avg_cost": 106.47,
         "cost_basis": 638.82,
-        "last_price": 111.36,
-        "market_value": 668.16,
-        "unrealized_pnl": 29.34,
-        "unrealized_pnl_pct": 4.5928,
+        "last_price": 112.385,
+        "market_value": 674.31,
+        "unrealized_pnl": 35.49,
+        "unrealized_pnl_pct": 5.5556,
         "sector": "materials",
         "stale": false,
-        "weight_pct": 0.6862
+        "weight_pct": 0.696
       },
       {
         "ticker": "OXY",
         "shares": 12.0,
         "avg_cost": 55.28,
         "cost_basis": 663.36,
-        "last_price": 54.42,
-        "market_value": 653.04,
-        "unrealized_pnl": -10.32,
-        "unrealized_pnl_pct": -1.5557,
+        "last_price": 54.58,
+        "market_value": 654.96,
+        "unrealized_pnl": -8.4,
+        "unrealized_pnl_pct": -1.2663,
         "sector": "energy",
         "stale": false,
-        "weight_pct": 0.6707
+        "weight_pct": 0.676
       },
       {
         "ticker": "SNDK",
         "shares": 7.0,
         "avg_cost": 89.91,
         "cost_basis": 629.37,
-        "last_price": 89.6,
-        "market_value": 627.2,
-        "unrealized_pnl": -2.17,
-        "unrealized_pnl_pct": -0.3448,
+        "last_price": 92.255,
+        "market_value": 645.78,
+        "unrealized_pnl": 16.41,
+        "unrealized_pnl_pct": 2.6082,
         "sector": "information_technology",
         "stale": false,
-        "weight_pct": 0.6441
+        "weight_pct": 0.6665
       },
       {
         "ticker": "TROW",
         "shares": 6.0,
         "avg_cost": 105.535,
         "cost_basis": 633.21,
-        "last_price": 101.33,
-        "market_value": 607.98,
-        "unrealized_pnl": -25.23,
-        "unrealized_pnl_pct": -3.9845,
+        "last_price": 102.39,
+        "market_value": 614.34,
+        "unrealized_pnl": -18.87,
+        "unrealized_pnl_pct": -2.9801,
         "sector": "financials",
         "stale": false,
-        "weight_pct": 0.6244
+        "weight_pct": 0.6341
       },
       {
         "ticker": "TSLA",
         "shares": 21.0,
         "avg_cost": 409.5285,
         "cost_basis": 8600.1,
-        "last_price": 364.7,
-        "market_value": 7658.7,
-        "unrealized_pnl": -941.4,
-        "unrealized_pnl_pct": -10.9464,
+        "last_price": 356.98,
+        "market_value": 7496.58,
+        "unrealized_pnl": -1103.52,
+        "unrealized_pnl_pct": -12.8315,
         "sector": "consumer_disc",
         "stale": false,
-        "weight_pct": 7.8656
+        "weight_pct": 7.7374
       },
       {
         "ticker": "XLP",
         "shares": 91.0,
         "avg_cost": 93.555,
         "cost_basis": 8513.51,
-        "last_price": 91.98,
-        "market_value": 8370.18,
-        "unrealized_pnl": -143.33,
-        "unrealized_pnl_pct": -1.6836,
+        "last_price": 91.005,
+        "market_value": 8281.45,
+        "unrealized_pnl": -232.06,
+        "unrealized_pnl_pct": -2.7257,
         "sector": "consumer_staples",
         "stale": false,
-        "weight_pct": 8.5963
+        "weight_pct": 8.5475
       },
       {
         "ticker": "XLU",
         "shares": 191.0,
         "avg_cost": 44.4,
         "cost_basis": 8480.4,
-        "last_price": 43.72,
-        "market_value": 8350.52,
-        "unrealized_pnl": -129.88,
-        "unrealized_pnl_pct": -1.5315,
+        "last_price": 43.545,
+        "market_value": 8317.09,
+        "unrealized_pnl": -163.31,
+        "unrealized_pnl_pct": -1.9257,
         "sector": "utilities",
         "stale": false,
-        "weight_pct": 8.5761
+        "weight_pct": 8.5843
       },
       {
         "ticker": "XLV",
         "shares": 44.0,
         "avg_cost": 168.39,
         "cost_basis": 7409.16,
-        "last_price": 185.1,
-        "market_value": 8144.4,
-        "unrealized_pnl": 735.24,
-        "unrealized_pnl_pct": 9.9234,
+        "last_price": 183.815,
+        "market_value": 8087.86,
+        "unrealized_pnl": 678.7,
+        "unrealized_pnl_pct": 9.1603,
         "sector": "health",
         "stale": false,
-        "weight_pct": 8.3644
+        "weight_pct": 8.3477
       },
       {
         "ticker": "XLY",
         "shares": 72.0,
         "avg_cost": 117.875,
         "cost_basis": 8487.0,
-        "last_price": 117.19,
-        "market_value": 8437.68,
-        "unrealized_pnl": -49.32,
-        "unrealized_pnl_pct": -0.5811,
+        "last_price": 116.87,
+        "market_value": 8414.64,
+        "unrealized_pnl": -72.36,
+        "unrealized_pnl_pct": -0.8526,
         "sector": "consumer_disc",
         "stale": false,
-        "weight_pct": 8.6656
+        "weight_pct": 8.685
       }
     ],
     "prices_refreshed": true,
@@ -342,56 +342,56 @@
     },
     "vs_benchmark": {
       "benchmark": "SPY",
-      "return_pct": -4.9009,
+      "return_pct": -4.918,
       "same_day": false,
       "start_close": 761.69,
-      "end_close": 724.36,
+      "end_close": 724.23,
       "start_rule": "last print at or before sleeve start timestamp (same as B&H series)",
       "note": "SPY return from the last SPY print at or before the sleeve start ($761.69) to now. Same start price as the buy-and-hold series."
     },
     "start_date": "2026-09-20"
   },
   "crypto": {
-    "as_of": "2026-12-09T08:25:52-05:00",
-    "nav": 16513.23,
+    "as_of": "2026-12-09T11:30:14-05:00",
+    "nav": 16703.22,
     "cash": 5631.0,
-    "invested": 10882.23,
-    "invested_pct": 65.9001,
-    "cash_weight_pct": 34.0999,
+    "invested": 11072.22,
+    "invested_pct": 66.2879,
+    "cash_weight_pct": 33.7121,
     "starting_capital": 25000.0,
-    "total_pnl": -8486.77,
-    "total_pnl_pct": -33.9471,
-    "unrealized_pnl_total": -5346.75,
+    "total_pnl": -8296.78,
+    "total_pnl_pct": -33.1871,
+    "unrealized_pnl_total": -5156.76,
     "peak_nav": 26907.7,
-    "drawdown_pct": -38.6301,
+    "drawdown_pct": -37.924,
     "benchmark": "BTC-USD",
-    "bench_last_close": 49685.0,
+    "bench_last_close": 50704.9297,
     "holdings": [
       {
         "ticker": "BTC-USD",
         "shares": 0.171411,
         "avg_cost": 77878.4325,
         "cost_basis": 13349.22,
-        "last_price": 49685.0,
-        "market_value": 8516.56,
-        "unrealized_pnl": -4832.66,
-        "unrealized_pnl_pct": -36.2018,
+        "last_price": 50704.929688,
+        "market_value": 8691.38,
+        "unrealized_pnl": -4657.84,
+        "unrealized_pnl_pct": -34.8922,
         "sector": "layer1",
         "stale": false,
-        "weight_pct": 51.5742
+        "weight_pct": 52.0342
       },
       {
         "ticker": "LINK-USD",
         "shares": 315.970767,
         "avg_cost": 9.114,
         "cost_basis": 2879.76,
-        "last_price": 7.487,
-        "market_value": 2365.67,
-        "unrealized_pnl": -514.09,
-        "unrealized_pnl_pct": -17.8517,
+        "last_price": 7.535,
+        "market_value": 2380.84,
+        "unrealized_pnl": -498.92,
+        "unrealized_pnl_pct": -17.3251,
         "sector": "oracle",
         "stale": false,
-        "weight_pct": 14.3259
+        "weight_pct": 14.2538
       }
     ],
     "prices_refreshed": true,
@@ -410,10 +410,10 @@
     },
     "vs_benchmark": {
       "benchmark": "BTC-USD",
-      "return_pct": -38.7683,
+      "return_pct": -37.5113,
       "same_day": false,
       "start_close": 81142.6094,
-      "end_close": 49685.0,
+      "end_close": 50704.9297,
       "start_rule": "last print at or before sleeve start timestamp (same as B&H series)",
       "note": "BTC-USD return from the last BTC-USD print at or before the sleeve start ($81,142.61) to now. Same start price as the buy-and-hold series."
     },
@@ -422,104 +422,104 @@
   },
   "active": {
     "household": {
-      "nav": 115713.45,
+      "nav": 115406.15,
       "starting_capital": 125000.0,
-      "total_pnl": -9286.55,
-      "total_pnl_pct": -7.4292
+      "total_pnl": -9593.85,
+      "total_pnl_pct": -7.6751
     },
     "equity": {
-      "as_of": "2026-12-09T08:25:52-05:00",
-      "nav": 93790.03,
+      "as_of": "2026-12-09T11:30:14-05:00",
+      "nav": 93235.95,
       "cash": 16592.83,
-      "invested": 77197.2,
-      "invested_pct": 82.3085,
-      "cash_weight_pct": 17.6915,
+      "invested": 76643.12,
+      "invested_pct": 82.2034,
+      "cash_weight_pct": 17.7966,
       "starting_capital": 97113.41,
-      "total_pnl": -3323.38,
-      "total_pnl_pct": -3.4222,
-      "unrealized_pnl_total": 1581.84,
+      "total_pnl": -3877.46,
+      "total_pnl_pct": -3.9927,
+      "unrealized_pnl_total": 1027.76,
       "peak_nav": 100050.54,
-      "drawdown_pct": -6.2573,
+      "drawdown_pct": -6.8111,
       "benchmark": "SPY",
-      "bench_last_close": 724.36,
+      "bench_last_close": 724.23,
       "holdings": [
         {
           "ticker": "BRK-B",
           "shares": 27.0,
           "avg_cost": 541.95,
           "cost_basis": 14632.65,
-          "last_price": 577.37,
-          "market_value": 15588.99,
-          "unrealized_pnl": 956.34,
-          "unrealized_pnl_pct": 6.5357,
+          "last_price": 572.64,
+          "market_value": 15461.28,
+          "unrealized_pnl": 828.63,
+          "unrealized_pnl_pct": 5.6629,
           "sector": "financials",
           "stale": false,
-          "weight_pct": 16.6212
+          "weight_pct": 16.583
         },
         {
           "ticker": "META",
           "shares": 21.0,
           "avg_cost": 661.93,
           "cost_basis": 13900.53,
-          "last_price": 660.62,
-          "market_value": 13873.02,
-          "unrealized_pnl": -27.51,
-          "unrealized_pnl_pct": -0.1979,
+          "last_price": 651.7,
+          "market_value": 13685.7,
+          "unrealized_pnl": -214.83,
+          "unrealized_pnl_pct": -1.5455,
           "sector": "communication",
           "stale": false,
-          "weight_pct": 14.7916
+          "weight_pct": 14.6786
         },
         {
           "ticker": "XLC",
           "shares": 128.0,
           "avg_cost": 110.935,
           "cost_basis": 14199.68,
-          "last_price": 111.77,
-          "market_value": 14306.56,
-          "unrealized_pnl": 106.88,
-          "unrealized_pnl_pct": 0.7527,
+          "last_price": 111.25,
+          "market_value": 14240.0,
+          "unrealized_pnl": 40.32,
+          "unrealized_pnl_pct": 0.284,
           "sector": "communication",
           "stale": false,
-          "weight_pct": 15.2538
+          "weight_pct": 15.2731
         },
         {
           "ticker": "XLP",
           "shares": 167.0,
           "avg_cost": 88.25,
           "cost_basis": 14737.75,
-          "last_price": 91.98,
-          "market_value": 15360.66,
-          "unrealized_pnl": 622.91,
-          "unrealized_pnl_pct": 4.2266,
+          "last_price": 91.005,
+          "market_value": 15197.83,
+          "unrealized_pnl": 460.08,
+          "unrealized_pnl_pct": 3.1218,
           "sector": "consumer_staples",
           "stale": false,
-          "weight_pct": 16.3777
+          "weight_pct": 16.3004
         },
         {
           "ticker": "XLRE",
           "shares": 283.0,
           "avg_cost": 44.235,
           "cost_basis": 12518.51,
-          "last_price": 44.07,
-          "market_value": 12471.81,
-          "unrealized_pnl": -46.7,
-          "unrealized_pnl_pct": -0.373,
+          "last_price": 44.115,
+          "market_value": 12484.55,
+          "unrealized_pnl": -33.96,
+          "unrealized_pnl_pct": -0.2713,
           "sector": "real_estate",
           "stale": false,
-          "weight_pct": 13.2976
+          "weight_pct": 13.3903
         },
         {
           "ticker": "XLU",
           "shares": 128.0,
           "avg_cost": 43.955,
           "cost_basis": 5626.24,
-          "last_price": 43.72,
-          "market_value": 5596.16,
-          "unrealized_pnl": -30.08,
-          "unrealized_pnl_pct": -0.5346,
+          "last_price": 43.545,
+          "market_value": 5573.76,
+          "unrealized_pnl": -52.48,
+          "unrealized_pnl_pct": -0.9328,
           "sector": "utilities",
           "stale": false,
-          "weight_pct": 5.9667
+          "weight_pct": 5.9781
         }
       ],
       "prices_refreshed": true,
@@ -540,10 +540,10 @@
       },
       "vs_benchmark": {
         "benchmark": "SPY",
-        "return_pct": -5.659,
+        "return_pct": -5.6759,
         "same_day": false,
         "start_close": 767.81,
-        "end_close": 724.36,
+        "end_close": 724.23,
         "start_rule": "last print at or before sleeve start timestamp (same as B&H series)",
         "note": "SPY return from the last SPY print at or before the sleeve start ($767.81) to now. Same start price as the buy-and-hold series."
       },
@@ -552,33 +552,33 @@
       "strategy_id": "equity_15m_ema_trend"
     },
     "crypto": {
-      "as_of": "2026-12-09T08:25:52-05:00",
-      "nav": 21923.42,
+      "as_of": "2026-12-09T11:30:14-05:00",
+      "nav": 22170.2,
       "cash": 9901.79,
-      "invested": 12021.63,
-      "invested_pct": 54.8346,
-      "cash_weight_pct": 45.1654,
+      "invested": 12268.41,
+      "invested_pct": 55.3374,
+      "cash_weight_pct": 44.6626,
       "starting_capital": 27886.59,
-      "total_pnl": -5963.17,
-      "total_pnl_pct": -21.3836,
-      "unrealized_pnl_total": -5717.62,
+      "total_pnl": -5716.39,
+      "total_pnl_pct": -20.4987,
+      "unrealized_pnl_total": -5470.84,
       "peak_nav": 29404.64,
-      "drawdown_pct": -25.4423,
+      "drawdown_pct": -24.6031,
       "benchmark": "BTC-USD",
-      "bench_last_close": 49685.0,
+      "bench_last_close": 50704.9297,
       "holdings": [
         {
           "ticker": "BTC-USD",
           "shares": 0.241957,
           "avg_cost": 73315.7131,
           "cost_basis": 17739.25,
-          "last_price": 49685.0,
-          "market_value": 12021.63,
-          "unrealized_pnl": -5717.62,
-          "unrealized_pnl_pct": -32.2314,
+          "last_price": 50704.929688,
+          "market_value": 12268.41,
+          "unrealized_pnl": -5470.84,
+          "unrealized_pnl_pct": -30.8403,
           "sector": "layer1",
           "stale": false,
-          "weight_pct": 54.8346
+          "weight_pct": 55.3374
         }
       ],
       "prices_refreshed": true,
@@ -597,10 +597,10 @@
       },
       "vs_benchmark": {
         "benchmark": "BTC-USD",
-        "return_pct": -40.4844,
+        "return_pct": -39.2627,
         "same_day": false,
         "start_close": 83482.3125,
-        "end_close": 49685.0,
+        "end_close": 50704.9297,
         "start_rule": "last print at or before sleeve start timestamp (same as B&H series)",
         "note": "BTC-USD return from the last BTC-USD print at or before the sleeve start ($83,482.31) to now. Same start price as the buy-and-hold series."
       },
@@ -610,7 +610,7 @@
     }
   },
   "pnl_history": {
-    "as_of": "2026-12-09T08:25:54-05:00",
+    "as_of": "2026-12-09T11:30:20-05:00",
     "currency": "USD",
     "default_metric": "pnl_pct",
     "default_view": "household",
@@ -636,9 +636,9 @@
       "btc": 827,
       "household_bh": 827,
       "bh_5050": 827,
-      "active_equity": 373,
-      "active_crypto": 334,
-      "active_household": 426
+      "active_equity": 374,
+      "active_crypto": 335,
+      "active_household": 427
     },
     "series": {
       "equity": [
@@ -4787,12 +4787,12 @@
           "nav_index": 97.36978
         },
         {
-          "ts": "2026-12-09T08:25:52-05:00",
-          "nav": 97369.78,
-          "pnl": -2630.22,
+          "ts": "2026-12-09T11:30:14-05:00",
+          "nav": 96887.27,
+          "pnl": -3112.73,
           "starting_capital": 100000.0,
-          "pnl_pct": -2.63022,
-          "nav_index": 97.36978
+          "pnl_pct": -3.11273,
+          "nav_index": 96.88727
         }
       ],
       "crypto": [
@@ -9549,12 +9549,12 @@
           "nav_index": 66.05292
         },
         {
-          "ts": "2026-12-09T08:25:52-05:00",
-          "nav": 16513.23,
-          "pnl": -8486.77,
+          "ts": "2026-12-09T11:30:14-05:00",
+          "nav": 16703.22,
+          "pnl": -8296.78,
           "starting_capital": 25000.0,
-          "pnl_pct": -33.94708,
-          "nav_index": 66.05292
+          "pnl_pct": -33.18712,
+          "nav_index": 66.81288
         }
       ],
       "household": [
@@ -17819,14 +17819,14 @@
           "nav_index": 91.106408
         },
         {
-          "ts": "2026-12-09T08:25:52-05:00",
-          "nav": 113883.01,
-          "pnl": -11116.99,
-          "equity_nav": 97369.78,
-          "crypto_nav": 16513.23,
+          "ts": "2026-12-09T11:30:14-05:00",
+          "nav": 113590.49,
+          "pnl": -11409.51,
+          "equity_nav": 96887.27,
+          "crypto_nav": 16703.22,
           "starting_capital": 125000.0,
-          "pnl_pct": -8.893592,
-          "nav_index": 91.106408
+          "pnl_pct": -9.127608,
+          "nav_index": 90.872392
         }
       ],
       "spy": [
@@ -25265,13 +25265,13 @@
           "nav_index": 95.09906
         },
         {
-          "ts": "2026-12-09T08:25:52-05:00",
-          "nav": 95099.06,
-          "pnl": -4900.94,
-          "spy_px": 724.36,
+          "ts": "2026-12-09T11:30:14-05:00",
+          "nav": 95081.99,
+          "pnl": -4918.01,
+          "spy_px": 724.23,
           "starting_capital": 100000.0,
-          "pnl_pct": -4.90094,
-          "nav_index": 95.09906
+          "pnl_pct": -4.91801,
+          "nav_index": 95.08199
         }
       ],
       "btc": [
@@ -32693,12 +32693,12 @@
         },
         {
           "ts": "2026-12-09T08:25:38-05:00",
-          "nav": 15301.91,
-          "pnl": -9698.09,
-          "btc_px": 49665.4688,
+          "nav": 15622.17,
+          "pnl": -9377.83,
+          "btc_px": 50704.9297,
           "starting_capital": 25000.0,
-          "pnl_pct": -38.79236,
-          "nav_index": 61.20764
+          "pnl_pct": -37.51132,
+          "nav_index": 62.48868
         },
         {
           "ts": "2026-12-09T08:25:51-05:00",
@@ -32710,13 +32710,13 @@
           "nav_index": 61.23172
         },
         {
-          "ts": "2026-12-09T08:25:52-05:00",
-          "nav": 15307.93,
-          "pnl": -9692.07,
-          "btc_px": 49685.0,
+          "ts": "2026-12-09T11:30:14-05:00",
+          "nav": 15622.17,
+          "pnl": -9377.83,
+          "btc_px": 50704.9297,
           "starting_capital": 25000.0,
-          "pnl_pct": -38.76828,
-          "nav_index": 61.23172
+          "pnl_pct": -37.51132,
+          "nav_index": 62.48868
         }
       ],
       "household_bh": [
@@ -40962,13 +40962,13 @@
         },
         {
           "ts": "2026-12-09T08:25:38-05:00",
-          "nav": 110400.97,
-          "pnl": -14599.03,
+          "nav": 110721.23,
+          "pnl": -14278.77,
           "equity_nav": 95099.06,
-          "crypto_nav": 15301.91,
+          "crypto_nav": 15622.17,
           "starting_capital": 125000.0,
-          "pnl_pct": -11.679224,
-          "nav_index": 88.320776
+          "pnl_pct": -11.423016,
+          "nav_index": 88.576984
         },
         {
           "ts": "2026-12-09T08:25:51-05:00",
@@ -40981,14 +40981,14 @@
           "nav_index": 88.325592
         },
         {
-          "ts": "2026-12-09T08:25:52-05:00",
-          "nav": 110406.99,
-          "pnl": -14593.01,
-          "equity_nav": 95099.06,
-          "crypto_nav": 15307.93,
+          "ts": "2026-12-09T11:30:14-05:00",
+          "nav": 110704.16,
+          "pnl": -14295.84,
+          "equity_nav": 95081.99,
+          "crypto_nav": 15622.17,
           "starting_capital": 125000.0,
-          "pnl_pct": -11.674408,
-          "nav_index": 88.325592
+          "pnl_pct": -11.436672,
+          "nav_index": 88.563328
         }
       ],
       "bh_5050": [
@@ -49234,13 +49234,13 @@
         },
         {
           "ts": "2026-12-09T08:25:38-05:00",
-          "nav": 97691.69,
-          "pnl": -27308.31,
+          "nav": 98492.34,
+          "pnl": -26507.66,
           "spy_leg": 59436.91,
-          "btc_leg": 38254.77,
+          "btc_leg": 39055.42,
           "starting_capital": 125000.0,
-          "pnl_pct": -21.846648,
-          "nav_index": 78.153352
+          "pnl_pct": -21.206128,
+          "nav_index": 78.793872
         },
         {
           "ts": "2026-12-09T08:25:51-05:00",
@@ -49253,14 +49253,14 @@
           "nav_index": 78.165392
         },
         {
-          "ts": "2026-12-09T08:25:52-05:00",
-          "nav": 97706.74,
-          "pnl": -27293.26,
-          "spy_leg": 59436.91,
-          "btc_leg": 38269.82,
+          "ts": "2026-12-09T11:30:14-05:00",
+          "nav": 98481.67,
+          "pnl": -26518.33,
+          "spy_leg": 59426.24,
+          "btc_leg": 39055.42,
           "starting_capital": 125000.0,
-          "pnl_pct": -21.834608,
-          "nav_index": 78.165392
+          "pnl_pct": -21.214664,
+          "nav_index": 78.785336
         }
       ],
       "active_equity": [
@@ -52247,6 +52247,14 @@
           "starting_capital": 97113.41,
           "pnl_pct": -3.422164,
           "nav_index": 96.577836
+        },
+        {
+          "ts": "2026-12-09T11:30:14-05:00",
+          "nav": 93235.95,
+          "pnl": -3877.46,
+          "starting_capital": 97113.41,
+          "pnl_pct": -3.992713,
+          "nav_index": 96.007287
         }
       ],
       "active_crypto": [
@@ -54921,6 +54929,14 @@
           "starting_capital": 27886.59,
           "pnl_pct": -21.383647,
           "nav_index": 78.616353
+        },
+        {
+          "ts": "2026-12-09T11:30:14-05:00",
+          "nav": 22170.2,
+          "pnl": -5716.39,
+          "starting_capital": 27886.59,
+          "pnl_pct": -20.498706,
+          "nav_index": 79.501294
         }
       ],
       "active_household": [
@@ -59183,314 +59199,324 @@
           "starting_capital": 125000.0,
           "pnl_pct": -7.42924,
           "nav_index": 92.57076
+        },
+        {
+          "ts": "2026-12-09T11:30:14-05:00",
+          "nav": 115406.15,
+          "pnl": -9593.85,
+          "equity_nav": 93235.95,
+          "crypto_nav": 22170.2,
+          "starting_capital": 125000.0,
+          "pnl_pct": -7.67508,
+          "nav_index": 92.32492
         }
       ]
     },
     "active_start": "2026-09-24",
     "note": "Active series starts 2026-09-24. Buy-and-hold baselines: equity SPY 100% ($100k), crypto BTC 100% ($25k), household = stacked SPY+BTC ($125k), plus a 50/50 SPY+BTC B&H ($62.5k each, $125k). Distinct from Monday SPY-at-80% shadow."
   },
-  "nav": 97369.78,
+  "nav": 96887.27,
   "cash": 19976.07,
-  "total_pnl": -2630.22,
+  "total_pnl": -3112.73,
   "holdings": [
     {
       "ticker": "AAPL",
       "shares": 23.0,
       "avg_cost": 336.13,
       "cost_basis": 7730.99,
-      "last_price": 354.05,
-      "market_value": 8143.15,
-      "unrealized_pnl": 412.16,
-      "unrealized_pnl_pct": 5.3313,
+      "last_price": 352.035,
+      "market_value": 8096.81,
+      "unrealized_pnl": 365.82,
+      "unrealized_pnl_pct": 4.7318,
       "sector": "tech",
       "stale": false,
-      "weight_pct": 8.3631
+      "weight_pct": 8.3569
     },
     {
       "ticker": "ALL",
       "shares": 2.0,
       "avg_cost": 266.78,
       "cost_basis": 533.56,
-      "last_price": 266.73,
-      "market_value": 533.46,
-      "unrealized_pnl": -0.1,
-      "unrealized_pnl_pct": -0.0187,
+      "last_price": 266.37,
+      "market_value": 532.74,
+      "unrealized_pnl": -0.82,
+      "unrealized_pnl_pct": -0.1537,
       "sector": "financials",
       "stale": false,
-      "weight_pct": 0.5479
+      "weight_pct": 0.5499
     },
     {
       "ticker": "APA",
       "shares": 14.0,
       "avg_cost": 47.07,
       "cost_basis": 658.98,
-      "last_price": 44.69,
-      "market_value": 625.66,
-      "unrealized_pnl": -33.32,
-      "unrealized_pnl_pct": -5.0563,
+      "last_price": 44.805,
+      "market_value": 627.27,
+      "unrealized_pnl": -31.71,
+      "unrealized_pnl_pct": -4.812,
       "sector": "energy",
       "stale": false,
-      "weight_pct": 0.6426
+      "weight_pct": 0.6474
     },
     {
       "ticker": "BRK-B",
       "shares": 13.0,
       "avg_cost": 530.52,
       "cost_basis": 6896.76,
-      "last_price": 577.37,
-      "market_value": 7505.81,
-      "unrealized_pnl": 609.05,
-      "unrealized_pnl_pct": 8.831,
+      "last_price": 572.64,
+      "market_value": 7444.32,
+      "unrealized_pnl": 547.56,
+      "unrealized_pnl_pct": 7.9394,
       "sector": "financials",
       "stale": false,
-      "weight_pct": 7.7086
+      "weight_pct": 7.6835
     },
     {
       "ticker": "CF",
       "shares": 6.0,
       "avg_cost": 118.79,
       "cost_basis": 712.74,
-      "last_price": 116.58,
-      "market_value": 699.48,
-      "unrealized_pnl": -13.26,
-      "unrealized_pnl_pct": -1.8604,
+      "last_price": 118.315,
+      "market_value": 709.89,
+      "unrealized_pnl": -2.85,
+      "unrealized_pnl_pct": -0.3999,
       "sector": "materials",
       "stale": false,
-      "weight_pct": 0.7184
+      "weight_pct": 0.7327
     },
     {
       "ticker": "ECHO",
       "shares": 7.0,
       "avg_cost": 91.355,
       "cost_basis": 639.49,
-      "last_price": 94.93,
-      "market_value": 664.51,
-      "unrealized_pnl": 25.02,
-      "unrealized_pnl_pct": 3.9125,
+      "last_price": 95.87,
+      "market_value": 671.09,
+      "unrealized_pnl": 31.6,
+      "unrealized_pnl_pct": 4.9414,
       "sector": "communication_services",
       "stale": false,
-      "weight_pct": 0.6825
+      "weight_pct": 0.6927
     },
     {
       "ticker": "EIX",
       "shares": 11.0,
       "avg_cost": 62.42,
       "cost_basis": 686.62,
-      "last_price": 63.45,
-      "market_value": 697.95,
-      "unrealized_pnl": 11.33,
-      "unrealized_pnl_pct": 1.6501,
+      "last_price": 63.37,
+      "market_value": 697.07,
+      "unrealized_pnl": 10.45,
+      "unrealized_pnl_pct": 1.5219,
       "sector": "utilities",
       "stale": false,
-      "weight_pct": 0.7168
+      "weight_pct": 0.7195
     },
     {
       "ticker": "EOG",
       "shares": 4.0,
       "avg_cost": 152.06,
       "cost_basis": 608.24,
-      "last_price": 149.72,
-      "market_value": 598.88,
-      "unrealized_pnl": -9.36,
-      "unrealized_pnl_pct": -1.5389,
+      "last_price": 149.42,
+      "market_value": 597.68,
+      "unrealized_pnl": -10.56,
+      "unrealized_pnl_pct": -1.7362,
       "sector": "energy",
       "stale": false,
-      "weight_pct": 0.6151
+      "weight_pct": 0.6169
     },
     {
       "ticker": "EQT",
       "shares": 13.0,
       "avg_cost": 52.2895,
       "cost_basis": 679.76,
-      "last_price": 50.46,
-      "market_value": 655.98,
-      "unrealized_pnl": -23.78,
-      "unrealized_pnl_pct": -3.4983,
+      "last_price": 51.44,
+      "market_value": 668.72,
+      "unrealized_pnl": -11.04,
+      "unrealized_pnl_pct": -1.6241,
       "sector": "energy",
       "stale": false,
-      "weight_pct": 0.6737
+      "weight_pct": 0.6902
     },
     {
       "ticker": "EXE",
       "shares": 8.0,
       "avg_cost": 87.48,
       "cost_basis": 699.84,
-      "last_price": 83.82,
-      "market_value": 670.56,
-      "unrealized_pnl": -29.28,
-      "unrealized_pnl_pct": -4.1838,
+      "last_price": 85.33,
+      "market_value": 682.64,
+      "unrealized_pnl": -17.2,
+      "unrealized_pnl_pct": -2.4577,
       "sector": "energy",
       "stale": false,
-      "weight_pct": 0.6887
+      "weight_pct": 0.7046
     },
     {
       "ticker": "FIS",
       "shares": 24.0,
       "avg_cost": 27.645,
       "cost_basis": 663.48,
-      "last_price": 25.19,
-      "market_value": 604.56,
-      "unrealized_pnl": -58.92,
-      "unrealized_pnl_pct": -8.8804,
+      "last_price": 24.8657,
+      "market_value": 596.78,
+      "unrealized_pnl": -66.7,
+      "unrealized_pnl_pct": -10.0535,
       "sector": "financials",
       "stale": false,
-      "weight_pct": 0.6209
+      "weight_pct": 0.616
     },
     {
       "ticker": "FSLR",
       "shares": 4.0,
       "avg_cost": 150.49,
       "cost_basis": 601.96,
-      "last_price": 145.04,
-      "market_value": 580.16,
-      "unrealized_pnl": -21.8,
-      "unrealized_pnl_pct": -3.6215,
+      "last_price": 146.4,
+      "market_value": 585.6,
+      "unrealized_pnl": -16.36,
+      "unrealized_pnl_pct": -2.7178,
       "sector": "information_technology",
       "stale": false,
-      "weight_pct": 0.5958
+      "weight_pct": 0.6044
     },
     {
       "ticker": "META",
       "shares": 17.0,
       "avg_cost": 677.5,
       "cost_basis": 11517.5,
-      "last_price": 660.62,
-      "market_value": 11230.54,
-      "unrealized_pnl": -286.96,
-      "unrealized_pnl_pct": -2.4915,
+      "last_price": 651.7,
+      "market_value": 11078.9,
+      "unrealized_pnl": -438.6,
+      "unrealized_pnl_pct": -3.8081,
       "sector": "communication",
       "stale": false,
-      "weight_pct": 11.5339
+      "weight_pct": 11.4348
     },
     {
       "ticker": "MU",
       "shares": 1.0,
       "avg_cost": 703.055,
       "cost_basis": 703.05,
-      "last_price": 665.15,
-      "market_value": 665.15,
-      "unrealized_pnl": -37.9,
-      "unrealized_pnl_pct": -5.3908,
+      "last_price": 734.675,
+      "market_value": 734.67,
+      "unrealized_pnl": 31.62,
+      "unrealized_pnl_pct": 4.4983,
       "sector": "information_technology",
       "stale": false,
-      "weight_pct": 0.6831
+      "weight_pct": 0.7583
     },
     {
       "ticker": "NEM",
       "shares": 6.0,
       "avg_cost": 106.47,
       "cost_basis": 638.82,
-      "last_price": 111.36,
-      "market_value": 668.16,
-      "unrealized_pnl": 29.34,
-      "unrealized_pnl_pct": 4.5928,
+      "last_price": 112.385,
+      "market_value": 674.31,
+      "unrealized_pnl": 35.49,
+      "unrealized_pnl_pct": 5.5556,
       "sector": "materials",
       "stale": false,
-      "weight_pct": 0.6862
+      "weight_pct": 0.696
     },
     {
       "ticker": "OXY",
       "shares": 12.0,
       "avg_cost": 55.28,
       "cost_basis": 663.36,
-      "last_price": 54.42,
-      "market_value": 653.04,
-      "unrealized_pnl": -10.32,
-      "unrealized_pnl_pct": -1.5557,
+      "last_price": 54.58,
+      "market_value": 654.96,
+      "unrealized_pnl": -8.4,
+      "unrealized_pnl_pct": -1.2663,
       "sector": "energy",
       "stale": false,
-      "weight_pct": 0.6707
+      "weight_pct": 0.676
     },
     {
       "ticker": "SNDK",
       "shares": 7.0,
       "avg_cost": 89.91,
       "cost_basis": 629.37,
-      "last_price": 89.6,
-      "market_value": 627.2,
-      "unrealized_pnl": -2.17,
-      "unrealized_pnl_pct": -0.3448,
+      "last_price": 92.255,
+      "market_value": 645.78,
+      "unrealized_pnl": 16.41,
+      "unrealized_pnl_pct": 2.6082,
       "sector": "information_technology",
       "stale": false,
-      "weight_pct": 0.6441
+      "weight_pct": 0.6665
     },
     {
       "ticker": "TROW",
       "shares": 6.0,
       "avg_cost": 105.535,
       "cost_basis": 633.21,
-      "last_price": 101.33,
-      "market_value": 607.98,
-      "unrealized_pnl": -25.23,
-      "unrealized_pnl_pct": -3.9845,
+      "last_price": 102.39,
+      "market_value": 614.34,
+      "unrealized_pnl": -18.87,
+      "unrealized_pnl_pct": -2.9801,
       "sector": "financials",
       "stale": false,
-      "weight_pct": 0.6244
+      "weight_pct": 0.6341
     },
     {
       "ticker": "TSLA",
       "shares": 21.0,
       "avg_cost": 409.5285,
       "cost_basis": 8600.1,
-      "last_price": 364.7,
-      "market_value": 7658.7,
-      "unrealized_pnl": -941.4,
-      "unrealized_pnl_pct": -10.9464,
+      "last_price": 356.98,
+      "market_value": 7496.58,
+      "unrealized_pnl": -1103.52,
+      "unrealized_pnl_pct": -12.8315,
       "sector": "consumer_disc",
       "stale": false,
-      "weight_pct": 7.8656
+      "weight_pct": 7.7374
     },
     {
       "ticker": "XLP",
       "shares": 91.0,
       "avg_cost": 93.555,
       "cost_basis": 8513.51,
-      "last_price": 91.98,
-      "market_value": 8370.18,
-      "unrealized_pnl": -143.33,
-      "unrealized_pnl_pct": -1.6836,
+      "last_price": 91.005,
+      "market_value": 8281.45,
+      "unrealized_pnl": -232.06,
+      "unrealized_pnl_pct": -2.7257,
       "sector": "consumer_staples",
       "stale": false,
-      "weight_pct": 8.5963
+      "weight_pct": 8.5475
     },
     {
       "ticker": "XLU",
       "shares": 191.0,
       "avg_cost": 44.4,
       "cost_basis": 8480.4,
-      "last_price": 43.72,
-      "market_value": 8350.52,
-      "unrealized_pnl": -129.88,
-      "unrealized_pnl_pct": -1.5315,
+      "last_price": 43.545,
+      "market_value": 8317.09,
+      "unrealized_pnl": -163.31,
+      "unrealized_pnl_pct": -1.9257,
       "sector": "utilities",
       "stale": false,
-      "weight_pct": 8.5761
+      "weight_pct": 8.5843
     },
     {
       "ticker": "XLV",
       "shares": 44.0,
       "avg_cost": 168.39,
       "cost_basis": 7409.16,
-      "last_price": 185.1,
-      "market_value": 8144.4,
-      "unrealized_pnl": 735.24,
-      "unrealized_pnl_pct": 9.9234,
+      "last_price": 183.815,
+      "market_value": 8087.86,
+      "unrealized_pnl": 678.7,
+      "unrealized_pnl_pct": 9.1603,
       "sector": "health",
       "stale": false,
-      "weight_pct": 8.3644
+      "weight_pct": 8.3477
     },
     {
       "ticker": "XLY",
       "shares": 72.0,
       "avg_cost": 117.875,
       "cost_basis": 8487.0,
-      "last_price": 117.19,
-      "market_value": 8437.68,
-      "unrealized_pnl": -49.32,
-      "unrealized_pnl_pct": -0.5811,
+      "last_price": 116.87,
+      "market_value": 8414.64,
+      "unrealized_pnl": -72.36,
+      "unrealized_pnl_pct": -0.8526,
       "sector": "consumer_disc",
       "stale": false,
-      "weight_pct": 8.6656
+      "weight_pct": 8.685
     }
   ]
 }

@@ -1,25 +1,30 @@
 {
-  "as_of": "2026-12-09T08:25:52-05:00",
-  "baseline_nav": 97706.74,
+  "as_of": "2026-12-09T11:30:14-05:00",
+  "baseline_nav": 98481.67,
   "days_left": 22,
   "sleeves": {
     "Momentum": {
-      "nav": 113883.01,
-      "gap": 16176.27,
-      "gap_pct": 16.556,
-      "gap_change_7d": 4657.33,
-      "equity_gap": 432.87,
-      "crypto_gap": 15743.41,
+      "nav": 113590.49,
+      "gap": 15108.82,
+      "gap_pct": 15.342,
+      "gap_change_7d": 3589.88,
+      "equity_gap": -38.97,
+      "crypto_gap": 15147.8,
       "positions": [
         [
           "BTC",
-          -4833.1,
+          -4658.28,
           "held"
         ],
         [
           "AVAX",
           -1595.99,
           "closed"
+        ],
+        [
+          "TSLA",
+          -1103.52,
+          "held"
         ],
         [
           "SOL",
@@ -32,11 +37,6 @@
           "closed"
         ],
         [
-          "TSLA",
-          -941.4,
-          "held"
-        ],
-        [
           "NVDA",
           -769.93,
           "closed"
@@ -47,33 +47,33 @@
           "closed"
         ],
         [
+          "META",
+          -632.78,
+          "held"
+        ],
+        [
           "ETH",
           -611.24,
           "closed"
         ],
         [
           "LINK",
-          -546.91,
-          "held"
-        ],
-        [
-          "META",
-          -481.14,
+          -531.74,
           "held"
         ],
         [
           "Equity unattributed",
-          -388.75,
+          -388.74,
           "fills without realized P&L, rounding"
         ],
         [
           "XLP",
-          -143.33,
+          -232.06,
           "held"
         ],
         [
           "XLU",
-          -129.88,
+          -163.31,
           "held"
         ],
         [
@@ -82,19 +82,19 @@
           "closed"
         ],
         [
+          "XLY",
+          -72.36,
+          "held"
+        ],
+        [
           "FIS",
-          -58.92,
+          -66.7,
           "held"
         ],
         [
           "XLI",
           -55.28,
           "closed"
-        ],
-        [
-          "XLY",
-          -49.32,
-          "held"
         ],
         [
           "XLE",
@@ -107,18 +107,8 @@
           "closed"
         ],
         [
-          "MU",
-          -37.9,
-          "held"
-        ],
-        [
           "APA",
-          -33.32,
-          "held"
-        ],
-        [
-          "EXE",
-          -29.28,
+          -31.71,
           "held"
         ],
         [
@@ -128,17 +118,17 @@
         ],
         [
           "TROW",
-          -25.23,
+          -18.87,
           "held"
         ],
         [
-          "EQT",
-          -23.78,
+          "EXE",
+          -17.2,
           "held"
         ],
         [
           "FSLR",
-          -21.8,
+          -16.36,
           "held"
         ],
         [
@@ -147,28 +137,28 @@
           "closed"
         ],
         [
-          "CF",
-          -13.26,
-          "held"
-        ],
-        [
-          "OXY",
-          -10.32,
+          "EQT",
+          -11.04,
           "held"
         ],
         [
           "EOG",
-          -9.36,
+          -10.56,
           "held"
         ],
         [
-          "SNDK",
-          -2.17,
+          "OXY",
+          -8.4,
+          "held"
+        ],
+        [
+          "CF",
+          -2.85,
           "held"
         ],
         [
           "ALL",
-          -0.1,
+          -0.82,
           "held"
         ],
         [
@@ -178,7 +168,12 @@
         ],
         [
           "EIX",
-          11.33,
+          10.45,
+          "held"
+        ],
+        [
+          "SNDK",
+          16.41,
           "held"
         ],
         [
@@ -188,12 +183,17 @@
         ],
         [
           "ECHO",
-          25.02,
+          31.6,
+          "held"
+        ],
+        [
+          "MU",
+          31.62,
           "held"
         ],
         [
           "NEM",
-          29.34,
+          35.49,
           "held"
         ],
         [
@@ -212,48 +212,48 @@
           "fills without realized P&L, rounding"
         ],
         [
+          "AAPL",
+          390.28,
+          "held"
+        ],
+        [
           "AMZN",
           404.43,
           "closed"
         ],
         [
-          "AAPL",
-          436.62,
-          "held"
-        ],
-        [
           "BRK-B",
-          657.38,
+          595.89,
           "held"
         ],
         [
           "XLV",
-          868.76,
+          812.22,
           "held"
         ]
       ],
-      "equity_pnl": -2630.22,
-      "crypto_pnl": -8486.77,
-      "spy_leg_pnl": -3063.09,
-      "btc_leg_pnl": -24230.18,
-      "drawdown": -11.63,
+      "equity_pnl": -3112.73,
+      "crypto_pnl": -8296.78,
+      "spy_leg_pnl": -3073.76,
+      "btc_leg_pnl": -23444.58,
+      "drawdown": -11.86,
       "max_drawdown": -12.9,
       "top": "META",
-      "top_pct": 9.9,
-      "crypto_share": 14.5,
-      "crypto_dd": -38.6301
+      "top_pct": 9.8,
+      "crypto_share": 14.7,
+      "crypto_dd": -37.924
     },
     "Active": {
-      "nav": 115713.45,
-      "gap": 18006.71,
-      "gap_pct": 18.429,
-      "gap_change_7d": 6264.99,
-      "equity_gap": -260.29,
-      "crypto_gap": 18267.01,
+      "nav": 115406.15,
+      "gap": 16924.48,
+      "gap_pct": 17.185,
+      "gap_change_7d": 5182.76,
+      "equity_gap": -803.7,
+      "crypto_gap": 17728.19,
       "positions": [
         [
           "BTC",
-          -5712.67,
+          -5465.89,
           "held"
         ],
         [
@@ -268,12 +268,12 @@
         ],
         [
           "META",
-          -802.05,
+          -989.37,
           "held"
         ],
         [
           "XLRE",
-          -519.38,
+          -506.64,
           "held"
         ],
         [
@@ -308,7 +308,7 @@
         ],
         [
           "XLU",
-          -248.74,
+          -271.14,
           "held"
         ],
         [
@@ -357,6 +357,11 @@
           "closed"
         ],
         [
+          "XLC",
+          25.81,
+          "held"
+        ],
+        [
           "XLV",
           46.63,
           "closed"
@@ -370,11 +375,6 @@
           "SPY",
           51.4,
           "closed"
-        ],
-        [
-          "XLC",
-          92.37,
-          "held"
         ],
         [
           "XLF",
@@ -403,25 +403,25 @@
         ],
         [
           "XLP",
-          921.13,
+          758.3,
           "held"
         ],
         [
           "BRK-B",
-          1193.5,
+          1065.79,
           "held"
         ]
       ],
-      "equity_pnl": -3323.38,
-      "crypto_pnl": -5963.17,
-      "spy_leg_pnl": -3063.09,
-      "btc_leg_pnl": -24230.18,
-      "drawdown": -9.08,
+      "equity_pnl": -3877.46,
+      "crypto_pnl": -5716.39,
+      "spy_leg_pnl": -3073.76,
+      "btc_leg_pnl": -23444.58,
+      "drawdown": -9.32,
       "max_drawdown": -9.83,
       "top": "BRK-B",
-      "top_pct": 13.5,
-      "crypto_share": 18.9,
-      "crypto_dd": -25.4423
+      "top_pct": 13.4,
+      "crypto_share": 19.2,
+      "crypto_dd": -24.6031
     }
   },
   "experiments": [
@@ -429,8 +429,8 @@
       "name": "Momentum crypto v2 (BTC 50% core + top-2 alts) vs old top-4",
       "sleeve": "Momentum crypto",
       "hypothesis": "A 50% BTC core plus the top 2 momentum alts beats the old equal top-4 momentum book.",
-      "result": "v2 -32.9% vs old top-4 -34.3% since 10/12. Lead +1.5 pts.",
-      "lead_pts": 1.49,
+      "result": "v2 -32.1% vs old top-4 -33.8% since 10/12. Lead +1.7 pts.",
+      "lead_pts": 1.75,
       "decide": "2026-11-09",
       "days": -30,
       "status": "won"
@@ -439,8 +439,8 @@
       "name": "Relative-strength alt filter",
       "sleeve": "Momentum crypto",
       "hypothesis": "An alt keeps its 15% slot only if its 63d return beats BTC's; otherwise the slot goes to BTC.",
-      "result": "Shadow -32.0% vs live v2 -28.7% since 10/26.",
-      "lead_pts": -3.37,
+      "result": "Shadow -31.0% vs live v2 -27.8% since 10/26.",
+      "lead_pts": -3.13,
       "decide": "2026-11-23",
       "days": -16,
       "status": "dropped"
@@ -459,8 +459,8 @@
       "name": "Weekly shadow book vs monthly live equity",
       "sleeve": "Momentum equity",
       "hypothesis": "Monthly rebalancing does as well as weekly with less turnover.",
-      "result": "Monthly live -4.8% vs weekly shadow -3.1% since 10/19. Live lead -1.7 pts.",
-      "lead_pts": -1.7,
+      "result": "Monthly live -5.2% vs weekly shadow -3.7% since 10/19. Live lead -1.5 pts.",
+      "lead_pts": -1.49,
       "decide": "2027-01-04",
       "days": 26,
       "status": "running"
@@ -479,8 +479,8 @@
       "name": "Kronos-small regime filter for crypto alts",
       "sleeve": "Momentum crypto",
       "hypothesis": "Holding BTC instead of alts when Kronos paths are scattered (choppy) beats live v2.",
-      "result": "Shadow -27.7% vs live v2 -26.5% since 11/02. Lead -1.2 pts.",
-      "lead_pts": -1.18,
+      "result": "Shadow -26.8% vs live v2 -25.6% since 11/02. Lead -1.1 pts.",
+      "lead_pts": -1.12,
       "decide": "2026-12-07",
       "days": -2,
       "status": "killed"
@@ -489,8 +489,8 @@
       "name": "Equal-weight universe at 80% invested (monthly)",
       "sleeve": "Momentum equity",
       "hypothesis": "Equal-weighting the equity universe at 80% invested beats live monthly momentum with less selection risk.",
-      "result": "Shadow -2.8% vs live equity -2.9% since 11/09. Lead +0.1 pts.",
-      "lead_pts": 0.07,
+      "result": "Shadow -2.9% vs live equity -3.3% since 11/09. Lead +0.5 pts.",
+      "lead_pts": 0.46,
       "decide": "2026-12-07",
       "days": -2,
       "status": "dropped"
@@ -499,8 +499,8 @@
       "name": "BTC 200d trend gate for crypto",
       "sleeve": "Momentum crypto",
       "hypothesis": "When BTC is below its 200-day SMA, holding 40% BTC and 60% cash (no alts) beats live v2 with less drawdown.",
-      "result": "Shadow -9.0% vs live v2 -14.0% since 11/16. Lead +5.0 pts.",
-      "lead_pts": 5.01,
+      "result": "Shadow -8.2% vs live v2 -13.0% since 11/16. Lead +4.8 pts.",
+      "lead_pts": 4.8,
       "decide": "2026-12-14",
       "days": 5,
       "status": "shadow"
@@ -509,8 +509,8 @@
       "name": "SPY core 40% + top-4 momentum (equity)",
       "sleeve": "Momentum equity",
       "hypothesis": "A 40% SPY core with the top-4 momentum names at 10% each (20% cash) beats the live 8-name monthly momentum book, which has trailed SPY over 1 to 3 years.",
-      "result": "Shadow +1.1% vs live equity +0.0% since 11/23. Lead +1.1 pts.",
-      "lead_pts": 1.12,
+      "result": "Shadow +0.8% vs live equity -0.5% since 11/23. Lead +1.3 pts.",
+      "lead_pts": 1.29,
       "decide": "2027-01-04",
       "days": 26,
       "status": "shadow"
@@ -539,8 +539,8 @@
       "name": "Value + quality top-20 at 80% invested (equity shadow)",
       "sleeve": "Momentum equity",
       "hypothesis": "A full-sleeve value + quality book (top 20 at 4% each, 20% cash, quarterly) beats the live momentum equity sleeve.",
-      "result": "Shadow -0.9% vs live equity -1.8% since 11/30. Lead +0.9 pts.",
-      "lead_pts": 0.92,
+      "result": "Shadow -0.2% vs live equity -2.3% since 11/30. Lead +2.1 pts.",
+      "lead_pts": 2.1,
       "decide": "2026-12-28",
       "days": 19,
       "status": "shadow"
@@ -651,7 +651,7 @@
       "Momentum equity",
       19976.07,
       20,
-      502.11,
+      598.62,
       73.6,
       245.0
     ],
@@ -659,7 +659,7 @@
       "Momentum crypto",
       5631.0,
       20,
-      2328.35,
+      2290.36,
       63.8,
       313.6
     ],
@@ -667,7 +667,7 @@
       "Active equity",
       16592.83,
       18,
-      132.68,
+      229.92,
       268.3,
       1937.2
     ],
@@ -675,7 +675,7 @@
       "Active crypto",
       9901.79,
       20,
-      5517.11,
+      5467.75,
       10.4,
       641.4
     ]
@@ -683,9 +683,9 @@
   "routines": [
     {
       "name": "Daily mark (8:09 AM)",
-      "last": "Wed 12/09 08:27 AM ET",
+      "last": "Wed 12/09 08:28 AM ET",
       "ok": true,
-      "detail": "expected for Tue 12/08"
+      "detail": "expected for Wed 12/09"
     },
     {
       "name": "Market-hours refresh (11:23 AM, 3:23 PM)",
@@ -695,9 +695,9 @@
     },
     {
       "name": "End-of-day summary (5:14 PM)",
-      "last": "Tue 12/08 05:23 PM ET",
-      "ok": true,
-      "detail": "Read box_mirror at 6fb87ff (2026-12-08T15:33:09-05:00 marks; Marvin not reachable, used box mirror). Active booked 2 fills: SELL 84 XLI @ $166.83 (daily_ema_trend_broken, about $14,013.72, realized -$480.48); BUY 21 META @ $661.93 (ema_bullish_cross, about $13,900.53); net realized P&L -$480.48. Crypto 15m disabled, no crypto fills. Mom HH $113,593.98 (+$138.46 vs Monday 12/07 15:25 ET), Active HH $115,347.00 (+$190.15). Mom +$17,376.66 ahead of bh_5050 $96,217.32; Active +$19,129.68 ahead. Active leads by $1,753.02 (was $1,701.33 at prior EOD). No new live rule changes at the close. No price failures."
+      "last": "Fri 11/27 05:18 PM ET",
+      "ok": false,
+      "detail": "Read box_mirror at 0b9d50b (2026-11-27T15:31:31-05:00 marks; Marvin not reachable, used box mirror). Active booked no fills (net realized P&L $0). Crypto 15m disabled, no crypto fills. Mom HH $117,314.99 (+$1,210.52 vs Thursday 11/26 08:13 ET), Active HH $119,020.71 (+$168.21). Mom +$11,547.50 ahead of bh_5050 $105,767.49; Active +$13,253.22 ahead. Active leads by $1,705.72 (was $2,748.03 at prior EOD). No new live rule changes at the close. No price failures."
     },
     {
       "name": "Weekly update (Monday)",
@@ -707,18 +707,18 @@
     }
   ],
   "baseline_dd": [
-    -25.28,
+    -24.68,
     -27.46
   ],
   "warnings": [
-    "Active equity free cash above its 20% floor is $132.68, under the $1,000 minimum order, so new buy signals are skipped until something is sold. A fix is pending.",
-    "Momentum crypto is 38.6% below its peak.",
-    "Active crypto is 25.4% below its peak."
+    "Active equity free cash above its 20% floor is $229.92, under the $1,000 minimum order, so new buy signals are skipped until something is sold. A fix is pending.",
+    "Momentum crypto is 37.9% below its peak.",
+    "Active crypto is 24.6% below its peak."
   ],
   "spy_start": {
     "momentum": 761.69,
     "active": 767.81,
-    "spy_ret": -4.9009,
+    "spy_ret": -4.918,
     "rule": "last print at or before sleeve start (same as B&H series)"
   }
 }

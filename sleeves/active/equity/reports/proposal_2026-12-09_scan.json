@@ -1,0 +1,154 @@
+{
+  "signal_mode": "daily",
+  "mark_only": true,
+  "as_of": "2026-12-09T11:30:08.689643-05:00",
+  "mode": "auto_book",
+  "executed": false,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 93241.24,
+  "cash_before": 16592.83,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 4,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "BRK-B",
+      "close": 572.640015,
+      "ema_fast": 576.189492,
+      "ema_slow": 568.693536,
+      "strength": 0.86982,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLP",
+      "close": 91.004997,
+      "ema_fast": 91.664784,
+      "ema_slow": 90.546637,
+      "strength": 0.81197,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLU",
+      "close": 43.549999,
+      "ema_fast": 43.889939,
+      "ema_slow": 43.473966,
+      "strength": 0.736939,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 111.264999,
+      "ema_fast": 109.247244,
+      "ema_slow": 107.717114,
+      "strength": 0.649241,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 44.115002,
+      "ema_fast": 43.953896,
+      "ema_slow": 43.626087,
+      "strength": 0.553513,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLV",
+      "close": 183.809998,
+      "ema_fast": 183.916821,
+      "ema_slow": 182.561775,
+      "strength": 0.42557,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "AAPL",
+      "close": 352.049988,
+      "ema_fast": 351.031057,
+      "ema_slow": 348.735625,
+      "strength": 0.32425,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLI",
+      "close": 167.779999,
+      "ema_fast": 167.6592,
+      "ema_slow": 167.208019,
+      "strength": 0.138113,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 651.830017,
+      "ema_fast": 638.546397,
+      "ema_slow": 635.812768,
+      "strength": 0.115459,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "AMZN",
+      "close": 258.579987,
+      "ema_fast": 257.610339,
+      "ema_slow": 257.220414,
+      "strength": 0.045428,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    },
+    {
+      "ticker": "TLT",
+      "close": 80.915001,
+      "ema_fast": 80.616034,
+      "ema_slow": 80.585169,
+      "strength": 0.040064,
+      "bullish_cross": true,
+      "bearish_cross": false,
+      "last_bar": "2026-12-09 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [],
+  "notes": [
+    "daily_mode_mark_only:outside_eval_window_15:00-16:00"
+  ],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "summary": {
+    "n_planned": 0,
+    "n_buys": 0,
+    "n_sells": 0,
+    "booked": false
+  }
+}
