@@ -1,0 +1,84 @@
+{
+  "signal_mode": "daily",
+  "mark_only": true,
+  "as_of": "2026-12-10T11:26:09.468013-05:00",
+  "mode": "auto_book",
+  "executed": false,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 92618.79,
+  "cash_before": 16361.16,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 4,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "XLC",
+      "close": 110.059998,
+      "ema_fast": 109.406174,
+      "ema_slow": 107.872794,
+      "strength": 0.639157,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-10 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 43.709999,
+      "ema_fast": 43.922196,
+      "ema_slow": 43.63663,
+      "strength": 0.471863,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-10 00:00:00-05:00"
+    },
+    {
+      "ticker": "TLT",
+      "close": 81.364998,
+      "ema_fast": 80.710245,
+      "ema_slow": 80.456022,
+      "strength": 0.330387,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-10 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 654.275024,
+      "ema_fast": 641.307961,
+      "ema_slow": 636.964045,
+      "strength": 0.178207,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-10 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [],
+  "notes": [
+    "daily_mode_mark_only:outside_eval_window_15:00-16:00"
+  ],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "summary": {
+    "n_planned": 0,
+    "n_buys": 0,
+    "n_sells": 0,
+    "booked": false
+  }
+}
