@@ -1,0 +1,163 @@
+{
+  "signal_mode": "daily",
+  "mark_only": false,
+  "as_of": "2026-12-10T15:28:22.274496-05:00",
+  "mode": "auto_book",
+  "executed": true,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 92175.11,
+  "cash_before": 16361.16,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 1,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "XLC",
+      "close": 109.165001,
+      "ema_fast": 109.243448,
+      "ema_slow": 107.815052,
+      "strength": 0.581375,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-10 00:00:00-05:00"
+    },
+    {
+      "ticker": "TLT",
+      "close": 81.404999,
+      "ema_fast": 80.717518,
+      "ema_slow": 80.458603,
+      "strength": 0.330202,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-10 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 644.960022,
+      "ema_fast": 639.614324,
+      "ema_slow": 636.363077,
+      "strength": 0.130438,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-10 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [
+    {
+      "ticker": "BRK-B",
+      "side": "SELL",
+      "shares": 27.0,
+      "price": 563.275024,
+      "dollars": 15208.43,
+      "sector": "financials",
+      "reason": "daily_ema_trend_broken",
+      "signal": "ema_trend_exit",
+      "stop_price": 498.594011,
+      "ema_fast": 573.670329,
+      "ema_slow": 568.274546,
+      "last_bar": "2026-12-10 00:00:00-05:00",
+      "cap_exempt": true,
+      "realized_pnl": 575.78
+    },
+    {
+      "ticker": "XLP",
+      "side": "SELL",
+      "shares": 167.0,
+      "price": 89.910004,
+      "dollars": 15014.97,
+      "sector": "consumer_staples",
+      "reason": "daily_ema_trend_broken",
+      "signal": "ema_trend_exit",
+      "stop_price": 81.19,
+      "ema_fast": 91.403006,
+      "ema_slow": 90.5288,
+      "last_bar": "2026-12-10 00:00:00-05:00",
+      "cap_exempt": true,
+      "realized_pnl": 277.22
+    },
+    {
+      "ticker": "XLRE",
+      "side": "SELL",
+      "shares": 283.0,
+      "price": 43.439999,
+      "dollars": 12293.52,
+      "sector": "real_estate",
+      "reason": "daily_ema_trend_broken",
+      "signal": "ema_trend_exit",
+      "stop_price": 40.696201,
+      "ema_fast": 43.873105,
+      "ema_slow": 43.619211,
+      "last_bar": "2026-12-10 00:00:00-05:00",
+      "cap_exempt": true,
+      "realized_pnl": -224.99
+    }
+  ],
+  "notes": [],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "entries_today_at_book": 0,
+  "entries_today_after": 0,
+  "exits_today_after": 3,
+  "booked_fills": [
+    {
+      "ticker": "BRK-B",
+      "side": "SELL",
+      "shares": 27,
+      "price": 563.275024,
+      "dollars": 15208.43,
+      "sector": "financials",
+      "realized_pnl": 575.78,
+      "reason": "daily_ema_trend_broken",
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    },
+    {
+      "ticker": "XLP",
+      "side": "SELL",
+      "shares": 167,
+      "price": 89.910004,
+      "dollars": 15014.97,
+      "sector": "consumer_staples",
+      "realized_pnl": 277.22,
+      "reason": "daily_ema_trend_broken",
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    },
+    {
+      "ticker": "XLRE",
+      "side": "SELL",
+      "shares": 283,
+      "price": 43.439999,
+      "dollars": 12293.52,
+      "sector": "real_estate",
+      "realized_pnl": -224.99,
+      "reason": "daily_ema_trend_broken",
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    }
+  ],
+  "nav_after": 92175.11,
+  "cash_after": 58878.08,
+  "summary": {
+    "n_planned": 3,
+    "n_buys": 0,
+    "n_sells": 3,
+    "booked": true,
+    "cash_after": 58878.08,
+    "nav_after": 92175.11
+  }
+}
