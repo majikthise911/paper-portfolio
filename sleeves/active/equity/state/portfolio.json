@@ -1,55 +1,67 @@
 {
-  "as_of": "2026-12-11T11:25:43-05:00",
+  "as_of": "2026-12-11T15:26:58-05:00",
   "currency": "USD",
   "sleeve": "active_equity",
-  "cash": 58878.08,
+  "cash": 44899.5,
   "positions": {
     "XLC": {
       "shares": 128,
       "avg_cost": 110.934998,
       "cost_basis": 14199.68,
-      "last_price": 111.385,
-      "market_value": 14257.28,
+      "last_price": 110.87,
+      "market_value": 14191.36,
       "sector": "communication",
       "opened_at": "2026-12-01T15:29:39.184890-05:00",
-      "unrealized_pnl": -226.56,
+      "unrealized_pnl": -8.32,
       "stop_price": 102.060198,
-      "weight": 0.151593
+      "weight": 0.152269
     },
     "META": {
       "shares": 21,
       "avg_cost": 661.929993,
       "cost_basis": 13900.53,
-      "last_price": 683.38,
-      "market_value": 14350.98,
+      "last_price": 681.72,
+      "market_value": 14316.12,
       "sector": "communication",
       "opened_at": "2026-12-08T15:33:04.479897-05:00",
-      "unrealized_pnl": -356.37,
+      "unrealized_pnl": 415.59,
       "stop_price": 608.975594,
-      "weight": 0.146939
+      "weight": 0.153607
     },
     "TLT": {
       "shares": 71,
       "avg_cost": 81.370003,
       "cost_basis": 5777.27,
-      "last_price": 81.99,
-      "market_value": 5821.29,
+      "last_price": 81.885,
+      "market_value": 5813.84,
       "sector": "bonds",
       "opened_at": "2026-12-09T15:24:13.014396-05:00",
-      "unrealized_pnl": 2.48,
+      "unrealized_pnl": 36.57,
       "stop_price": 74.860403,
-      "weight": 0.062704
+      "weight": 0.062381
+    },
+    "XLRE": {
+      "shares": 319,
+      "avg_cost": 43.82,
+      "cost_basis": 13978.58,
+      "last_price": 43.82,
+      "market_value": 13978.58,
+      "sector": "real_estate",
+      "opened_at": "2026-12-11T15:26:55.172541-05:00",
+      "unrealized_pnl": 0.0,
+      "stop_price": 40.3144,
+      "weight": 0.149986
     }
   },
-  "nav": 93307.63,
+  "nav": 93199.39,
   "starting_capital": 97113.41,
   "peak_nav": 100050.54,
-  "spy_last_close": 710.045,
-  "total_pnl": -3805.78,
-  "total_pnl_pct": -3.9189,
-  "drawdown_pct": -6.7395,
-  "last_trade_batch": "active_auto_2026-12-10_152822",
-  "notes": "Active auto-book 2026-12-10T15:28:22.274496-05:00: 0 BUY / 3 SELL under standing order. Strategy equity_daily_ema_trend. Paper only.",
+  "spy_last_close": 705.705,
+  "total_pnl": -3914.02,
+  "total_pnl_pct": -4.0304,
+  "drawdown_pct": -6.8477,
+  "last_trade_batch": "active_auto_2026-12-11_152655",
+  "notes": "Active auto-book 2026-12-11T15:26:55.172541-05:00: 1 BUY / 0 SELL under standing order. Strategy equity_daily_ema_trend. Paper only.",
   "transfers": [
     {
       "ts": "2026-12-07T09:01:13-05:00",

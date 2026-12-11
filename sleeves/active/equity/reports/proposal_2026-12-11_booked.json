@@ -1,0 +1,119 @@
+{
+  "signal_mode": "daily",
+  "mark_only": false,
+  "as_of": "2026-12-11T15:26:55.172541-05:00",
+  "mode": "auto_book",
+  "executed": true,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 93199.4,
+  "cash_before": 58878.08,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 3,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "XLC",
+      "close": 110.870003,
+      "ema_fast": 109.593482,
+      "ema_slow": 108.034175,
+      "strength": 0.639635,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-11 00:00:00-05:00"
+    },
+    {
+      "ticker": "TLT",
+      "close": 81.885002,
+      "ema_fast": 80.951358,
+      "ema_slow": 80.55938,
+      "strength": 0.509373,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-11 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 43.82,
+      "ema_fast": 43.853036,
+      "ema_slow": 43.62794,
+      "strength": 0.356835,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-11 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 681.719971,
+      "ema_fast": 647.921467,
+      "ema_slow": 639.553678,
+      "strength": 0.323532,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-11 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [
+    {
+      "ticker": "XLRE",
+      "side": "BUY",
+      "shares": 319.0,
+      "price": 43.82,
+      "dollars": 13978.58,
+      "sector": "real_estate",
+      "reason": "ema_trend_long",
+      "signal": "ema_trend_long",
+      "stop_price": 40.3144,
+      "ema_fast": 43.853036,
+      "ema_slow": 43.62794,
+      "strength": 0.356835,
+      "bullish_cross": false,
+      "last_bar": "2026-12-11 00:00:00-05:00"
+    }
+  ],
+  "notes": [],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "entries_today_at_book": 0,
+  "entries_today_after": 1,
+  "exits_today_after": 0,
+  "booked_fills": [
+    {
+      "ticker": "XLRE",
+      "side": "BUY",
+      "shares": 319,
+      "price": 43.82,
+      "dollars": 13978.58,
+      "sector": "real_estate",
+      "reason": "ema_trend_long",
+      "stop_price": 40.3144,
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    }
+  ],
+  "nav_after": 93199.4,
+  "cash_after": 44899.5,
+  "summary": {
+    "n_planned": 1,
+    "n_buys": 1,
+    "n_sells": 0,
+    "booked": true,
+    "cash_after": 44899.5,
+    "nav_after": 93199.4
+  }
+}
