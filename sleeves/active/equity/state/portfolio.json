@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-11T15:26:58-05:00",
+  "as_of": "2026-12-14T08:54:35-05:00",
   "currency": "USD",
   "sleeve": "active_equity",
-  "cash": 44899.5,
+  "cash": 42012.95,
   "positions": {
     "XLC": {
       "shares": 128,
       "avg_cost": 110.934998,
       "cost_basis": 14199.68,
-      "last_price": 110.87,
-      "market_value": 14191.36,
+      "last_price": 110.98,
+      "market_value": 14205.44,
       "sector": "communication",
       "opened_at": "2026-12-01T15:29:39.184890-05:00",
       "unrealized_pnl": -8.32,
@@ -20,8 +20,8 @@
       "shares": 21,
       "avg_cost": 661.929993,
       "cost_basis": 13900.53,
-      "last_price": 681.72,
-      "market_value": 14316.12,
+      "last_price": 687.34,
+      "market_value": 14434.14,
       "sector": "communication",
       "opened_at": "2026-12-08T15:33:04.479897-05:00",
       "unrealized_pnl": 415.59,
@@ -32,8 +32,8 @@
       "shares": 71,
       "avg_cost": 81.370003,
       "cost_basis": 5777.27,
-      "last_price": 81.885,
-      "market_value": 5813.84,
+      "last_price": 81.78,
+      "market_value": 5806.38,
       "sector": "bonds",
       "opened_at": "2026-12-09T15:24:13.014396-05:00",
       "unrealized_pnl": 36.57,
@@ -44,8 +44,8 @@
       "shares": 319,
       "avg_cost": 43.82,
       "cost_basis": 13978.58,
-      "last_price": 43.82,
-      "market_value": 13978.58,
+      "last_price": 43.57,
+      "market_value": 13898.83,
       "sector": "real_estate",
       "opened_at": "2026-12-11T15:26:55.172541-05:00",
       "unrealized_pnl": 0.0,
@@ -53,13 +53,13 @@
       "weight": 0.149986
     }
   },
-  "nav": 93199.39,
-  "starting_capital": 97113.41,
-  "peak_nav": 100050.54,
-  "spy_last_close": 705.705,
-  "total_pnl": -3914.02,
-  "total_pnl_pct": -4.0304,
-  "drawdown_pct": -6.8477,
+  "nav": 90357.74,
+  "starting_capital": 94226.86,
+  "peak_nav": 97163.99,
+  "spy_last_close": 705.29,
+  "total_pnl": -3869.12,
+  "total_pnl_pct": -4.1062,
+  "drawdown_pct": -7.0049,
   "last_trade_batch": "active_auto_2026-12-11_152655",
   "notes": "Active auto-book 2026-12-11T15:26:55.172541-05:00: 1 BUY / 0 SELL under standing order. Strategy equity_daily_ema_trend. Paper only.",
   "transfers": [
@@ -68,6 +68,12 @@
       "to": "active_crypto",
       "dollars": 2886.59,
       "purpose": "btc_accum tranche_1"
+    },
+    {
+      "ts": "2026-12-14T08:51:48-05:00",
+      "to": "active_crypto",
+      "dollars": 2886.55,
+      "purpose": "btc_accum tranche_2"
     }
   ]
 }

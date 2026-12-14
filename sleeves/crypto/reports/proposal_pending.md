@@ -1,17 +1,17 @@
-# Crypto v2 proposal 2026-12-07
+# Crypto v2 proposal 2026-12-14
 
-As of 2026-12-07T08:55:33-05:00 (America/New_York). Proposal only, nothing booked.
+As of 2026-12-14T08:53:24-05:00 (America/New_York). Proposal only, nothing booked.
 
-Rule: BTC core 50%, top 1 alts at 15% each, rest cash (floor 20%).
+Rule: BTC core 40%, top 0 alts at 15% each, rest cash (floor 20%).
 
-Satellite 63d ranks: LINK-USD -45.94%
-Selected: LINK-USD
+Satellite 63d ranks: LINK-USD -42.76%
+Selected: 
 
-NAV $15,984.72, cash before $6,361.63.
+NAV $15,979.61, cash before $5,631.00.
 
 | Side | Ticker | Qty | Price | Dollars | Reason |
 |---|---|---|---|---|---|
-| BUY | BTC-USD | 0.015825 | $46,582.9688 | $737.18 | new_or_topup |
-- Hold LINK-USD at 14.81% (target 15%, within_band)
+| SELL | BTC-USD | 0.035536 | $47,041.9883 | $1,671.68 | trim_to_target |
+| SELL | LINK-USD | 315.970767 | $7.2320 | $2,285.10 | not_in_target |
 
-Cash after $5,624.45 (35.19%).
+Cash after $9,587.78 (60.00%).

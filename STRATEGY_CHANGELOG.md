@@ -274,3 +274,9 @@ Format per entry: date (America/New_York), what changed, why, Jordan approval no
 **Logic:** Equity v4 monthly rebalance booked after the open: sold MSFT, XLE, XLK (realized $-1,981.86); bought XLP 91, XLY 72, XLU 191 at 8.75% NAV each. Cash 20.5%. Monthly cadence kept (inside the line by 0.06 pts). Crypto v2: BUY 0.015663 BTC ($730.63) toward the 50% core; LINK held; other alts fail the 252d filter. BTC accumulation satellite built (decided 12/04): tranche 1 BUY 0.061882 BTC @ $46,646.72 ($2,886.59) funded by transfer from Active equity cash; Active equity min_cash_pct 0.20 to 0.1755. Killed Kronos regime and gate + Kronos (both past kill lines; Kronos labels look like artifacts). Dropped equal-weight 80% (no edge in 4 weeks).
 
 **How to judge:** BTC accumulation vs cash on 2027-03-01. Trend gate 12/14 (already past its promote bar). VQ checkpoint 12/14, judge 12/28. SPY core and monthly vs weekly 2027-01-04.
+
+## 2026-12-14 weekly pass
+
+- Momentum crypto rule v3: BTC 200d trend gate promoted from shadow at its judge date (gap +5.77 pts vs v2, smaller drawdown). Below the 200d SMA the sleeve holds 40% BTC and 60% cash with no alts. scripts/crypto_allocate.py applies it from sleeves/crypto/config/rules.json trend_gate. Booked: sold 0.035536 BTC and all LINK. Plain v2 shadow started as the control, judge 2027-01-11 (revert if v3 trails by >2 pts).
+- BTC accumulation tranche 2 booked in Active ($2,886.55). Active equity min_cash_pct 0.1755 to 0.1492.
+- No equity trades (not a first Monday). Weekly shadow now past the revert line (-1.71 pts, +1.71 pts drawdown); judged at 01/04 per config/rules.json.

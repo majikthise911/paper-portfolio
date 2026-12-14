@@ -1,37 +1,28 @@
 {
-  "as_of": "2026-12-11T15:26:58-05:00",
+  "as_of": "2026-12-14T08:54:35-05:00",
   "currency": "USD",
   "sleeve": "crypto",
-  "cash": 5631.0,
+  "cash": 9586.91,
   "positions": {
     "BTC-USD": {
-      "shares": 0.171411,
+      "shares": 0.135875,
       "avg_cost": 77878.4325,
-      "cost_basis": 13349.22,
+      "cost_basis": 10581.73,
       "sector": "layer1",
       "opened_at": "2026-10-12T09:31:47-04:00",
-      "last_price": 46466.5,
-      "market_value": 7964.87
-    },
-    "LINK-USD": {
-      "shares": 315.970767,
-      "avg_cost": 9.114,
-      "cost_basis": 2879.76,
-      "sector": "oracle",
-      "opened_at": "2026-11-16T08:50:35-05:00",
-      "last_price": 7.117,
-      "market_value": 2248.76
+      "last_price": 46992.269531,
+      "market_value": 6385.07
     }
   },
-  "nav": 15844.63,
+  "nav": 15971.98,
   "starting_capital": 25000.0,
-  "notes": "Rule v2 weekly rebalance 2026-12-07: BTC core topped up toward 50%; LINK held in band; ETH, SOL, AVAX fail the 252d filter so the second alt slot sits in cash.",
+  "notes": "Rule v3 2026-12-14: BTC 200d trend gate promoted from shadow. BTC -32.38% vs its 200d SMA, so 40% BTC, 60% cash, no alts. Trimmed BTC, sold LINK.",
   "peak_nav": 26907.7,
-  "btc_last_close": 46466.5,
-  "total_pnl": -9155.37,
-  "total_pnl_pct": -36.6215,
-  "drawdown_pct": -41.1149,
-  "last_trade_batch": "crypto_v2_2026-12-07",
+  "btc_last_close": 46992.2695,
+  "total_pnl": -9028.02,
+  "total_pnl_pct": -36.1121,
+  "drawdown_pct": -40.6416,
+  "last_trade_batch": "crypto_v3_2026-12-14",
   "seed_confirmed_usd": 25000.0,
   "universe_confirmed": [
     "BTC-USD",

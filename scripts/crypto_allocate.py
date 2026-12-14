@@ -57,7 +57,19 @@ def live_price(ticker: str):
     return None
 
 
-def plan(pf: dict, rules: dict, screen: dict, prices: dict) -> dict:
+def btc_gate(rules: dict, btc_px: float):
+    """Rule v3 (2026-12-14): BTC 200d trend gate. Returns gate info dict or None if disabled."""
+    g = rules.get("trend_gate") or {}
+    if not g.get("enabled"):
+        return None
+    c = yf.Ticker(BTC).history(period="2y", interval="1d")["Close"].dropna()
+    n = int(g.get("sma_days", 200))
+    sma = float(c.iloc[-n:].mean())
+    return {"sma": round(sma, 2), "btc": round(btc_px, 2), "below": btc_px < sma,
+            "btc_vs_sma_pct": round((btc_px / sma - 1) * 100, 2), "btc_pct_when_below": float(g.get("btc_pct_when_below", 0.4))}
+
+
+def plan(pf: dict, rules: dict, screen: dict, prices: dict, gate: dict | None = None) -> dict:
     caps = rules["position_caps"]
     core_w = float(caps.get("btc_core_pct", 0.5))
     sat_n = int(caps.get("satellite_top_n", 2))
@@ -81,6 +93,9 @@ def plan(pf: dict, rules: dict, screen: dict, prices: dict) -> dict:
     targets = {BTC: core_w}
     for t in sats:
         targets[t] = sat_w
+    if gate and gate["below"]:
+        sats = []
+        targets = {BTC: gate["btc_pct_when_below"]}
     if sum(targets.values()) > 1.0 - min_cash + 1e-9:
         raise SystemExit("targets exceed max invested; check rules")
 
@@ -162,7 +177,9 @@ def main():
         print(f"Price failure on held/core names {failed}; not proposing.", file=sys.stderr)
         sys.exit(2)
 
-    p = plan(pf, rules, screen, prices)
+    gate = btc_gate(rules, prices[BTC])
+    p = plan(pf, rules, screen, prices, gate)
+    p["trend_gate"] = gate
     now = datetime.now(TZ)
     day = now.strftime("%Y-%m-%d")
     proposal = {

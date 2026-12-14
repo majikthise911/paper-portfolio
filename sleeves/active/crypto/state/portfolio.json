@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-11T15:26:58-05:00",
+  "as_of": "2026-12-14T08:54:35-05:00",
   "currency": "USD",
   "sleeve": "active_crypto",
   "cash": 9901.79,
   "positions": {
     "BTC-USD": {
-      "shares": 0.241957,
-      "avg_cost": 73315.7131,
-      "cost_basis": 17739.25,
-      "last_price": 46466.5,
-      "market_value": 11242.89,
+      "shares": 0.303414,
+      "avg_cost": 67979.0649,
+      "cost_basis": 20625.8,
+      "last_price": 46992.269531,
+      "market_value": 14258.11,
       "sector": "layer1",
       "opened_at": "2026-10-12T09:31:47-04:00",
       "role": "core",
@@ -20,21 +20,21 @@
           "avg_cost": 82480.4296875
         },
         "btc_accum": {
-          "shares": 0.061882,
-          "cost_basis": 2886.59,
-          "avg_cost": 46646.6824
+          "shares": 0.123339,
+          "cost_basis": 5773.14,
+          "avg_cost": 46807.0926
         }
       }
     }
   },
-  "nav": 21144.68,
-  "starting_capital": 27886.59,
-  "peak_nav": 29404.64,
-  "btc_last_close": 46466.5,
-  "total_pnl": -6741.91,
-  "total_pnl_pct": -24.1762,
-  "drawdown_pct": -28.0907,
-  "last_trade_batch": "btc_accum_2026-12-07_tranche_1",
+  "nav": 24159.9,
+  "starting_capital": 30773.14,
+  "peak_nav": 32291.19,
+  "btc_last_close": 46992.2695,
+  "total_pnl": -6613.24,
+  "total_pnl_pct": -21.4903,
+  "drawdown_pct": -25.1811,
+  "last_trade_batch": "btc_accum_2026-12-14",
   "seed_confirmed_usd": 25000.0,
   "universe_confirmed": [
     "BTC-USD",
@@ -50,6 +50,12 @@
       "frm": "active_equity",
       "dollars": 2886.59,
       "purpose": "btc_accum tranche_1"
+    },
+    {
+      "ts": "2026-12-14T08:51:48-05:00",
+      "frm": "active_equity",
+      "dollars": 2886.55,
+      "purpose": "btc_accum"
     }
   ],
   "btc_accum_note": "BTC accumulation satellite lot lives in positions['BTC-USD'].lots.btc_accum. Exempt from the 20% cash floor; floor math uses NAV excluding this lot."

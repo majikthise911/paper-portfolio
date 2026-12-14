@@ -1,0 +1,24 @@
+{
+  "method": "Plain crypto v2 (BTC 50% core + top-2 alts 15%, 252d filter, no trend gate), simulated weekly at Monday prices, never booked. Control for live v3.",
+  "start": "2026-12-14",
+  "start_nav": 15974.16,
+  "shares": {
+    "BTC-USD": 0.171411,
+    "LINK-USD": 315.970767
+  },
+  "cash": 5631.0,
+  "peak_nav": 15974.16,
+  "as_of": "2026-12-14T08:53:43-05:00",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "nav": 15974.16,
+      "live_v3_nav": 15974.16,
+      "targets": {
+        "BTC-USD": 0.5,
+        "LINK-USD": 0.15
+      }
+    }
+  ],
+  "judge": "2027-01-11: revert live to plain v2 if live v3 trails this shadow by more than 2 pts."
+}

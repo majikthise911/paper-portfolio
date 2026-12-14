@@ -1,8 +1,8 @@
 {
   "note": "Routines that do not commit (EOD summary) record their last run here. Commit-based routines are read from git log by scripts/scoreboard.py.",
   "eod_summary": {
-    "last_run": "2026-12-10T17:23:48-05:00",
+    "last_run": "2026-12-11T17:15:45-05:00",
     "status": "sent",
-    "detail": "Read box_mirror at b84e7ca (2026-12-10T15:28:26-05:00 marks; Marvin not reachable, used box mirror). Active booked 3 fills: SELL 27 BRK-B @ $563.28 (daily_ema_trend_broken, about $15,208.43, realized +$575.78); SELL 167 XLP @ $89.91 (daily_ema_trend_broken, about $15,014.97, realized +$277.22); SELL 283 XLRE @ $43.44 (daily_ema_trend_broken, about $12,293.52, realized -$224.99); net realized P&L +$628.01. Crypto 15m disabled, no crypto fills. Mom HH $111,369.53 (-$1,315.94 vs Wednesday 12/09 15:24 ET), Active HH $113,554.29 (-$1,137.83). Mom +$17,047.00 ahead of bh_5050 $94,322.53; Active +$19,231.76 ahead. Active leads by $2,184.76 (was $2,006.65 at prior EOD). No new live rule changes at the close. No price failures."
+    "detail": "Read box_mirror at c931dbc (2026-12-11T15:26:58-05:00 marks; origin and box mirror in sync after git fetch; Marvin not reachable, used box mirror). Active booked 1 fill: BUY 319 XLRE @ $43.82 (ema_trend_long, about $13,978.58); net realized P&L $0.00. Crypto 15m disabled, no crypto fills. Mom HH $111,457.56 (+$88.03 vs Thursday 12/10 15:28 ET), Active HH $114,452.31 (+$898.02). Mom +$17,760.60 ahead of bh_5050 $93,696.96; Active +$20,755.35 ahead. Active leads by $2,994.75 (was $2,184.76 at prior EOD). No new live rule changes at the close. No price failures."
   }
 }

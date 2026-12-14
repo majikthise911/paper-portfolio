@@ -3,15 +3,15 @@
   "start": "2026-11-16",
   "start_nav": 19198.38,
   "shares": {
-    "BTC-USD": 0.146797
+    "BTC-USD": 0.145349
   },
-  "cash": 10180.89,
+  "cash": 10248.96,
   "peak_nav": 19198.38,
-  "as_of": "2026-12-07T09:33:12-05:00",
+  "as_of": "2026-12-14T08:53:44-05:00",
   "backtest": "reports/crypto_trend_gate_backtest_2026-11-16.json",
   "gate_state": {
     "btc_below_sma200": true,
-    "btc_vs_sma200_pct": -34.46
+    "btc_vs_sma200_pct": -32.43
   },
   "history": [
     {
@@ -42,6 +42,14 @@
       "date": "2026-12-07",
       "nav": 16968.11,
       "live_v2_nav": 15991.49,
+      "targets": {
+        "BTC-USD": 0.4
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "nav": 17081.57,
+      "live_v2_nav": 15974.16,
       "targets": {
         "BTC-USD": 0.4
       }

@@ -1,5 +1,5 @@
 {
-  "strategy_name": "btc_core_plus_momentum_top2",
+  "strategy_name": "btc_core_plus_momentum_top2_trend_gate",
   "sleeve": "crypto",
   "long_only": true,
   "no_shorts": true,
@@ -30,7 +30,7 @@
     "core_band_pct": 0.01,
     "satellite_band_pct": 0.02,
     "min_trade_usd": 100.0,
-    "sizing_script": "scripts/crypto_allocate.py (v2 logic since 2026-10-19)"
+    "sizing_script": "scripts/crypto_allocate.py (v3 gate since 2026-12-14)"
   },
   "rebalance": {
     "cadence": "weekly",
@@ -49,7 +49,7 @@
     "standing_order": "2026-10-05 Jordan: Paper decides and books; Jordan may override."
   },
   "starting_capital_proposed": 25000.0,
-  "rule_version": 2,
+  "rule_version": 3,
   "review": {
     "shadow": "state/portfolio.json shadow_old_top4",
     "judge_mondays": [
@@ -59,5 +59,15 @@
       "2026-11-09"
     ],
     "revert_if_trails_old_by_pts": 2.0
+  },
+  "trend_gate": {
+    "enabled": true,
+    "adopted": "2026-12-14",
+    "sma_days": 200,
+    "btc_pct_when_below": 0.4,
+    "rule": "At each Monday rebalance, if BTC-USD is below its 200-day SMA the sleeve holds 40% BTC and 60% cash with no alts; otherwise normal v2 (BTC 50% + top-2 alts 15% each, 252d filter).",
+    "source": "Shadow sleeves/crypto/state/shadow_trend_gate.json 11/16 to 12/14: shadow -11.04% vs live v2 -16.82% (gap +5.78 pts, promote bar +1.5); Monday drawdown -11.62% vs -17.01%.",
+    "kill_if": "Revert to plain v2 if live v3 trails a plain-v2 shadow by more than 2 pts over 4 Mondays (shadow state sleeves/crypto/state/shadow_v2_plain.json)",
+    "judge": "2027-01-11"
   }
 }

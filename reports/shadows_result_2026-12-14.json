@@ -1,0 +1,88 @@
+{
+  "live": {
+    "equity_nav": 95569.05,
+    "crypto_nav": 15974.16
+  },
+  "weekly_shadow": {
+    "shadow_nav": 97314.69,
+    "shadow_ret_pct": -4.7,
+    "live_ret_pct": -6.41,
+    "gap_pts": -1.71,
+    "live_monday_dd_pct": -6.41,
+    "shadow_monday_dd_pct": -4.7,
+    "trades": [
+      [
+        "SELL",
+        "TSLA",
+        23,
+        349.17
+      ],
+      [
+        "BUY",
+        "TLT",
+        102,
+        81.77
+      ]
+    ]
+  },
+  "trend_gate": {
+    "nav": 17081.57,
+    "ret_pct": -11.03,
+    "live_v2_ret_pct": -16.79,
+    "gap_vs_v2_pts": 5.77,
+    "btc": 47008.3086,
+    "sma200": 69569.49,
+    "btc_vs_sma200_pct": -32.43,
+    "targets": {
+      "BTC-USD": 0.4
+    },
+    "shadow_monday_dd_pct": -11.62,
+    "v2_monday_dd_pct": -16.98
+  },
+  "spy_core": {
+    "nav": 96122.36,
+    "ret_pct": -1.26,
+    "live_ret_pct": -1.83,
+    "gap_pts": 0.57,
+    "shadow_monday_dd_pct": -2.94,
+    "live_monday_dd_pct": -3.72
+  },
+  "vq_satellite": {
+    "value": 9193.97,
+    "cost": 9752.48,
+    "ret_on_cost_pct": -5.73,
+    "momentum_core_ret_since_1130_pct": -4.01,
+    "core_since_1207_close_pct": -2.02,
+    "gap_pts": -1.71,
+    "core_names": [
+      "AAPL",
+      "BRK-B",
+      "META",
+      "TSLA",
+      "XLP",
+      "XLU",
+      "XLV",
+      "XLY"
+    ]
+  },
+  "vq_shadow_keys": [
+    "method",
+    "start",
+    "start_ts",
+    "start_nav",
+    "start_spy",
+    "start_prices",
+    "targets",
+    "shares",
+    "cash",
+    "peak_nav",
+    "history",
+    "screen",
+    "backtest",
+    "next_rebalance",
+    "judge",
+    "as_of",
+    "last_prices",
+    "latest"
+  ]
+}
