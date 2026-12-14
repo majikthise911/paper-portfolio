@@ -1,0 +1,129 @@
+{
+  "signal_mode": "daily",
+  "mark_only": false,
+  "as_of": "2026-12-14T15:25:26.543851-05:00",
+  "mode": "auto_book",
+  "executed": true,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 89651.27,
+  "cash_before": 42012.95,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 3,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "TLT",
+      "close": 82.285004,
+      "ema_fast": 81.178219,
+      "ema_slow": 80.664374,
+      "strength": 0.674914,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-14 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 109.165001,
+      "ema_fast": 109.53194,
+      "ema_slow": 108.11377,
+      "strength": 0.573813,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-14 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 661.782471,
+      "ema_fast": 651.277691,
+      "ema_slow": 641.326986,
+      "strength": 0.37424,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-14 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 43.653702,
+      "ema_fast": 43.779603,
+      "ema_slow": 43.614514,
+      "strength": 0.265808,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-14 00:00:00-05:00"
+    },
+    {
+      "ticker": "AVGO",
+      "close": 351.329987,
+      "ema_fast": 331.273,
+      "ema_slow": 330.483327,
+      "strength": 0.041461,
+      "bullish_cross": true,
+      "bearish_cross": false,
+      "last_bar": "2026-12-14 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [
+    {
+      "ticker": "AVGO",
+      "side": "BUY",
+      "shares": 38.0,
+      "price": 351.329987,
+      "dollars": 13350.54,
+      "sector": "tech",
+      "reason": "ema_bullish_cross",
+      "signal": "ema_trend_long",
+      "stop_price": 323.223588,
+      "ema_fast": 331.273,
+      "ema_slow": 330.483327,
+      "strength": 0.041461,
+      "bullish_cross": true,
+      "last_bar": "2026-12-14 00:00:00-05:00"
+    }
+  ],
+  "notes": [],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "entries_today_at_book": 0,
+  "entries_today_after": 1,
+  "exits_today_after": 0,
+  "booked_fills": [
+    {
+      "ticker": "AVGO",
+      "side": "BUY",
+      "shares": 38,
+      "price": 351.329987,
+      "dollars": 13350.54,
+      "sector": "tech",
+      "reason": "ema_bullish_cross",
+      "stop_price": 323.223588,
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    }
+  ],
+  "nav_after": 89651.27,
+  "cash_after": 28662.41,
+  "summary": {
+    "n_planned": 1,
+    "n_buys": 1,
+    "n_sells": 0,
+    "booked": true,
+    "cash_after": 28662.41,
+    "nav_after": 89651.27
+  }
+}
