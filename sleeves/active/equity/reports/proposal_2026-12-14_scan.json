@@ -1,15 +1,15 @@
 {
   "signal_mode": "daily",
   "mark_only": true,
-  "as_of": "2026-12-14T08:51:52.256830-05:00",
+  "as_of": "2026-12-14T11:30:54.157838-05:00",
   "mode": "auto_book",
   "executed": false,
   "strategy": "equity_daily_ema_trend",
   "sleeve": "active_equity",
-  "nav_before": 90357.74,
+  "nav_before": 90197.39,
   "cash_before": 42012.95,
-  "session": "outside_RTH",
-  "in_rth": false,
+  "session": "US_RTH",
+  "in_rth": true,
   "fills_today_before": 0,
   "entries_today_before": 0,
   "max_new_trades_per_day": 4,
@@ -25,40 +25,59 @@
   "data_failures": [],
   "signals_detected": [
     {
-      "ticker": "XLC",
-      "close": 110.980003,
-      "ema_fast": 109.613482,
-      "ema_slow": 108.041272,
-      "strength": 0.644739,
+      "ticker": "TLT",
+      "close": 82.224998,
+      "ema_fast": 81.167309,
+      "ema_slow": 80.660502,
+      "strength": 0.67678,
       "bullish_cross": false,
       "bearish_cross": false,
-      "last_bar": "2026-12-11 00:00:00-05:00"
+      "last_bar": "2026-12-14 00:00:00-05:00"
     },
     {
-      "ticker": "TLT",
-      "close": 81.779999,
-      "ema_fast": 80.932267,
-      "ema_slow": 80.552606,
-      "strength": 0.493367,
+      "ticker": "XLC",
+      "close": 110.410004,
+      "ema_fast": 109.758304,
+      "ema_slow": 108.194093,
+      "strength": 0.661984,
       "bullish_cross": false,
       "bearish_cross": false,
-      "last_bar": "2026-12-11 00:00:00-05:00"
+      "last_bar": "2026-12-14 00:00:00-05:00"
     },
     {
       "ticker": "META",
-      "close": 687.340027,
-      "ema_fast": 648.943296,
-      "ema_slow": 639.916262,
-      "strength": 0.348444,
+      "close": 675.75,
+      "ema_fast": 653.817242,
+      "ema_slow": 642.228116,
+      "strength": 0.458408,
       "bullish_cross": false,
       "bearish_cross": false,
-      "last_bar": "2026-12-11 00:00:00-05:00"
+      "last_bar": "2026-12-14 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 43.959999,
+      "ema_fast": 43.835294,
+      "ema_slow": 43.634275,
+      "strength": 0.323657,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-14 00:00:00-05:00"
+    },
+    {
+      "ticker": "AVGO",
+      "close": 359.799988,
+      "ema_fast": 332.813,
+      "ema_slow": 331.029779,
+      "strength": 0.09378,
+      "bullish_cross": true,
+      "bearish_cross": false,
+      "last_bar": "2026-12-14 00:00:00-05:00"
     }
   ],
   "planned_trades": [],
   "notes": [
-    "daily_mode_mark_only:outside_eval_window_15:00-16:00",
-    "outside_RTH_no_new_entries"
+    "daily_mode_mark_only:outside_eval_window_15:00-16:00"
   ],
   "governance": {
     "paper_only": true,
