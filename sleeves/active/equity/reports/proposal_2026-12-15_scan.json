@@ -1,0 +1,94 @@
+{
+  "signal_mode": "daily",
+  "mark_only": true,
+  "as_of": "2026-12-15T11:31:14.996767-05:00",
+  "mode": "auto_book",
+  "executed": false,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 90032.32,
+  "cash_before": 28662.41,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 4,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "TLT",
+      "close": 82.040001,
+      "ema_fast": 81.343087,
+      "ema_slow": 80.756443,
+      "strength": 0.796825,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-15 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 109.235001,
+      "ema_fast": 109.431091,
+      "ema_slow": 108.167096,
+      "strength": 0.531614,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-15 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 672.789978,
+      "ema_fast": 654.464106,
+      "ema_slow": 642.769622,
+      "strength": 0.448935,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-15 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 43.7864,
+      "ema_fast": 43.763925,
+      "ema_slow": 43.618741,
+      "strength": 0.232917,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-15 00:00:00-05:00"
+    },
+    {
+      "ticker": "AVGO",
+      "close": 354.382507,
+      "ema_fast": 334.997209,
+      "ema_slow": 331.831474,
+      "strength": 0.170006,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-15 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [],
+  "notes": [
+    "daily_mode_mark_only:outside_eval_window_15:00-16:00"
+  ],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "summary": {
+    "n_planned": 0,
+    "n_buys": 0,
+    "n_sells": 0,
+    "booked": false
+  }
+}
