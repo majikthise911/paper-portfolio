@@ -76,3 +76,38 @@ Bypass the cache and fetch a fresh yfinance quote when:
 - any booking or fill path (Active `last_price` in `ema_scan_lib.py` does not use this cache)
 
 Historical yfinance series used for P&L charts and `bench_return_since` are not cached.
+
+## 5x Mode
+
+Approved by Jordan on 2026-12-15. Zero-loss tuning only. Every run, digest, number, and Page update stays the same in content. Routine prompts can say "follow RUNBOOK 5x section".
+
+1. Marvin probe, once per run. Run on Marvin (machineId 394debd9-d085-43e0-b11a-c6d68039a7c6):
+
+   ```
+   bash "/Volumes/Marvin SSD/Projects/paper-portfolio/scripts/host_probe.sh"
+   ```
+
+   It prints `MARVIN_OK` or `MARVIN_DOWN` within 8 seconds, even if the SSD hangs. If the Marvin shell call itself fails or times out, that is `MARVIN_DOWN`. On `MARVIN_OK`, work on Marvin as before. On `MARVIN_DOWN`, go straight to the box mirror at `/home/box/agent-data/paper-portfolio` and make no further Marvin attempts in that run. Report the fallback in one line, as today. Do not run the probe on the box; the Marvin path does not exist there, so it always prints `MARVIN_DOWN`.
+
+2. Price reuse. Already in place; nothing changed and the TTL stays 20 minutes. `scripts/mark.py`, `scripts/crypto_mark.py`, `scripts/dashboard.py`, and the value + quality shadow read last quotes through `scripts/price_cache.py`. A quote under 20 minutes old from the same market session is reused, and only missing or expired tickers are fetched. Each script prints a `PRICE_CACHE hits=... fetches=...` line at exit. The daily mark therefore reuses quotes from a refresh less than 20 minutes earlier. The 5:14 PM EOD summary reads the committed marks from the 3:23 PM refresh and fetches no prices. Booking paths and the 3:00-4:00 PM ET Active evaluation window still always fetch fresh quotes. Do not pass `--fresh-prices` in the daily mark or EOD.
+
+3. Weekly gating. At the start of the Monday pass run:
+
+   ```
+   .venv/bin/python scripts/weekly_gate.py
+   ```
+
+   - `BACKTEST RUN`: first Monday of the month. Run `scripts/method_backtest.py` as before.
+   - `BACKTEST REUSE`: any other Monday. Do not rerun the 1-year backtests. Use the printed last stored numbers and their date if a digest mentions them.
+   - Shadows are still scored every Monday. Keep, kill, or promote decisions fire only for trials marked `JUDGE DUE TODAY`, on that trial's judge date, using its rule in `state/experiments.json`.
+   - `KRONOS_SKIP`: do not run the manual Kronos regime step. Both Kronos trials were killed on 12/07 and nothing live depends on it. The Kronos files stay in the repo.
+
+4. Digest renderer. Prints the fixed numeric sections from state files: NAVs, change vs the prior close mark, vs SPY and BTC, vs the 50/50 baseline, Active lead, fills with realized P&L, top movers, and weekly scorecard lines. Read-only. Run it after marks and reports are current, then write the decisions, rule changes, and notes around its text. Do not retype its numbers.
+
+   ```
+   .venv/bin/python scripts/render_digest.py --kind daily
+   .venv/bin/python scripts/render_digest.py --kind eod
+   .venv/bin/python scripts/render_digest.py --kind weekly
+   ```
+
+   Optional: `--as-of <ISO timestamp>` renders an earlier mark, and `--prior <ISO timestamp>` sets the comparison mark. Defaults: daily and EOD compare with the prior trading day's close mark; weekly compares with the prior Monday close mark.
