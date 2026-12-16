@@ -1,12 +1,12 @@
 {
   "signal_mode": "daily",
-  "mark_only": true,
-  "as_of": "2026-12-16T11:28:59.680196-05:00",
+  "mark_only": false,
+  "as_of": "2026-12-16T15:23:30.194162-05:00",
   "mode": "auto_book",
   "executed": false,
   "strategy": "equity_daily_ema_trend",
   "sleeve": "active_equity",
-  "nav_before": 89388.68,
+  "nav_before": 90441.76,
   "cash_before": 28662.41,
   "session": "US_RTH",
   "in_rth": true,
@@ -26,39 +26,57 @@
   "signals_detected": [
     {
       "ticker": "TLT",
-      "close": 81.739998,
-      "ema_fast": 81.458394,
-      "ema_slow": 80.837401,
-      "strength": 0.840405,
+      "close": 81.565002,
+      "ema_fast": 81.426576,
+      "ema_slow": 80.826111,
+      "strength": 0.788982,
       "bullish_cross": false,
       "bearish_cross": false,
       "last_bar": "2026-12-16 00:00:00-05:00"
     },
     {
       "ticker": "META",
-      "close": 664.715027,
-      "ema_fast": 654.08609,
-      "ema_slow": 643.275923,
-      "strength": 0.418399,
+      "close": 678.150024,
+      "ema_fast": 656.528817,
+      "ema_slow": 644.142697,
+      "strength": 0.479395,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-16 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 108.845001,
+      "ema_fast": 109.142298,
+      "ema_slow": 108.136899,
+      "strength": 0.420119,
       "bullish_cross": false,
       "bearish_cross": false,
       "last_bar": "2026-12-16 00:00:00-05:00"
     },
     {
       "ticker": "AVGO",
-      "close": 352.380005,
-      "ema_fast": 337.498338,
-      "ema_slow": 332.889668,
-      "strength": 0.250493,
+      "close": 364.23999,
+      "ema_fast": 339.654699,
+      "ema_slow": 333.654828,
+      "strength": 0.326109,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-16 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 43.805,
+      "ema_fast": 43.730276,
+      "ema_slow": 43.614076,
+      "strength": 0.183619,
       "bullish_cross": false,
       "bearish_cross": false,
       "last_bar": "2026-12-16 00:00:00-05:00"
     }
   ],
   "planned_trades": [],
-  "notes": [
-    "daily_mode_mark_only:outside_eval_window_15:00-16:00"
-  ],
+  "notes": [],
   "governance": {
     "paper_only": true,
     "auto_book_under_standing_order": true,
