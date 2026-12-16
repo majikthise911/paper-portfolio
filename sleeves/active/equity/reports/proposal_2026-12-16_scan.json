@@ -1,0 +1,74 @@
+{
+  "signal_mode": "daily",
+  "mark_only": true,
+  "as_of": "2026-12-16T11:28:59.680196-05:00",
+  "mode": "auto_book",
+  "executed": false,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 89388.68,
+  "cash_before": 28662.41,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 4,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "TLT",
+      "close": 81.739998,
+      "ema_fast": 81.458394,
+      "ema_slow": 80.837401,
+      "strength": 0.840405,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-16 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 664.715027,
+      "ema_fast": 654.08609,
+      "ema_slow": 643.275923,
+      "strength": 0.418399,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-16 00:00:00-05:00"
+    },
+    {
+      "ticker": "AVGO",
+      "close": 352.380005,
+      "ema_fast": 337.498338,
+      "ema_slow": 332.889668,
+      "strength": 0.250493,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-16 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [],
+  "notes": [
+    "daily_mode_mark_only:outside_eval_window_15:00-16:00"
+  ],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "summary": {
+    "n_planned": 0,
+    "n_buys": 0,
+    "n_sells": 0,
+    "booked": false
+  }
+}
