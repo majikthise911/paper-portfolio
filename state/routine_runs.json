@@ -1,8 +1,8 @@
 {
   "note": "Routines that do not commit (EOD summary) record their last run here. Commit-based routines are read from git log by scripts/scoreboard.py.",
   "eod_summary": {
-    "last_run": "2026-12-14T17:23:49-05:00",
+    "last_run": "2026-12-15T17:23:15-05:00",
     "status": "sent",
-    "detail": "Read box_mirror at ea83e12 (2026-12-14T15:25:31-05:00 marks; origin and box mirror in sync after git fetch; Marvin not reachable, used box mirror). Active booked 2 fills: BUY 38 AVGO @ $351.33 (ema_bullish_cross, about $13,350.54); BUY 0.061457 BTC-USD @ $46,968.68 (book btc_accum, about $2,886.55); net realized P&L $0.00. Crypto 15m disabled, no crypto fills. Mom HH $111,257.55 (-$200.01 vs Friday 12/11 15:26 ET), Active HH $113,684.17 (-$768.14). Mom +$17,943.74 ahead of bh_5050 $93,313.81; Active +$20,370.36 ahead. Active leads by $2,426.62 (was $2,994.75 at prior EOD). No new live rule changes at the close. Morning weekly Momentum bookings: SELL 0.035536 BTC-USD @ $47,008.31 (about $1,670.49, realized -$1,097.00); SELL 315.970767 LINK-USD @ $7.23 (about $2,285.42, realized -$594.34); net realized -$1,691.34. No price failures."
+    "detail": "Read Marvin at aac2053 (2026-12-15T15:29:26-05:00 marks; git fetch and fast-forward clean, working tree clean). No paper fills since the Monday 12/14 3:25 PM ET mark; Active daily eval planned 0. Net realized P&L $0.00. Mom HH $110,575.32 (-$682.23 vs Monday 12/14 3:25 PM ET), Active HH $113,461.48 (-$222.69). Mom +$18,831.88 ahead of bh_5050 $91,743.44; Active +$21,718.04 ahead. Active leads by $2,886.16 (was $2,426.62). No strategy rule changes today (5x Mode ops commit 0b15550 only). No price failures."
   }
 }
