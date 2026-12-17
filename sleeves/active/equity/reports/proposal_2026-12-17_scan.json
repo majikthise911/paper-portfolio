@@ -1,0 +1,84 @@
+{
+  "signal_mode": "daily",
+  "mark_only": true,
+  "as_of": "2026-12-17T11:27:35.974072-05:00",
+  "mode": "auto_book",
+  "executed": false,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 91889.49,
+  "cash_before": 28662.41,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 4,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "META",
+      "close": 703.030029,
+      "ema_fast": 664.947873,
+      "ema_slow": 647.927392,
+      "strength": 0.640333,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-17 00:00:00-05:00"
+    },
+    {
+      "ticker": "AVGO",
+      "close": 381.369995,
+      "ema_fast": 346.709712,
+      "ema_slow": 336.518366,
+      "strength": 0.53949,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-17 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 110.860001,
+      "ema_fast": 109.447914,
+      "ema_slow": 108.309867,
+      "strength": 0.477815,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-17 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 44.029999,
+      "ema_fast": 43.778076,
+      "ema_slow": 43.638194,
+      "strength": 0.221415,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-17 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [],
+  "notes": [
+    "daily_mode_mark_only:outside_eval_window_15:00-16:00"
+  ],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "summary": {
+    "n_planned": 0,
+    "n_buys": 0,
+    "n_sells": 0,
+    "booked": false
+  }
+}
