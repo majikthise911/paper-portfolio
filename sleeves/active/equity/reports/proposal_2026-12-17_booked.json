@@ -1,0 +1,119 @@
+{
+  "signal_mode": "daily",
+  "mark_only": false,
+  "as_of": "2026-12-17T15:29:46.012486-05:00",
+  "mode": "auto_book",
+  "executed": true,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 92132.17,
+  "cash_before": 28662.41,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 3,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "META",
+      "close": 703.909912,
+      "ema_fast": 665.107851,
+      "ema_slow": 647.984158,
+      "strength": 0.644216,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-17 00:00:00-05:00"
+    },
+    {
+      "ticker": "AVGO",
+      "close": 385.105011,
+      "ema_fast": 347.388806,
+      "ema_slow": 336.759335,
+      "strength": 0.553187,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-17 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 111.099998,
+      "ema_fast": 109.49155,
+      "ema_slow": 108.32535,
+      "strength": 0.483973,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-17 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 44.224998,
+      "ema_fast": 43.813531,
+      "ema_slow": 43.650774,
+      "strength": 0.25389,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-17 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [
+    {
+      "ticker": "TLT",
+      "side": "SELL",
+      "shares": 71.0,
+      "price": 80.635002,
+      "dollars": 5725.09,
+      "sector": "bonds",
+      "reason": "daily_ema_trend_broken",
+      "signal": "ema_trend_exit",
+      "stop_price": 74.860403,
+      "ema_fast": 81.29381,
+      "ema_slow": 80.818307,
+      "last_bar": "2026-12-17 00:00:00-05:00",
+      "cap_exempt": true,
+      "realized_pnl": -52.18
+    }
+  ],
+  "notes": [],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "entries_today_at_book": 0,
+  "entries_today_after": 0,
+  "exits_today_after": 1,
+  "booked_fills": [
+    {
+      "ticker": "TLT",
+      "side": "SELL",
+      "shares": 71,
+      "price": 80.635002,
+      "dollars": 5725.09,
+      "sector": "bonds",
+      "realized_pnl": -52.18,
+      "reason": "daily_ema_trend_broken",
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    }
+  ],
+  "nav_after": 92132.17,
+  "cash_after": 34387.5,
+  "summary": {
+    "n_planned": 1,
+    "n_buys": 0,
+    "n_sells": 1,
+    "booked": true,
+    "cash_after": 34387.5,
+    "nav_after": 92132.17
+  }
+}
