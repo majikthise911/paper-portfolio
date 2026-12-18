@@ -1,0 +1,166 @@
+{
+  "signal_mode": "daily",
+  "mark_only": false,
+  "as_of": "2026-12-18T15:31:00.301083-05:00",
+  "mode": "auto_book",
+  "executed": true,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 93003.74,
+  "cash_before": 34387.5,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 2,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "META",
+      "close": 713.835022,
+      "ema_fast": 673.950985,
+      "ema_slow": 652.225968,
+      "strength": 0.849276,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-18 00:00:00-05:00"
+    },
+    {
+      "ticker": "AVGO",
+      "close": 390.369995,
+      "ema_fast": 355.790424,
+      "ema_slow": 340.456182,
+      "strength": 0.815269,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-18 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 113.980003,
+      "ema_fast": 110.310608,
+      "ema_slow": 108.691374,
+      "strength": 0.661871,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-18 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 44.521,
+      "ema_fast": 43.93993,
+      "ema_slow": 43.706012,
+      "strength": 0.364548,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-18 00:00:00-05:00"
+    },
+    {
+      "ticker": "BRK-B",
+      "close": 574.559998,
+      "ema_fast": 567.113044,
+      "ema_slow": 566.591,
+      "strength": 0.058088,
+      "bullish_cross": true,
+      "bearish_cross": false,
+      "last_bar": "2026-12-18 00:00:00-05:00"
+    },
+    {
+      "ticker": "AMZN",
+      "close": 265.140015,
+      "ema_fast": 256.519974,
+      "ema_slow": 256.36141,
+      "strength": 0.018864,
+      "bullish_cross": true,
+      "bearish_cross": false,
+      "last_bar": "2026-12-18 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [
+    {
+      "ticker": "BRK-B",
+      "side": "BUY",
+      "shares": 24.0,
+      "price": 574.559998,
+      "dollars": 13789.44,
+      "sector": "financials",
+      "reason": "ema_bullish_cross",
+      "signal": "ema_trend_long",
+      "stop_price": 528.595198,
+      "ema_fast": 567.113044,
+      "ema_slow": 566.591,
+      "strength": 0.058088,
+      "bullish_cross": true,
+      "last_bar": "2026-12-18 00:00:00-05:00"
+    },
+    {
+      "ticker": "AMZN",
+      "side": "BUY",
+      "shares": 25.0,
+      "price": 265.140015,
+      "dollars": 6628.5,
+      "sector": "consumer_disc",
+      "reason": "ema_bullish_cross",
+      "signal": "ema_trend_long",
+      "stop_price": 243.928814,
+      "ema_fast": 256.519974,
+      "ema_slow": 256.36141,
+      "strength": 0.018864,
+      "bullish_cross": true,
+      "last_bar": "2026-12-18 00:00:00-05:00"
+    }
+  ],
+  "notes": [],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "entries_today_at_book": 0,
+  "entries_today_after": 2,
+  "exits_today_after": 0,
+  "booked_fills": [
+    {
+      "ticker": "BRK-B",
+      "side": "BUY",
+      "shares": 24,
+      "price": 574.559998,
+      "dollars": 13789.44,
+      "sector": "financials",
+      "reason": "ema_bullish_cross",
+      "stop_price": 528.595198,
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    },
+    {
+      "ticker": "AMZN",
+      "side": "BUY",
+      "shares": 25,
+      "price": 265.140015,
+      "dollars": 6628.5,
+      "sector": "consumer_disc",
+      "reason": "ema_bullish_cross",
+      "stop_price": 243.928814,
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    }
+  ],
+  "nav_after": 93003.74,
+  "cash_after": 13969.56,
+  "summary": {
+    "n_planned": 2,
+    "n_buys": 2,
+    "n_sells": 0,
+    "booked": true,
+    "cash_after": 13969.56,
+    "nav_after": 93003.74
+  }
+}
