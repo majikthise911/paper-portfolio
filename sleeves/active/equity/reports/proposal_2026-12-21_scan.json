@@ -1,15 +1,15 @@
 {
   "signal_mode": "daily",
   "mark_only": true,
-  "as_of": "2026-12-21T08:51:34.045112-05:00",
+  "as_of": "2026-12-21T11:30:06.934962-05:00",
   "mode": "auto_book",
   "executed": false,
   "strategy": "equity_daily_ema_trend",
   "sleeve": "active_equity",
-  "nav_before": 90064.53,
+  "nav_before": 90729.32,
   "cash_before": 11082.97,
-  "session": "outside_RTH",
-  "in_rth": false,
+  "session": "US_RTH",
+  "in_rth": true,
   "fills_today_before": 0,
   "entries_today_before": 0,
   "max_new_trades_per_day": 4,
@@ -26,69 +26,68 @@
   "signals_detected": [
     {
       "ticker": "META",
-      "close": 712.460022,
-      "ema_fast": 673.700985,
-      "ema_slow": 652.137258,
-      "strength": 0.842971,
+      "close": 731.244995,
+      "ema_fast": 684.163532,
+      "ema_slow": 657.240983,
+      "strength": 1.058846,
       "bullish_cross": false,
       "bearish_cross": false,
-      "last_bar": "2026-12-18 00:00:00-05:00"
+      "last_bar": "2026-12-21 00:00:00-05:00"
     },
     {
       "ticker": "AVGO",
-      "close": 391.049988,
-      "ema_fast": 355.914059,
-      "ema_slow": 340.500053,
-      "strength": 0.81533,
+      "close": 392.539612,
+      "ema_fast": 362.57325,
+      "ema_slow": 343.857444,
+      "strength": 1.016697,
       "bullish_cross": false,
       "bearish_cross": false,
-      "last_bar": "2026-12-18 00:00:00-05:00"
+      "last_bar": "2026-12-21 00:00:00-05:00"
     },
     {
       "ticker": "XLC",
-      "close": 113.989998,
-      "ema_fast": 110.312425,
-      "ema_slow": 108.692019,
-      "strength": 0.662253,
+      "close": 115.949997,
+      "ema_fast": 111.337438,
+      "ema_slow": 109.160276,
+      "strength": 0.89245,
       "bullish_cross": false,
       "bearish_cross": false,
-      "last_bar": "2026-12-18 00:00:00-05:00"
+      "last_bar": "2026-12-21 00:00:00-05:00"
     },
     {
       "ticker": "XLRE",
-      "close": 44.299999,
-      "ema_fast": 43.899748,
-      "ema_slow": 43.691754,
-      "strength": 0.324147,
+      "close": 43.945,
+      "ema_fast": 43.907976,
+      "ema_slow": 43.708093,
+      "strength": 0.312958,
       "bullish_cross": false,
       "bearish_cross": false,
-      "last_bar": "2026-12-18 00:00:00-05:00"
+      "last_bar": "2026-12-21 00:00:00-05:00"
     },
     {
       "ticker": "BRK-B",
-      "close": 576.169983,
-      "ema_fast": 567.405768,
-      "ema_slow": 566.694869,
-      "strength": 0.078574,
-      "bullish_cross": true,
+      "close": 576.100098,
+      "ema_fast": 568.986555,
+      "ema_slow": 567.301659,
+      "strength": 0.194874,
+      "bullish_cross": false,
       "bearish_cross": false,
-      "last_bar": "2026-12-18 00:00:00-05:00"
+      "last_bar": "2026-12-21 00:00:00-05:00"
     },
     {
       "ticker": "AMZN",
-      "close": 264.380005,
-      "ema_fast": 256.381791,
-      "ema_slow": 256.312377,
-      "strength": 0.008258,
-      "bullish_cross": true,
+      "close": 267.48999,
+      "ema_fast": 258.401464,
+      "ema_slow": 257.033513,
+      "strength": 0.167218,
+      "bullish_cross": false,
       "bearish_cross": false,
-      "last_bar": "2026-12-18 00:00:00-05:00"
+      "last_bar": "2026-12-21 00:00:00-05:00"
     }
   ],
   "planned_trades": [],
   "notes": [
-    "daily_mode_mark_only:outside_eval_window_15:00-16:00",
-    "outside_RTH_no_new_entries"
+    "daily_mode_mark_only:outside_eval_window_15:00-16:00"
   ],
   "governance": {
     "paper_only": true,
