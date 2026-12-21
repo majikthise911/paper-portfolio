@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21T11:30:17-05:00",
+  "as_of": "2026-12-21T15:27:55-05:00",
   "currency": "USD",
   "default_metric": "pnl_pct",
   "default_view": "household",
@@ -18,16 +18,16 @@
     "bh_5050": 125000.0
   },
   "counts": {
-    "equity": 543,
-    "crypto": 623,
-    "household": 862,
-    "spy": 862,
-    "btc": 862,
-    "household_bh": 862,
-    "bh_5050": 862,
-    "active_equity": 405,
-    "active_crypto": 362,
-    "active_household": 460
+    "equity": 544,
+    "crypto": 624,
+    "household": 863,
+    "spy": 863,
+    "btc": 863,
+    "household_bh": 863,
+    "bh_5050": 863,
+    "active_equity": 406,
+    "active_crypto": 363,
+    "active_household": 461
   },
   "series": {
     "equity": [
@@ -4374,6 +4374,14 @@
         "starting_capital": 100000.0,
         "pnl_pct": -2.10489,
         "nav_index": 97.89511
+      },
+      {
+        "ts": "2026-12-21T15:27:49-05:00",
+        "nav": 97854.32,
+        "pnl": -2145.68,
+        "starting_capital": 100000.0,
+        "pnl_pct": -2.14568,
+        "nav_index": 97.85432
       }
     ],
     "crypto": [
@@ -9360,6 +9368,14 @@
         "starting_capital": 25000.0,
         "pnl_pct": -37.11908,
         "nav_index": 62.88092
+      },
+      {
+        "ts": "2026-12-21T15:27:49-05:00",
+        "nav": 15654.13,
+        "pnl": -9345.87,
+        "starting_capital": 25000.0,
+        "pnl_pct": -37.38348,
+        "nav_index": 62.61652
       }
     ],
     "household": [
@@ -17982,6 +17998,16 @@
         "starting_capital": 125000.0,
         "pnl_pct": -9.107728,
         "nav_index": 90.892272
+      },
+      {
+        "ts": "2026-12-21T15:27:49-05:00",
+        "nav": 113508.45,
+        "pnl": -11491.55,
+        "equity_nav": 97854.32,
+        "crypto_nav": 15654.13,
+        "starting_capital": 125000.0,
+        "pnl_pct": -9.19324,
+        "nav_index": 90.80676
       }
     ],
     "spy": [
@@ -25742,6 +25768,15 @@
         "starting_capital": 100000.0,
         "pnl_pct": -3.75516,
         "nav_index": 96.24484
+      },
+      {
+        "ts": "2026-12-21T15:27:49-05:00",
+        "nav": 96296.87,
+        "pnl": -3703.13,
+        "spy_px": 731.1,
+        "starting_capital": 100000.0,
+        "pnl_pct": -3.70313,
+        "nav_index": 96.29687
       }
     ],
     "btc": [
@@ -33460,12 +33495,12 @@
       },
       {
         "ts": "2026-12-21T08:50:37-05:00",
-        "nav": 13906.84,
-        "pnl": -11093.16,
-        "btc_px": 45137.5,
+        "nav": 13760.79,
+        "pnl": -11239.21,
+        "btc_px": 44663.4609,
         "starting_capital": 25000.0,
-        "pnl_pct": -44.37264,
-        "nav_index": 55.62736
+        "pnl_pct": -44.95684,
+        "nav_index": 55.04316
       },
       {
         "ts": "2026-12-21T08:50:47-05:00",
@@ -33502,6 +33537,15 @@
         "starting_capital": 25000.0,
         "pnl_pct": -44.37264,
         "nav_index": 55.62736
+      },
+      {
+        "ts": "2026-12-21T15:27:49-05:00",
+        "nav": 13760.79,
+        "pnl": -11239.21,
+        "btc_px": 44663.4609,
+        "starting_capital": 25000.0,
+        "pnl_pct": -44.95684,
+        "nav_index": 55.04316
       }
     ],
     "household_bh": [
@@ -42077,13 +42121,13 @@
       },
       {
         "ts": "2026-12-21T08:50:37-05:00",
-        "nav": 109715.05,
-        "pnl": -15284.95,
+        "nav": 109569.0,
+        "pnl": -15431.0,
         "equity_nav": 95808.21,
-        "crypto_nav": 13906.84,
+        "crypto_nav": 13760.79,
         "starting_capital": 125000.0,
-        "pnl_pct": -12.22796,
-        "nav_index": 87.77204
+        "pnl_pct": -12.3448,
+        "nav_index": 87.6552
       },
       {
         "ts": "2026-12-21T08:50:47-05:00",
@@ -42124,6 +42168,16 @@
         "starting_capital": 125000.0,
         "pnl_pct": -11.878656,
         "nav_index": 88.121344
+      },
+      {
+        "ts": "2026-12-21T15:27:49-05:00",
+        "nav": 110057.66,
+        "pnl": -14942.34,
+        "equity_nav": 96296.87,
+        "crypto_nav": 13760.79,
+        "starting_capital": 125000.0,
+        "pnl_pct": -11.953872,
+        "nav_index": 88.046128
       }
     ],
     "bh_5050": [
@@ -50699,13 +50753,13 @@
       },
       {
         "ts": "2026-12-21T08:50:37-05:00",
-        "nav": 94647.23,
-        "pnl": -30352.77,
+        "nav": 94282.11,
+        "pnl": -30717.89,
         "spy_leg": 59880.13,
-        "btc_leg": 34767.1,
+        "btc_leg": 34401.97,
         "starting_capital": 125000.0,
-        "pnl_pct": -24.282216,
-        "nav_index": 75.717784
+        "pnl_pct": -24.574312,
+        "nav_index": 75.425688
       },
       {
         "ts": "2026-12-21T08:50:47-05:00",
@@ -50746,6 +50800,16 @@
         "starting_capital": 125000.0,
         "pnl_pct": -24.063904,
         "nav_index": 75.936096
+      },
+      {
+        "ts": "2026-12-21T15:27:49-05:00",
+        "nav": 94587.52,
+        "pnl": -30412.48,
+        "spy_leg": 60185.54,
+        "btc_leg": 34401.97,
+        "starting_capital": 125000.0,
+        "pnl_pct": -24.329984,
+        "nav_index": 75.670016
       }
     ],
     "active_equity": [
@@ -53988,6 +54052,14 @@
         "starting_capital": 91340.27,
         "pnl_pct": -0.671938,
         "nav_index": 99.328062
+      },
+      {
+        "ts": "2026-12-21T15:27:49-05:00",
+        "nav": 90637.62,
+        "pnl": -702.65,
+        "starting_capital": 91340.27,
+        "pnl_pct": -0.769266,
+        "nav_index": 99.230734
       }
     ],
     "active_crypto": [
@@ -56886,6 +56958,14 @@
         "starting_capital": 33659.73,
         "pnl_pct": -21.30638,
         "nav_index": 78.69362
+      },
+      {
+        "ts": "2026-12-21T15:27:49-05:00",
+        "nav": 26313.87,
+        "pnl": -7345.86,
+        "starting_capital": 33659.73,
+        "pnl_pct": -21.823883,
+        "nav_index": 78.176117
       }
     ],
     "active_household": [
@@ -61488,6 +61568,16 @@
         "starting_capital": 125000.0,
         "pnl_pct": -6.228336,
         "nav_index": 93.771664
+      },
+      {
+        "ts": "2026-12-21T15:27:49-05:00",
+        "nav": 116951.49,
+        "pnl": -8048.51,
+        "equity_nav": 90637.62,
+        "crypto_nav": 26313.87,
+        "starting_capital": 125000.0,
+        "pnl_pct": -6.438808,
+        "nav_index": 93.561192
       }
     ]
   },
