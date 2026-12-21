@@ -53,7 +53,7 @@
       "status": "running",
       "rule": "Revert to weekly if live trails the shadow by more than 1.5 pts or adds more than 1 pt drawdown over the 4 monthly rebalances 11/02 to 02/01. First judge 11/02.",
       "live": "weekly_shadow",
-      "result_text": "12/07 judge (2 of 4): KEEP monthly, barely. Same 09:32 prices: live monthly -4.59% vs weekly shadow -3.15% since 10/19 (gap -1.44 pts, revert line -1.5). Monday drawdown live -4.66% vs shadow -4.29% (0.37 pts, line 1). A 09:34 re-mark read -1.55 but mixed timestamps, so the same-time number is used. 1y backtest still favors monthly (-2.94% vs weekly buffered -4.27%); 3m favors weekly. Shadow sold TLT, bought XLY. Next judges 01/04 and 02/01; revert at the next judge if the gap is past -1.5. 12/14 mark (not a judge, premarket Friday-close prices for both): live -6.41% vs weekly -4.7% (gap -1.71 pts, past the -1.5 line); Monday drawdown -6.41% vs -4.7% (1.71 pts extra, past the 1 pt line). Shadow sold TSLA, bought TLT. If either line is still breached at the 01/04 judge, revert to weekly that day."
+      "result_text": "12/07 judge (2 of 4): KEEP monthly, barely. Same 09:32 prices: live monthly -4.59% vs weekly shadow -3.15% since 10/19 (gap -1.44 pts, revert line -1.5). Monday drawdown live -4.66% vs shadow -4.29% (0.37 pts, line 1). A 09:34 re-mark read -1.55 but mixed timestamps, so the same-time number is used. 1y backtest still favors monthly (-2.94% vs weekly buffered -4.27%); 3m favors weekly. Shadow sold TLT, bought XLY. Next judges 01/04 and 02/01; revert at the next judge if the gap is past -1.5. 12/14 mark (not a judge, premarket Friday-close prices for both): live -6.41% vs weekly -4.7% (gap -1.71 pts, past the -1.5 line); Monday drawdown -6.41% vs -4.7% (1.71 pts extra, past the 1 pt line). Shadow sold TSLA, bought TLT. If either line is still breached at the 01/04 judge, revert to weekly that day. | 12/21 mark (08:50 ET): live monthly -4.35% vs weekly shadow -3.64% since 10/19 (gap -0.71 pts, revert line -1.5). Monday drawdown live -6.41% vs shadow -4.70% (1.71 pts, line 1). Drawdown test is past the line; judged 1/04 per rule."
     },
     {
       "id": "active_rotation_funding",
@@ -121,7 +121,7 @@
       "status": "shadow",
       "live": "spy_core",
       "rule": "Checkpoint 12/07. Promote at the 2027-01-04 first-Monday rebalance if it leads live equity by >1 pt with no more than 1 pt extra Monday drawdown; kill if it trails by >1.5 pts.",
-      "result_text": "12/07 checkpoint: shadow +1.32% vs live equity +0.07% since 11/23 (gap +1.24 pts, promote bar +1). Monday drawdown -0.4% vs -1.85%. Resized at today's first-Monday prices: SPY 40%, BRK-B, AAPL, XLP, XLV 10% each, 20% cash (all four still top 6). Judge 2027-01-04. 12/14 mark: shadow -1.26% vs live -1.83% (gap +0.57 pts, promote bar +1). Drawdown -2.94% vs -3.72%."
+      "result_text": "12/07 checkpoint: shadow +1.32% vs live equity +0.07% since 11/23 (gap +1.24 pts, promote bar +1). Monday drawdown -0.4% vs -1.85%. Resized at today's first-Monday prices: SPY 40%, BRK-B, AAPL, XLP, XLV 10% each, 20% cash (all four still top 6). Judge 2027-01-04. 12/14 mark: shadow -1.26% vs live -1.83% (gap +0.57 pts, promote bar +1). Drawdown -2.94% vs -3.72%. | 12/21 mark: SPY-core shadow +0.14% vs live +0.33% since start (gap -0.19 pts). Monday drawdown shadow -2.94% vs live -3.72%. Judge 1/04."
     },
     {
       "id": "crypto_gate_kronos",
@@ -146,7 +146,7 @@
       "decide": "2026-12-28",
       "status": "live",
       "rule": "Checkpoint 12/14. Kill at or after 12/28 if satellite return on cost trails the momentum core by more than 3 pts since 11/30, or if it is down more than 8% on cost at any mark.",
-      "result_text": "12/14 checkpoint: satellite -5.73% on cost vs momentum core -4.01% since 11/30 (chained through the 12/07 rebalance; gap -1.71 pts). Kill lines: trails by >3 or down >8% on cost. Neither hit. Judge 12/28."
+      "result_text": "12/14 checkpoint: satellite -5.73% on cost vs momentum core -4.01% since 11/30 (chained through the 12/07 rebalance; gap -1.71 pts). Kill lines: trails by >3 or down >8% on cost. Neither hit. Judge 12/28. | 12/21 checkpoint: satellite -3.41% on cost (value $9,420.07 on cost $9,752.48) vs Momentum core -1.29% since 11/30, gap -2.12 pts (kill line -3 at 12/28 or -8% on cost). Judge 12/28."
     },
     {
       "id": "equity_value_quality_shadow",
@@ -159,7 +159,7 @@
       "status": "shadow",
       "live": "value_quality",
       "rule": "Checkpoint 12/14, judge 12/28. Promote (raise VQ toward a 30-40% core slice at the 2027-01-04 rebalance) if it leads live equity by >2 pts with no more than 1 pt extra drawdown; kill if it trails by >2 pts.",
-      "result_text": "12/14 checkpoint: shadow -3.90% vs live equity -3.66% since 11/30 (lead -0.24 pts, dashboard mark). Promote needs +2, kill -2. Judge 12/28."
+      "result_text": "12/14 checkpoint: shadow -3.90% vs live equity -3.66% since 11/30 (lead -0.24 pts, dashboard mark). Promote needs +2, kill -2. Judge 12/28. | 12/21 mark: top-20 80% shadow -2.61% vs live -1.56% (gap -1.04 pts; kill line -2, promote bar +2). Judge 12/28."
     },
     {
       "id": "btc_accum",
@@ -171,7 +171,7 @@
       "started": "2026-12-07",
       "decide": "2027-03-01",
       "rule": "Target 10% of Active household NAV measured 12/07 ($11,546.28; tranche $2,886.57). Buy BTC-USD on 12/07, 12/14, 12/21, 12/28, plus one extra tranche the first Monday after any daily BTC close below $40,000 (one in total). No stop. Funded from Active equity idle cash by transfer to Active crypto; held as lot btc_accum in the Active crypto BTC-USD position. Floor choice: Active equity min_cash_pct lowered by the transferred dollars each tranche (0.20 to 0.1755 after tranche 1); satellite exempt from the Active crypto 20% floor.",
-      "result_text": "12/07 tranche 1: BUY 0.061882 BTC @ $46,646.72 = $2,886.59. Book: sleeves/active/btc_accum/state/book.json. Lowest daily close since 12/04 was $43,018 (no extra tranche). 12/14 tranche 2: BUY 0.061457 BTC @ $46,968.68 = $2,886.55. Lot 0.123339 BTC, cost $5,773.14. Active equity min_cash_pct 0.1755 to 0.1492. No daily close under 40k (low 43,018.34 on 12/05)."
+      "result_text": "12/07 tranche 1: BUY 0.061882 BTC @ $46,646.72 = $2,886.59. Book: sleeves/active/btc_accum/state/book.json. Lowest daily close since 12/04 was $43,018 (no extra tranche). 12/14 tranche 2: BUY 0.061457 BTC @ $46,968.68 = $2,886.55. Lot 0.123339 BTC, cost $5,773.14. Active equity min_cash_pct 0.1755 to 0.1492. No daily close under 40k (low 43,018.34 on 12/05). | 12/21 tranche 3 booked: BUY 0.064056 BTC at $45,063.06 ($2,886.56) from Active equity cash. Lot now 0.187395 BTC on cost $8,659.70 (avg $46,210.94), value $8,444.59, -$215.11 vs holding cash. Active equity min_cash_pct 0.1492 to 0.1219. No daily BTC close below $40,000 so extra tranche not triggered. Last tranche 12/28."
     },
     {
       "id": "crypto_v3_vs_v2_plain",
@@ -183,7 +183,7 @@
       "decide": "2027-01-11",
       "status": "live",
       "rule": "Revert to plain v2 if live v3 trails the plain-v2 shadow by more than 2 pts at the 2027-01-11 judge. Gate re-opens automatically when BTC is back above its 200d SMA on a Monday.",
-      "result_text": "Started 12/14 at NAV $15,974.16. Live now 40% BTC / 60% cash."
+      "result_text": "Started 12/14 at NAV $15,974.16. Live now 40% BTC / 60% cash. | 12/21 mark: live v3 -1.66% vs plain v2 shadow -1.17% since 12/14 (v3 trails by 0.49 pts, revert line 2). Monday drawdown v3 -1.66% vs v2 -1.17%. BTC is 34.4% below its 200d SMA, so gate stays on. Booked BTC top-up 0.003572 ($160.97) to the 40% target. Judge 1/11."
     }
   ],
   "history": [

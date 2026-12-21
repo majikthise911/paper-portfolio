@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-18T15:31:05-05:00",
+  "as_of": "2026-12-21T08:52:40-05:00",
   "currency": "USD",
   "sleeve": "active_equity",
-  "cash": 13969.56,
+  "cash": 11082.97,
   "positions": {
     "XLC": {
       "shares": 128,
@@ -20,8 +20,8 @@
       "shares": 21,
       "avg_cost": 661.929993,
       "cost_basis": 13900.53,
-      "last_price": 713.805,
-      "market_value": 14989.9,
+      "last_price": 712.46,
+      "market_value": 14961.66,
       "sector": "communication",
       "opened_at": "2026-12-08T15:33:04.479897-05:00",
       "unrealized_pnl": 1090.01,
@@ -32,8 +32,8 @@
       "shares": 319,
       "avg_cost": 43.82,
       "cost_basis": 13978.58,
-      "last_price": 44.525,
-      "market_value": 14203.48,
+      "last_price": 44.3,
+      "market_value": 14131.7,
       "sector": "real_estate",
       "opened_at": "2026-12-11T15:26:55.172541-05:00",
       "unrealized_pnl": 223.62,
@@ -44,8 +44,8 @@
       "shares": 38,
       "avg_cost": 351.329987,
       "cost_basis": 13350.54,
-      "last_price": 390.262,
-      "market_value": 14829.96,
+      "last_price": 391.05,
+      "market_value": 14859.9,
       "sector": "tech",
       "opened_at": "2026-12-14T15:25:26.543851-05:00",
       "unrealized_pnl": 1483.52,
@@ -56,8 +56,8 @@
       "shares": 24,
       "avg_cost": 574.559998,
       "cost_basis": 13789.44,
-      "last_price": 574.6,
-      "market_value": 13790.4,
+      "last_price": 576.17,
+      "market_value": 13828.08,
       "sector": "financials",
       "opened_at": "2026-12-18T15:31:00.301083-05:00",
       "unrealized_pnl": 0.0,
@@ -68,8 +68,8 @@
       "shares": 25,
       "avg_cost": 265.140015,
       "cost_basis": 6628.5,
-      "last_price": 265.16,
-      "market_value": 6629.0,
+      "last_price": 264.38,
+      "market_value": 6609.5,
       "sector": "consumer_disc",
       "opened_at": "2026-12-18T15:31:00.301083-05:00",
       "unrealized_pnl": 0.0,
@@ -77,13 +77,13 @@
       "weight": 0.071271
     }
   },
-  "nav": 93003.02,
-  "starting_capital": 94226.86,
-  "peak_nav": 97163.99,
-  "spy_last_close": 726.5099,
-  "total_pnl": -1223.84,
-  "total_pnl_pct": -1.2988,
-  "drawdown_pct": -4.2824,
+  "nav": 90064.53,
+  "starting_capital": 91340.27,
+  "peak_nav": 94277.4,
+  "spy_last_close": 727.39,
+  "total_pnl": -1275.74,
+  "total_pnl_pct": -1.3967,
+  "drawdown_pct": -4.4686,
   "last_trade_batch": "active_auto_2026-12-18_153100",
   "notes": "Active auto-book 2026-12-18T15:31:00.301083-05:00: 2 BUY / 0 SELL under standing order. Strategy equity_daily_ema_trend. Paper only.",
   "transfers": [
@@ -98,6 +98,12 @@
       "to": "active_crypto",
       "dollars": 2886.55,
       "purpose": "btc_accum tranche_2"
+    },
+    {
+      "ts": "2026-12-21T08:51:08-05:00",
+      "to": "active_crypto",
+      "dollars": 2886.59,
+      "purpose": "btc_accum tranche_3"
     }
   ]
 }

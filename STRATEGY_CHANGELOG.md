@@ -280,3 +280,10 @@ Format per entry: date (America/New_York), what changed, why, Jordan approval no
 - Momentum crypto rule v3: BTC 200d trend gate promoted from shadow at its judge date (gap +5.77 pts vs v2, smaller drawdown). Below the 200d SMA the sleeve holds 40% BTC and 60% cash with no alts. scripts/crypto_allocate.py applies it from sleeves/crypto/config/rules.json trend_gate. Booked: sold 0.035536 BTC and all LINK. Plain v2 shadow started as the control, judge 2027-01-11 (revert if v3 trails by >2 pts).
 - BTC accumulation tranche 2 booked in Active ($2,886.55). Active equity min_cash_pct 0.1755 to 0.1492.
 - No equity trades (not a first Monday). Weekly shadow now past the revert line (-1.71 pts, +1.71 pts drawdown); judged at 01/04 per config/rules.json.
+
+## 2026-12-21 weekly pass
+
+- No equity trades (not a first Monday); equity marked only. Active equity untouched by the pass (BRK-B entry on 12/18 stands).
+- Crypto v3 weekly top-up: BUY 0.003572 BTC ($160.97) to hold the 40% gate target; BTC 34.4% below its 200d SMA so no alts. v3 trails the plain v2 shadow by 0.49 pts (revert line 2, judge 1/11).
+- BTC accumulation tranche 3 booked in Active: BUY 0.064056 BTC at $45,063.06 ($2,886.56). Active equity min_cash_pct 0.1492 to 0.1219. Extra tranche not triggered (no daily close below $40,000).
+- Proposal (watching, not booked). Observation: live monthly trails the weekly shadow by 0.71 pts, and Monday drawdown is 1.71 pts worse than the shadow, past the 1 pt line; the VQ satellite trails the core by 2.12 pts, inside the 3 pt kill line. Logic: monthly rebalancing is carrying a drawdown cost in a falling tape, but one more weekly sample is noise at 4 rebalances. How to judge: at the 1/04 first-Monday judge, switch live to weekly if live still trails by more than 1.5 pts or adds more than 1 pt drawdown; VQ kill test 12/28.

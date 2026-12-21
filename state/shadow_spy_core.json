@@ -59,9 +59,21 @@
         "XLP": 0.1,
         "XLV": 0.1
       }
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 97489.37,
+      "live_nav": 97672.47,
+      "targets": {
+        "SPY": 0.4,
+        "BRK-B": 0.1,
+        "AAPL": 0.1,
+        "XLP": 0.1,
+        "XLV": 0.1
+      }
     }
   ],
   "backtest": "reports/equity_variants_backtest_2026-11-23.json",
   "judge": "Checkpoints 2026-12-07 and 2027-01-04 (judge). Promote at the 2027-01-04 first-Monday rebalance if it leads live equity by >1 pt with no more than 1 pt extra Monday drawdown; kill if it trails by >1.5 pts.",
-  "as_of": "2026-12-14T08:53:44-05:00"
+  "as_of": "2026-12-21T08:52:10-05:00"
 }
