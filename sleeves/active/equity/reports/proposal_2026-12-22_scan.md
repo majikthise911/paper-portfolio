@@ -1,7 +1,7 @@
 # Active active_equity scan 2026-12-22
 
 - **Strategy:** equity_daily_ema_trend
-- **As of:** 2026-12-22T11:29:55.780829-05:00
+- **As of:** 2026-12-22T15:33:09.011704-05:00
 - **Mode:** auto_book
 - **executed:** false
 - **Session:** US_RTH
@@ -12,10 +12,6 @@
 ## Planned / booked trades
 
 - None.
-
-## Notes
-
-- daily_mode_mark_only:outside_eval_window_15:00-16:00
 
 ## Governance
 
