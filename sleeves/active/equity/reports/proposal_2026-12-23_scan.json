@@ -1,0 +1,104 @@
+{
+  "signal_mode": "daily",
+  "mark_only": true,
+  "as_of": "2026-12-23T11:24:23.036988-05:00",
+  "mode": "auto_book",
+  "executed": false,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 91189.88,
+  "cash_before": 11082.97,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 4,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "AVGO",
+      "close": 394.660004,
+      "ema_fast": 369.047101,
+      "ema_slow": 347.023977,
+      "strength": 1.205273,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-23 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 723.900024,
+      "ema_fast": 690.085951,
+      "ema_slow": 661.013169,
+      "strength": 1.179656,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-23 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 116.120003,
+      "ema_fast": 111.860841,
+      "ema_slow": 109.257922,
+      "strength": 1.086458,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-23 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 44.430099,
+      "ema_fast": 43.718902,
+      "ema_slow": 43.385821,
+      "strength": 0.536493,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-23 00:00:00-05:00"
+    },
+    {
+      "ticker": "BRK-B",
+      "close": 587.630005,
+      "ema_fast": 572.620225,
+      "ema_slow": 568.712139,
+      "strength": 0.437576,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-23 00:00:00-05:00"
+    },
+    {
+      "ticker": "AMZN",
+      "close": 270.730011,
+      "ema_fast": 260.959878,
+      "ema_slow": 258.045712,
+      "strength": 0.369357,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-23 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [],
+  "notes": [
+    "daily_mode_mark_only:outside_eval_window_15:00-16:00"
+  ],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "summary": {
+    "n_planned": 0,
+    "n_buys": 0,
+    "n_sells": 0,
+    "booked": false
+  }
+}
