@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-25T08:27:58-05:00",
-  "baseline_nav": 99042.44,
+  "as_of": "2026-12-25T11:28:14-05:00",
+  "baseline_nav": 98973.94,
   "days_left": 6,
   "sleeves": {
     "Momentum": {
-      "nav": 115234.5,
-      "gap": 16192.06,
-      "gap_pct": 16.349,
-      "gap_change_7d": -2173.25,
+      "nav": 115222.1,
+      "gap": 16248.16,
+      "gap_pct": 16.417,
+      "gap_change_7d": -2117.15,
       "equity_gap": 472.78,
-      "crypto_gap": 15719.28,
+      "crypto_gap": 15775.38,
       "positions": [
         [
           "BTC",
-          -4941.5,
+          -4953.9,
           "held"
         ],
         [
@@ -233,27 +233,27 @@
         ]
       ],
       "equity_pnl": -1090.08,
-      "crypto_pnl": -8675.42,
+      "crypto_pnl": -8687.82,
       "spy_leg_pnl": -1562.86,
-      "btc_leg_pnl": -24394.7,
-      "drawdown": -10.58,
+      "btc_leg_pnl": -24463.2,
+      "drawdown": -10.59,
       "max_drawdown": -14.84,
       "top": "META",
       "top_pct": 10.9,
       "crypto_share": 14.2,
-      "crypto_dd": -39.3312
+      "crypto_dd": -39.3773
     },
     "Active": {
-      "nav": 120257.19,
-      "gap": 21214.75,
-      "gap_pct": 21.42,
-      "gap_change_7d": -591.94,
+      "nav": 120224.51,
+      "gap": 21250.57,
+      "gap_pct": 21.471,
+      "gap_change_7d": -556.12,
       "equity_gap": 2399.17,
-      "crypto_gap": 18815.58,
+      "crypto_gap": 18851.4,
       "positions": [
         [
           "BTC",
-          -5328.62,
+          -5361.3,
           "held"
         ],
         [
@@ -413,15 +413,15 @@
         ]
       ],
       "equity_pnl": 836.31,
-      "crypto_pnl": -5579.12,
+      "crypto_pnl": -5611.8,
       "spy_leg_pnl": -1562.86,
-      "btc_leg_pnl": -24394.7,
-      "drawdown": -5.51,
+      "btc_leg_pnl": -24463.2,
+      "drawdown": -5.54,
       "max_drawdown": -11.81,
       "top": "BTC",
       "top_pct": 15.1,
-      "crypto_share": 23.4,
-      "crypto_dd": -20.1752
+      "crypto_share": 23.3,
+      "crypto_dd": -20.268
     }
   },
   "experiments": [
@@ -429,8 +429,8 @@
       "name": "Momentum crypto v2 (BTC 50% core + top-2 alts) vs old top-4",
       "sleeve": "Momentum crypto",
       "hypothesis": "A 50% BTC core plus the top 2 momentum alts beats the old equal top-4 momentum book.",
-      "result": "v2 -33.6% vs old top-4 -32.9% since 10/12. Lead -0.7 pts.",
-      "lead_pts": -0.69,
+      "result": "v2 -33.7% vs old top-4 -33.1% since 10/12. Lead -0.6 pts.",
+      "lead_pts": -0.55,
       "decide": "2026-11-09",
       "days": -46,
       "status": "won"
@@ -440,7 +440,7 @@
       "sleeve": "Momentum crypto",
       "hypothesis": "An alt keeps its 15% slot only if its 63d return beats BTC's; otherwise the slot goes to BTC.",
       "result": "Shadow -32.3% vs live v2 -29.5% since 10/26.",
-      "lead_pts": -2.77,
+      "lead_pts": -2.81,
       "decide": "2026-11-23",
       "days": -32,
       "status": "dropped"
@@ -479,8 +479,8 @@
       "name": "Kronos-small regime filter for crypto alts",
       "sleeve": "Momentum crypto",
       "hypothesis": "Holding BTC instead of alts when Kronos paths are scattered (choppy) beats live v2.",
-      "result": "Shadow -27.9% vs live v2 -27.3% since 11/02. Lead -0.5 pts.",
-      "lead_pts": -0.53,
+      "result": "Shadow -27.9% vs live v2 -27.4% since 11/02. Lead -0.6 pts.",
+      "lead_pts": -0.55,
       "decide": "2026-12-07",
       "days": -18,
       "status": "killed"
@@ -670,7 +670,7 @@
       "Momentum crypto",
       9425.94,
       20,
-      6161.02,
+      6163.5,
       20.9,
       330.1
     ],
@@ -686,7 +686,7 @@
       "Active crypto",
       9901.79,
       20,
-      4285.67,
+      4292.2,
       25.7,
       548.5
     ]
@@ -694,9 +694,9 @@
   "routines": [
     {
       "name": "Daily mark (8:09 AM)",
-      "last": "Thu 12/24 08:24 AM ET",
+      "last": "Fri 12/25 08:28 AM ET",
       "ok": true,
-      "detail": "expected for Thu 12/24"
+      "detail": "expected for Fri 12/25"
     },
     {
       "name": "Market-hours refresh (11:23 AM, 3:23 PM)",
@@ -718,13 +718,13 @@
     }
   ],
   "baseline_dd": [
-    -24.37,
+    -24.43,
     -31.63
   ],
   "warnings": [
     "Active equity free cash above its 20% floor is -$153.36, under the $1,000 minimum order, so new buy signals are skipped until something is sold. A fix is pending.",
-    "Momentum crypto is 39.3% below its peak.",
-    "Active crypto is 20.2% below its peak."
+    "Momentum crypto is 39.4% below its peak.",
+    "Active crypto is 20.3% below its peak."
   ],
   "spy_start": {
     "momentum": 759.2147,
