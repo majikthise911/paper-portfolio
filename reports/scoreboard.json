@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-25T11:28:14-05:00",
-  "baseline_nav": 98973.94,
+  "as_of": "2026-12-25T15:27:10-05:00",
+  "baseline_nav": 98985.64,
   "days_left": 6,
   "sleeves": {
     "Momentum": {
-      "nav": 115222.1,
-      "gap": 16248.16,
-      "gap_pct": 16.417,
-      "gap_change_7d": -2117.15,
+      "nav": 115224.22,
+      "gap": 16238.58,
+      "gap_pct": 16.405,
+      "gap_change_7d": -2126.73,
       "equity_gap": 472.78,
-      "crypto_gap": 15775.38,
+      "crypto_gap": 15765.8,
       "positions": [
         [
           "BTC",
-          -4953.9,
+          -4951.78,
           "held"
         ],
         [
@@ -233,27 +233,27 @@
         ]
       ],
       "equity_pnl": -1090.08,
-      "crypto_pnl": -8687.82,
+      "crypto_pnl": -8685.7,
       "spy_leg_pnl": -1562.86,
-      "btc_leg_pnl": -24463.2,
+      "btc_leg_pnl": -24451.5,
       "drawdown": -10.59,
       "max_drawdown": -14.84,
       "top": "META",
       "top_pct": 10.9,
       "crypto_share": 14.2,
-      "crypto_dd": -39.3773
+      "crypto_dd": -39.3694
     },
     "Active": {
-      "nav": 120224.51,
-      "gap": 21250.57,
-      "gap_pct": 21.471,
-      "gap_change_7d": -556.12,
+      "nav": 120230.09,
+      "gap": 21244.45,
+      "gap_pct": 21.462,
+      "gap_change_7d": -562.24,
       "equity_gap": 2399.17,
-      "crypto_gap": 18851.4,
+      "crypto_gap": 18845.28,
       "positions": [
         [
           "BTC",
-          -5361.3,
+          -5355.72,
           "held"
         ],
         [
@@ -413,15 +413,15 @@
         ]
       ],
       "equity_pnl": 836.31,
-      "crypto_pnl": -5611.8,
+      "crypto_pnl": -5606.22,
       "spy_leg_pnl": -1562.86,
-      "btc_leg_pnl": -24463.2,
-      "drawdown": -5.54,
+      "btc_leg_pnl": -24451.5,
+      "drawdown": -5.53,
       "max_drawdown": -11.81,
       "top": "BTC",
       "top_pct": 15.1,
       "crypto_share": 23.3,
-      "crypto_dd": -20.268
+      "crypto_dd": -20.2522
     }
   },
   "experiments": [
@@ -429,8 +429,8 @@
       "name": "Momentum crypto v2 (BTC 50% core + top-2 alts) vs old top-4",
       "sleeve": "Momentum crypto",
       "hypothesis": "A 50% BTC core plus the top 2 momentum alts beats the old equal top-4 momentum book.",
-      "result": "v2 -33.7% vs old top-4 -33.1% since 10/12. Lead -0.6 pts.",
-      "lead_pts": -0.55,
+      "result": "v2 -33.7% vs old top-4 -33.2% since 10/12. Lead -0.5 pts.",
+      "lead_pts": -0.48,
       "decide": "2026-11-09",
       "days": -46,
       "status": "won"
@@ -440,7 +440,7 @@
       "sleeve": "Momentum crypto",
       "hypothesis": "An alt keeps its 15% slot only if its 63d return beats BTC's; otherwise the slot goes to BTC.",
       "result": "Shadow -32.3% vs live v2 -29.5% since 10/26.",
-      "lead_pts": -2.81,
+      "lead_pts": -2.8,
       "decide": "2026-11-23",
       "days": -32,
       "status": "dropped"
@@ -643,16 +643,16 @@
   "skips": {
     "evals": 5,
     "planned": 0,
-    "latest": "2026-12-24",
+    "latest": "2026-12-25",
     "reasons": [
       [
         "rotation_skip_margin",
-        5,
+        10,
         "QQQ, TSLA, XLI, XLU, XLY"
       ],
       [
         "buy too small after caps",
-        5,
+        10,
         "QQQ, TSLA, XLI, XLU, XLY"
       ]
     ]
@@ -670,7 +670,7 @@
       "Momentum crypto",
       9425.94,
       20,
-      6163.5,
+      6163.08,
       20.9,
       330.1
     ],
@@ -686,7 +686,7 @@
       "Active crypto",
       9901.79,
       20,
-      4292.2,
+      4291.09,
       25.7,
       548.5
     ]
@@ -702,7 +702,7 @@
       "name": "Market-hours refresh (11:23 AM, 3:23 PM)",
       "last": "Mon 12/21 03:28 PM ET",
       "ok": false,
-      "detail": "expected for Thu 12/24"
+      "detail": "expected for Fri 12/25"
     },
     {
       "name": "End-of-day summary (5:14 PM)",
@@ -718,7 +718,7 @@
     }
   ],
   "baseline_dd": [
-    -24.43,
+    -24.42,
     -31.63
   ],
   "warnings": [
