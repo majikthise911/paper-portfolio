@@ -1,0 +1,72 @@
+{
+  "live": {
+    "equity_nav": 98665.17,
+    "crypto_nav": 16190.51
+  },
+  "weekly_shadow": {
+    "shadow_nav": 99072.42,
+    "shadow_ret_pct": -2.98,
+    "live_ret_pct": -3.38,
+    "gap_pts": -0.4,
+    "live_monday_dd_pct": -6.41,
+    "shadow_monday_dd_pct": -4.7,
+    "trades": [
+      [
+        "SELL",
+        "TLT",
+        102,
+        79.795
+      ],
+      [
+        "BUY",
+        "AMZN",
+        30,
+        272.785
+      ]
+    ]
+  },
+  "v2_plain": {
+    "nav": 16321.11,
+    "ret_pct": 2.17,
+    "live_v3_ret_pct": 1.35,
+    "gap_v3_minus_v2_pts": -0.82,
+    "targets": {
+      "BTC-USD": 0.5,
+      "LINK-USD": 0.15
+    },
+    "v2_monday_dd_pct": -1.19,
+    "v3_monday_dd_pct": -1.67
+  },
+  "spy_core": {
+    "nav": 98704.85,
+    "ret_pct": 1.39,
+    "live_ret_pct": 1.35,
+    "gap_pts": 0.04,
+    "shadow_monday_dd_pct": -2.94,
+    "live_monday_dd_pct": -3.72
+  },
+  "vq_satellite": {
+    "value": 9474.99,
+    "cost": 9752.48,
+    "ret_on_cost_pct": -2.85,
+    "momentum_core_ret_since_1130_pct": 0.37,
+    "core_since_1207_close_pct": 2.45,
+    "gap_pts": -3.22,
+    "core_names": [
+      "AAPL",
+      "BRK-B",
+      "META",
+      "TSLA",
+      "XLP",
+      "XLU",
+      "XLV",
+      "XLY"
+    ]
+  },
+  "note": "Dry-run numbers at 09:31 ET (before the VQ kill). The --save run at about 09:33 updated shadow_weekly, shadow_spy_core and shadow_v2_plain, then stopped at the VQ section because the satellite had been sold (empty book).",
+  "vq_top20_shadow": {
+    "shadow_ret_pct": -1.68,
+    "lead_pts_vs_live": -1.39,
+    "decision": "DROP"
+  }
+}

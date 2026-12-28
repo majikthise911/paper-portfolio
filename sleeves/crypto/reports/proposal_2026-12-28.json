@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-28T08:56:21-05:00",
+  "sleeve": "crypto",
+  "rule": "btc_core_plus_momentum_top2_trend_gate v3",
+  "mode": "propose",
+  "executed": false,
+  "nav": 16200.71,
+  "cash_before": 9425.94,
+  "targets": {
+    "BTC-USD": 0.4
+  },
+  "satellites": [],
+  "satellite_ranks": {
+    "LINK-USD": -0.427573
+  },
+  "trades": [
+    {
+      "ticker": "BTC-USD",
+      "side": "SELL",
+      "shares": 0.006062,
+      "reason": "trim_to_target",
+      "price": 48583.140625,
+      "dollars": 294.51
+    }
+  ],
+  "holds": [],
+  "buys_scaled_to_cash_floor": false,
+  "cash_after": 9720.45,
+  "cash_after_pct": 0.600001,
+  "trend_gate": {
+    "sma": 68247.73,
+    "btc": 48583.14,
+    "below": true,
+    "btc_vs_sma_pct": -28.81,
+    "btc_pct_when_below": 0.4
+  },
+  "failed_to_price": [],
+  "notes": "Proposal only. Book under the 2026-10-05 standing order at live prices."
+}

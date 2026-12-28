@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-21T08:52:10-05:00",
+  "as_of": "2026-12-28T09:32:28-05:00",
   "method": "weekly 63d momentum + top-10 rank buffer, simulated each Monday, never booked",
   "start_nav": 102112.88,
-  "cash": 20126.17,
+  "cash": 20082.07,
   "shares": {
     "XLV": 52,
     "BRK-B": 16,
     "XLP": 58,
     "XLU": 274,
     "XLY": 101,
-    "TLT": 102,
     "AVGO": 29,
-    "TSLA": 29
+    "TSLA": 29,
+    "AMZN": 30
   },
   "start_prices": {
     "META": 705.69,
@@ -214,6 +214,27 @@
       ],
       "live_nav": 97672.47,
       "gap_pts": -0.71
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 99062.85,
+      "nav_after": 99062.85,
+      "trades": [
+        [
+          "SELL",
+          "TLT",
+          102,
+          79.8
+        ],
+        [
+          "BUY",
+          "AMZN",
+          30,
+          272.7899
+        ]
+      ],
+      "live_nav": 98646.55,
+      "gap_pts": -0.41
     }
   ],
   "judge": "Revert monthly if it trails this shadow by >1.5 pts or adds >1 pt drawdown over the 4 monthly rebalances 2026-11-02 to 2027-02-01."
