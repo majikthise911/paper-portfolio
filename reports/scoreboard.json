@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28T09:33:31-05:00",
+  "as_of": "2026-12-28T09:34:03-05:00",
   "baseline_nav": 98010.61,
   "days_left": 3,
   "sleeves": {
@@ -490,7 +490,7 @@
       "sleeve": "Momentum equity",
       "hypothesis": "Equal-weighting the equity universe at 80% invested beats live monthly momentum with less selection risk.",
       "result": "Shadow -1.4% vs live equity -1.6% since 11/09. Lead +0.2 pts.",
-      "lead_pts": 0.21,
+      "lead_pts": 0.2,
       "decide": "2026-12-07",
       "days": -21,
       "status": "dropped"
@@ -509,8 +509,8 @@
       "name": "SPY core 40% + top-4 momentum (equity)",
       "sleeve": "Momentum equity",
       "hypothesis": "A 40% SPY core with the top-4 momentum names at 10% each (20% cash) beats the live 8-name monthly momentum book, which has trailed SPY over 1 to 3 years.",
-      "result": "Shadow +1.3% vs live equity +1.3% since 11/23. Lead +0.1 pts.",
-      "lead_pts": 0.06,
+      "result": "Shadow +1.3% vs live equity +1.3% since 11/23. Lead +0.0 pts.",
+      "lead_pts": 0.04,
       "decide": "2027-01-04",
       "days": 7,
       "status": "shadow"
@@ -539,8 +539,8 @@
       "name": "Value + quality top-20 at 80% invested (equity shadow)",
       "sleeve": "Momentum equity",
       "hypothesis": "A full-sleeve value + quality book (top 20 at 4% each, 20% cash, quarterly) beats the live momentum equity sleeve.",
-      "result": "Shadow -1.6% vs live equity -0.6% since 11/30. Lead -1.0 pts.",
-      "lead_pts": -0.98,
+      "result": "Shadow -1.6% vs live equity -0.6% since 11/30. Lead -0.9 pts.",
+      "lead_pts": -0.94,
       "decide": "2026-12-28",
       "days": 0,
       "status": "dropped"
@@ -549,7 +549,7 @@
       "name": "BTC accumulation satellite (Active, 10% of household)",
       "sleeve": "Active crypto",
       "hypothesis": "Buying BTC in 4 weekly tranches after a large drawdown beats holding the same cash by the 2027-03-01 judge.",
-      "result": "12/07 tranche 1: BUY 0.061882 BTC @ $46,646.72 = $2,886.59. Book: sleeves/active/btc_accum/state/book.json. Lowest daily close since 12/04 was $43,018 (no extra tranche). 12/14 tranche 2: BUY 0.061457 BTC @ $46,968.68 = $2,886.55. Lot 0.123339 BTC, cost $5,773.14. Active equity min_cash_pct 0.1755 to 0.1492. No daily close under 40k (low 43,018.34 on 12/05). | 12/21 tranche 3 booked: BUY 0.064056 BTC at $45,063.06 ($2,886.56) from Active equity cash. Lot now 0.187395 BTC on cost $8,659.70 (avg $46,210.94), value $8,444.59, -$215.11 vs holding cash. Active equity min_cash_pct 0.1492 to 0.1219. No daily BTC close below $40,000 so extra tranche not triggered. Last tranche 12/28. | 12/28 tranche 4 (last scheduled) booked: BUY 0.059394 BTC at $48,600.47 ($2,886.58) from Active equity cash. Lot now 0.24678 BTC on cost $11,546.31 (avg $46,787.87), about +$446 vs holding cash. Active equity min_cash_pct 0.1219 to 0.0935. No daily BTC close below $40,000, so the extra tranche stays unused (still armed). Judge 2027-03-01.",
+      "result": "12/07 tranche 1: BUY 0.061882 BTC @ $46,646.72 = $2,886.59. Book: sleeves/active/btc_accum/state/book.json. Lowest daily close since 12/04 was $43,018 (no extra tranche). 12/14 tranche 2: BUY 0.061457 BTC @ $46,968.68 = $2,886.55. Lot 0.123339 BTC, cost $5,773.14. Active equity min_cash_pct 0.1755 to 0.1492. No daily close under 40k (low 43,018.34 on 12/05). | 12/21 tranche 3 booked: BUY 0.064056 BTC at $45,063.06 ($2,886.56) from Active equity cash. Lot now 0.187395 BTC on cost $8,659.70 (avg $46,210.94), value $8,444.59, -$215.11 vs holding cash. Active equity min_cash_pct 0.1492 to 0.1219. No daily BTC close below $40,000 so extra tranche not triggered. Last tranche 12/28. | 12/28 tranche 4 (last scheduled) booked: BUY 0.059404 BTC at $48,592.26 ($2,886.57) from Active equity cash. Lot now 0.24679 BTC on cost $11,546.30 (avg $46,785.93), about +$446 vs holding cash. Active equity min_cash_pct 0.1219 to 0.0935. No daily BTC close below $40,000, so the extra tranche stays unused (still armed). Judge 2027-03-01.",
       "lead_pts": null,
       "decide": "2027-03-01",
       "days": 63,
@@ -724,7 +724,7 @@
     },
     {
       "name": "Weekly update (Monday)",
-      "last": "Mon 12/21 08:52 AM ET",
+      "last": "Mon 12/28 09:33 AM ET",
       "ok": true,
       "detail": "expected for Mon 12/21"
     }
