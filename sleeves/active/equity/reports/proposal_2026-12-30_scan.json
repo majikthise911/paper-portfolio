@@ -1,0 +1,184 @@
+{
+  "signal_mode": "daily",
+  "mark_only": true,
+  "as_of": "2026-12-30T11:25:26.829727-05:00",
+  "mode": "auto_book",
+  "executed": false,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 88050.57,
+  "cash_before": 8196.4,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 4,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "XLC",
+      "close": 114.870003,
+      "ema_fast": 114.661623,
+      "ema_slow": 111.297388,
+      "strength": 1.668975,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "AVGO",
+      "close": 395.619995,
+      "ema_fast": 387.484629,
+      "ema_slow": 361.506582,
+      "strength": 1.650596,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 708.5,
+      "ema_fast": 711.415204,
+      "ema_slow": 679.409957,
+      "strength": 1.513022,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "BRK-B",
+      "close": 591.789978,
+      "ema_fast": 583.166595,
+      "ema_slow": 574.371015,
+      "strength": 1.233998,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLRE",
+      "close": 44.526001,
+      "ema_fast": 44.421601,
+      "ema_slow": 43.797674,
+      "strength": 1.174914,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "AMZN",
+      "close": 273.279907,
+      "ema_fast": 269.190301,
+      "ema_slow": 262.595467,
+      "strength": 1.053053,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLI",
+      "close": 167.970001,
+      "ema_fast": 167.295949,
+      "ema_slow": 166.239571,
+      "strength": 0.416577,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLU",
+      "close": 43.174999,
+      "ema_fast": 43.152867,
+      "ema_slow": 42.954692,
+      "strength": 0.371035,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "QQQ",
+      "close": 671.179993,
+      "ema_fast": 669.339789,
+      "ema_slow": 665.244498,
+      "strength": 0.290932,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLY",
+      "close": 117.900002,
+      "ema_fast": 117.67903,
+      "ema_slow": 117.185,
+      "strength": 0.277324,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "SPY",
+      "close": 732.030029,
+      "ema_fast": 729.193723,
+      "ema_slow": 727.71335,
+      "strength": 0.141528,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "TSLA",
+      "close": 384.540009,
+      "ema_fast": 384.720598,
+      "ema_slow": 382.656179,
+      "strength": 0.138658,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLE",
+      "close": 62.700001,
+      "ema_fast": 61.516998,
+      "ema_slow": 61.457489,
+      "strength": 0.052956,
+      "bullish_cross": true,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLK",
+      "close": 165.970001,
+      "ema_fast": 165.018646,
+      "ema_slow": 164.843099,
+      "strength": 0.03949,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-30 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [],
+  "notes": [
+    "daily_mode_mark_only:outside_eval_window_15:00-16:00"
+  ],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "summary": {
+    "n_planned": 0,
+    "n_buys": 0,
+    "n_sells": 0,
+    "booked": false
+  }
+}
