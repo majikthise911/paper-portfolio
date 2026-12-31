@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-30T15:33:16-05:00",
-  "baseline_nav": 97251.83,
-  "days_left": 1,
+  "as_of": "2026-12-31T08:27:09-05:00",
+  "baseline_nav": 99227.86,
+  "days_left": 0,
   "sleeves": {
     "Momentum": {
-      "nav": 113825.35,
-      "gap": 16573.52,
-      "gap_pct": 17.042,
-      "gap_change_7d": -1089.63,
-      "equity_gap": 117.64,
-      "crypto_gap": 16455.88,
+      "nav": 114233.39,
+      "gap": 15005.53,
+      "gap_pct": 15.122,
+      "gap_change_7d": -1907.91,
+      "equity_gap": 167.84,
+      "crypto_gap": 14837.7,
       "positions": [
         [
           "BTC",
-          -5102.32,
+          -4763.41,
           "held"
         ],
         [
@@ -52,13 +52,13 @@
           "closed"
         ],
         [
-          "TSLA",
-          -493.26,
+          "XLP",
+          -496.41,
           "held"
         ],
         [
-          "XLP",
-          -482.76,
+          "TSLA",
+          -461.76,
           "held"
         ],
         [
@@ -68,7 +68,7 @@
         ],
         [
           "XLU",
-          -266.63,
+          -267.4,
           "held"
         ],
         [
@@ -132,11 +132,6 @@
           "closed"
         ],
         [
-          "XLY",
-          -21.24,
-          "held"
-        ],
-        [
           "EXE",
           -18.88,
           "closed"
@@ -150,6 +145,11 @@
           "EOG",
           -14.76,
           "closed"
+        ],
+        [
+          "XLY",
+          -14.04,
+          "held"
         ],
         [
           "FSLR",
@@ -203,7 +203,7 @@
         ],
         [
           "AAPL",
-          95.53,
+          113.01,
           "held"
         ],
         [
@@ -213,7 +213,7 @@
         ],
         [
           "META",
-          244.0,
+          276.55,
           "held"
         ],
         [
@@ -223,37 +223,37 @@
         ],
         [
           "XLV",
-          673.84,
+          675.16,
           "held"
         ],
         [
           "BRK-B",
-          845.75,
+          839.25,
           "held"
         ]
       ],
-      "equity_pnl": -2338.41,
-      "crypto_pnl": -8836.24,
-      "spy_leg_pnl": -2456.05,
-      "btc_leg_pnl": -25292.12,
-      "drawdown": -11.67,
+      "equity_pnl": -2269.28,
+      "crypto_pnl": -8497.33,
+      "spy_leg_pnl": -2437.12,
+      "btc_leg_pnl": -23335.03,
+      "drawdown": -11.36,
       "max_drawdown": -14.84,
       "top": "META",
       "top_pct": 10.5,
-      "crypto_share": 14.2,
-      "crypto_dd": -39.9289
+      "crypto_share": 14.4,
+      "crypto_dd": -38.6693
     },
     "Active": {
-      "nav": 118236.62,
-      "gap": 20984.79,
-      "gap_pct": 21.578,
-      "gap_change_7d": -1107.59,
-      "equity_gap": 1716.91,
-      "crypto_gap": 19267.88,
+      "nav": 119345.43,
+      "gap": 20117.57,
+      "gap_pct": 20.274,
+      "gap_change_7d": -1557.8,
+      "equity_gap": 1722.18,
+      "crypto_gap": 18395.4,
       "positions": [
         [
           "BTC",
-          -5773.74,
+          -4689.13,
           "held"
         ],
         [
@@ -263,12 +263,12 @@
         ],
         [
           "AVGO",
-          -720.36,
+          -718.46,
           "held"
         ],
         [
           "XLRE",
-          -522.25,
+          -547.74,
           "held"
         ],
         [
@@ -368,7 +368,7 @@
         ],
         [
           "META",
-          93.71,
+          133.92,
           "held"
         ],
         [
@@ -388,7 +388,7 @@
         ],
         [
           "XLC",
-          433.49,
+          441.81,
           "held"
         ],
         [
@@ -403,25 +403,25 @@
         ],
         [
           "AMZN",
-          729.19,
+          740.44,
           "held"
         ],
         [
           "BRK-B",
-          1228.14,
+          1216.14,
           "held"
         ]
       ],
-      "equity_pnl": -739.14,
-      "crypto_pnl": -6024.24,
-      "spy_leg_pnl": -2456.05,
-      "btc_leg_pnl": -25292.12,
-      "drawdown": -7.1,
+      "equity_pnl": -714.94,
+      "crypto_pnl": -4939.63,
+      "spy_leg_pnl": -2437.12,
+      "btc_leg_pnl": -23335.03,
+      "drawdown": -6.23,
       "max_drawdown": -11.81,
       "top": "BTC",
-      "top_pct": 17.4,
-      "crypto_share": 25.8,
-      "crypto_dd": -19.8146
+      "top_pct": 18.2,
+      "crypto_share": 26.5,
+      "crypto_dd": -16.9652
     }
   },
   "experiments": [
@@ -429,20 +429,20 @@
       "name": "Momentum crypto v2 (BTC 50% core + top-2 alts) vs old top-4",
       "sleeve": "Momentum crypto",
       "hypothesis": "A 50% BTC core plus the top 2 momentum alts beats the old equal top-4 momentum book.",
-      "result": "v2 -34.3% vs old top-4 -35.2% since 10/12. Lead +0.9 pts.",
-      "lead_pts": 0.94,
+      "result": "v2 -32.9% vs old top-4 -33.2% since 10/12. Lead +0.3 pts.",
+      "lead_pts": 0.35,
       "decide": "2026-11-09",
-      "days": -51,
+      "days": -52,
       "status": "won"
     },
     {
       "name": "Relative-strength alt filter",
       "sleeve": "Momentum crypto",
       "hypothesis": "An alt keeps its 15% slot only if its 63d return beats BTC's; otherwise the slot goes to BTC.",
-      "result": "Shadow -33.5% vs live v2 -30.2% since 10/26.",
-      "lead_pts": -3.28,
+      "result": "Shadow -30.8% vs live v2 -28.7% since 10/26.",
+      "lead_pts": -2.12,
       "decide": "2026-11-23",
-      "days": -37,
+      "days": -38,
       "status": "dropped"
     },
     {
@@ -452,17 +452,17 @@
       "result": "KILLED 11/30 midday (a week before its 12/07 judge, on capital-allocation grounds, not its own rule): -2.6% on cost since 11/02 with the bottom-8 unchanged, and the 10% satellite budget has a better use. All 8 names sold 12:58 ET, realized $-283.15 on the sale (lifetime about $-131.64 with the $151.51 realized earlier). Budget moved to the value + quality satellite.",
       "lead_pts": null,
       "decide": "2026-12-07",
-      "days": -23,
+      "days": -24,
       "status": "killed"
     },
     {
       "name": "Weekly shadow book vs monthly live equity",
       "sleeve": "Momentum equity",
       "hypothesis": "Monthly rebalancing does as well as weekly with less turnover.",
-      "result": "Monthly live -4.5% vs weekly shadow -3.6% since 10/19. Live lead -0.9 pts.",
-      "lead_pts": -0.91,
+      "result": "Monthly live -4.4% vs weekly shadow -3.5% since 10/19. Live lead -0.9 pts.",
+      "lead_pts": -0.89,
       "decide": "2027-01-04",
-      "days": 5,
+      "days": 4,
       "status": "running"
     },
     {
@@ -472,47 +472,47 @@
       "result": "DECIDED 11/30: KEEP v9. Two rotations in 4 weeks (AMZN to XLRE 11/10, XLB to XLU 11/13). Rotation sells realized +$770.89; bought legs: XLRE closed 11/19 at -$512.68, XLU open at about -$29, so the pairs net about +$229. Active equity -1.64% vs SPY -5.14% since start (Friday close) and Active household about $13.3k ahead of the 50/50 baseline. Kill rule (net loss AND behind baseline) not met on either leg. Rotation stays live as part of Active rules.",
       "lead_pts": null,
       "decide": "2026-11-30",
-      "days": -30,
+      "days": -31,
       "status": "won"
     },
     {
       "name": "Kronos-small regime filter for crypto alts",
       "sleeve": "Momentum crypto",
       "hypothesis": "Holding BTC instead of alts when Kronos paths are scattered (choppy) beats live v2.",
-      "result": "Shadow -28.9% vs live v2 -28.0% since 11/02. Lead -0.8 pts.",
-      "lead_pts": -0.85,
+      "result": "Shadow -26.6% vs live v2 -26.5% since 11/02. Lead -0.1 pts.",
+      "lead_pts": -0.1,
       "decide": "2026-12-07",
-      "days": -23,
+      "days": -24,
       "status": "killed"
     },
     {
       "name": "Equal-weight universe at 80% invested (monthly)",
       "sleeve": "Momentum equity",
       "hypothesis": "Equal-weighting the equity universe at 80% invested beats live monthly momentum with less selection risk.",
-      "result": "Shadow -2.3% vs live equity -2.6% since 11/09. Lead +0.3 pts.",
-      "lead_pts": 0.31,
+      "result": "Shadow -2.2% vs live equity -2.5% since 11/09. Lead +0.3 pts.",
+      "lead_pts": 0.27,
       "decide": "2026-12-07",
-      "days": -23,
+      "days": -24,
       "status": "dropped"
     },
     {
       "name": "BTC 200d trend gate for crypto",
       "sleeve": "Momentum crypto",
       "hypothesis": "When BTC is below its 200-day SMA, holding 40% BTC and 60% cash (no alts) beats live v2 with less drawdown.",
-      "result": "Shadow -10.0% vs live v2 -15.8% since 11/16. Lead +5.8 pts.",
-      "lead_pts": 5.76,
+      "result": "Shadow -8.1% vs live v2 -14.0% since 11/16. Lead +5.9 pts.",
+      "lead_pts": 5.92,
       "decide": "2026-12-14",
-      "days": -16,
+      "days": -17,
       "status": "won"
     },
     {
       "name": "SPY core 40% + top-4 momentum (equity)",
       "sleeve": "Momentum equity",
       "hypothesis": "A 40% SPY core with the top-4 momentum names at 10% each (20% cash) beats the live 8-name monthly momentum book, which has trailed SPY over 1 to 3 years.",
-      "result": "Shadow +0.6% vs live equity +0.3% since 11/23. Lead +0.3 pts.",
-      "lead_pts": 0.27,
+      "result": "Shadow +0.6% vs live equity +0.4% since 11/23. Lead +0.2 pts.",
+      "lead_pts": 0.22,
       "decide": "2027-01-04",
-      "days": 5,
+      "days": 4,
       "status": "shadow"
     },
     {
@@ -522,7 +522,7 @@
       "result": "KILLED 12/07 (early, kill losers fast): gate + Kronos -11.01% vs plain gate -8.81% since 11/30 (gap -2.2 pts, kill line -1). Kronos BTC said tight and up on 11/30 and BTC fell about 21%; the Kronos regime trial is also killed and its cron is unreliable.",
       "lead_pts": null,
       "decide": "2026-12-28",
-      "days": -2,
+      "days": -3,
       "status": "killed"
     },
     {
@@ -532,17 +532,17 @@
       "result": "12/14 checkpoint: satellite -5.73% on cost vs momentum core -4.01% since 11/30 (chained through the 12/07 rebalance; gap -1.71 pts). Kill lines: trails by >3 or down >8% on cost. Neither hit. Judge 12/28. | 12/21 checkpoint: satellite -3.41% on cost (value $9,420.07 on cost $9,752.48) vs Momentum core -1.29% since 11/30, gap -2.12 pts (kill line -3 at 12/28 or -8% on cost). Judge 12/28. | DECIDED 12/28: KILLED at its judge. 09:31 ET mark: satellite -2.85% on cost vs Momentum core +0.37% since 11/30 (gap -3.22 pts, kill line -3). All 15 names sold 09:32 ET at live prices: proceeds $9,467.00 on cost $9,752.48, realized -$285.48 (-2.93%). Cash held to the 2027-01-04 first-Monday rebalance.",
       "lead_pts": null,
       "decide": "2026-12-28",
-      "days": -2,
+      "days": -3,
       "status": "killed"
     },
     {
       "name": "Value + quality top-20 at 80% invested (equity shadow)",
       "sleeve": "Momentum equity",
       "hypothesis": "A full-sleeve value + quality book (top 20 at 4% each, 20% cash, quarterly) beats the live momentum equity sleeve.",
-      "result": "Shadow -2.6% vs live equity -1.6% since 11/30. Lead -1.0 pts.",
-      "lead_pts": -1.0,
+      "result": "Shadow -2.4% vs live equity -1.5% since 11/30. Lead -0.9 pts.",
+      "lead_pts": -0.95,
       "decide": "2026-12-28",
-      "days": -2,
+      "days": -3,
       "status": "dropped"
     },
     {
@@ -552,7 +552,7 @@
       "result": "12/07 tranche 1: BUY 0.061882 BTC @ $46,646.72 = $2,886.59. Book: sleeves/active/btc_accum/state/book.json. Lowest daily close since 12/04 was $43,018 (no extra tranche). 12/14 tranche 2: BUY 0.061457 BTC @ $46,968.68 = $2,886.55. Lot 0.123339 BTC, cost $5,773.14. Active equity min_cash_pct 0.1755 to 0.1492. No daily close under 40k (low 43,018.34 on 12/05). | 12/21 tranche 3 booked: BUY 0.064056 BTC at $45,063.06 ($2,886.56) from Active equity cash. Lot now 0.187395 BTC on cost $8,659.70 (avg $46,210.94), value $8,444.59, -$215.11 vs holding cash. Active equity min_cash_pct 0.1492 to 0.1219. No daily BTC close below $40,000 so extra tranche not triggered. Last tranche 12/28. | 12/28 tranche 4 (last scheduled) booked: BUY 0.059404 BTC at $48,592.26 ($2,886.57) from Active equity cash. Lot now 0.24679 BTC on cost $11,546.30 (avg $46,785.93), about +$446 vs holding cash. Active equity min_cash_pct 0.1219 to 0.0935. No daily BTC close below $40,000, so the extra tranche stays unused (still armed). Judge 2027-03-01.",
       "lead_pts": null,
       "decide": "2027-03-01",
-      "days": 61,
+      "days": 60,
       "status": "live"
     },
     {
@@ -562,7 +562,7 @@
       "result": "Started 12/14 at NAV $15,974.16. Live now 40% BTC / 60% cash. | 12/21 mark: live v3 -1.66% vs plain v2 shadow -1.17% since 12/14 (v3 trails by 0.49 pts, revert line 2). Monday drawdown v3 -1.66% vs v2 -1.17%. BTC is 34.4% below its 200d SMA, so gate stays on. Booked BTC top-up 0.003572 ($160.97) to the 40% target. Judge 1/11. | 12/28 mark: live v3 +1.35% vs plain v2 shadow +2.17% since 12/14 (v3 trails by 0.82 pts, revert line 2). BTC 28.8% below its 200d SMA, gate stays on. Booked BTC trim 0.006062 ($294.48, realized -$172.52) back to the 40% target. Judge 1/11.",
       "lead_pts": null,
       "decide": "2027-01-11",
-      "days": 12,
+      "days": 11,
       "status": "live"
     }
   ],
@@ -674,7 +674,7 @@
       "Momentum equity",
       29443.07,
       20,
-      9910.75,
+      9896.93,
       58.5,
       254.5
     ],
@@ -682,7 +682,7 @@
       "Momentum crypto",
       9720.42,
       20,
-      6487.67,
+      6419.89,
       20.6,
       331.3
     ],
@@ -690,7 +690,7 @@
       "Active equity",
       8196.4,
       9,
-      -4.91,
+      -7.17,
       245.9,
       2248.2
     ],
@@ -698,7 +698,7 @@
       "Active crypto",
       9901.79,
       20,
-      3797.38,
+      3580.46,
       31.6,
       513.1
     ]
@@ -718,7 +718,7 @@
     },
     {
       "name": "End-of-day summary (5:14 PM)",
-      "last": "Tue 12/29 05:19 PM ET",
+      "last": "Wed 12/30 05:22 PM ET",
       "ok": true,
       "detail": "Read Marvin at aac2053 (2026-12-15T15:29:26-05:00 marks; git fetch and fast-forward clean, working tree clean). No paper fills since the Monday 12/14 3:25 PM ET mark; Active daily eval planned 0. Net realized P&L $0.00. Mom HH $110,575.32 (-$682.23 vs Monday 12/14 3:25 PM ET), Active HH $113,461.48 (-$222.69). Mom +$18,831.88 ahead of bh_5050 $91,743.44; Active +$21,718.04 ahead. Active leads by $2,886.16 (was $2,426.62). No strategy rule changes today (5x Mode ops commit 0b15550 only). No price failures."
     },
@@ -730,18 +730,18 @@
     }
   ],
   "baseline_dd": [
-    -25.74,
+    -24.23,
     -31.63
   ],
   "warnings": [
-    "Active equity free cash above its 20% floor is -$4.91, under the $1,000 minimum order, so new buy signals are skipped until something is sold. A fix is pending.",
-    "Momentum crypto is 39.9% below its peak.",
-    "Active crypto is 19.8% below its peak."
+    "Active equity free cash above its 20% floor is -$7.17, under the $1,000 minimum order, so new buy signals are skipped until something is sold. A fix is pending.",
+    "Momentum crypto is 38.7% below its peak.",
+    "Active crypto is 17.0% below its peak."
   ],
   "spy_start": {
     "momentum": 759.2147,
     "active": 767.81,
-    "spy_ret": -3.9297,
+    "spy_ret": -3.8994,
     "rule": "last print at or before sleeve start (same as B&H series)"
   }
 }
