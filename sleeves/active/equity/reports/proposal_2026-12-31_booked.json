@@ -1,0 +1,203 @@
+{
+  "signal_mode": "daily",
+  "mark_only": false,
+  "as_of": "2026-12-31T15:26:13.988483-05:00",
+  "mode": "auto_book",
+  "executed": true,
+  "strategy": "equity_daily_ema_trend",
+  "sleeve": "active_equity",
+  "nav_before": 87027.36,
+  "cash_before": 8196.4,
+  "session": "US_RTH",
+  "in_rth": true,
+  "fills_today_before": 0,
+  "entries_today_before": 0,
+  "max_new_trades_per_day": 4,
+  "cap_counts": "entries_only (exits exempt)",
+  "min_order_usd": 1000.0,
+  "reentry_cooldown_bars": 4,
+  "entry_open_delay_minutes": 30,
+  "htf_filter": {
+    "enabled": false
+  },
+  "htf_checks": {},
+  "remaining_budget_after_plan": 1,
+  "data_failures": [],
+  "signals_detected": [
+    {
+      "ticker": "AVGO",
+      "close": 388.600006,
+      "ema_fast": 387.400319,
+      "ema_slow": 363.138062,
+      "strength": 1.562331,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-31 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLC",
+      "close": 113.779999,
+      "ema_fast": 114.446286,
+      "ema_slow": 111.435226,
+      "strength": 1.474843,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-31 00:00:00-05:00"
+    },
+    {
+      "ticker": "META",
+      "close": 700.900024,
+      "ema_fast": 709.010957,
+      "ema_slow": 680.596642,
+      "strength": 1.349237,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-31 00:00:00-05:00"
+    },
+    {
+      "ticker": "BRK-B",
+      "close": 586.76001,
+      "ema_fast": 583.755977,
+      "ema_slow": 575.144353,
+      "strength": 1.210103,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-31 00:00:00-05:00"
+    },
+    {
+      "ticker": "AMZN",
+      "close": 270.100006,
+      "ema_fast": 269.141501,
+      "ema_slow": 262.992727,
+      "strength": 0.968279,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-31 00:00:00-05:00"
+    },
+    {
+      "ticker": "TSLA",
+      "close": 390.755005,
+      "ema_fast": 386.264044,
+      "ema_slow": 383.359746,
+      "strength": 0.200743,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-31 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLE",
+      "close": 62.695202,
+      "ema_fast": 61.726754,
+      "ema_slow": 61.535531,
+      "strength": 0.171283,
+      "bullish_cross": false,
+      "bearish_cross": false,
+      "last_bar": "2026-12-31 00:00:00-05:00"
+    }
+  ],
+  "planned_trades": [
+    {
+      "ticker": "XLRE",
+      "side": "SELL",
+      "shares": 319.0,
+      "price": 43.720001,
+      "dollars": 13946.68,
+      "sector": "real_estate",
+      "reason": "daily_ema_trend_broken",
+      "signal": "ema_trend_exit",
+      "stop_price": 40.3144,
+      "ema_fast": 44.25893,
+      "ema_slow": 43.77842,
+      "last_bar": "2026-12-31 00:00:00-05:00",
+      "cap_exempt": true,
+      "realized_pnl": -31.9
+    },
+    {
+      "ticker": "TSLA",
+      "side": "BUY",
+      "shares": 33.0,
+      "price": 390.755005,
+      "dollars": 12894.92,
+      "sector": "consumer_disc",
+      "reason": "ema_trend_long",
+      "signal": "ema_trend_long",
+      "stop_price": 359.494605,
+      "ema_fast": 386.264044,
+      "ema_slow": 383.359746,
+      "strength": 0.200743,
+      "bullish_cross": false,
+      "last_bar": "2026-12-31 00:00:00-05:00"
+    },
+    {
+      "ticker": "XLE",
+      "side": "BUY",
+      "shares": 17.0,
+      "price": 62.695202,
+      "dollars": 1065.82,
+      "sector": "energy",
+      "reason": "ema_trend_long",
+      "signal": "ema_trend_long",
+      "stop_price": 57.679586,
+      "ema_fast": 61.726754,
+      "ema_slow": 61.535531,
+      "strength": 0.171283,
+      "bullish_cross": false,
+      "last_bar": "2026-12-31 00:00:00-05:00"
+    }
+  ],
+  "notes": [],
+  "governance": {
+    "paper_only": true,
+    "auto_book_under_standing_order": true,
+    "standing_order": "2026-10-05 chat: Paper decides and books; Jordan may override",
+    "never_place_real_trades": true
+  },
+  "entries_today_at_book": 0,
+  "entries_today_after": 2,
+  "exits_today_after": 1,
+  "booked_fills": [
+    {
+      "ticker": "XLRE",
+      "side": "SELL",
+      "shares": 319,
+      "price": 43.720001,
+      "dollars": 13946.68,
+      "sector": "real_estate",
+      "realized_pnl": -31.9,
+      "reason": "daily_ema_trend_broken",
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    },
+    {
+      "ticker": "TSLA",
+      "side": "BUY",
+      "shares": 33,
+      "price": 390.755005,
+      "dollars": 12894.92,
+      "sector": "consumer_disc",
+      "reason": "ema_trend_long",
+      "stop_price": 359.494605,
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    },
+    {
+      "ticker": "XLE",
+      "side": "BUY",
+      "shares": 17,
+      "price": 62.695202,
+      "dollars": 1065.82,
+      "sector": "energy",
+      "reason": "ema_trend_long",
+      "stop_price": 57.679586,
+      "fill_source": "yfinance_daily_close_proxy_at_eval"
+    }
+  ],
+  "nav_after": 87027.36,
+  "cash_after": 8182.34,
+  "summary": {
+    "n_planned": 3,
+    "n_buys": 2,
+    "n_sells": 1,
+    "booked": true,
+    "cash_after": 8182.34,
+    "nav_after": 87027.36
+  }
+}
