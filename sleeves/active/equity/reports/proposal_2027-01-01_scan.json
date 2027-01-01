@@ -1,7 +1,7 @@
 {
   "signal_mode": "daily",
-  "mark_only": true,
-  "as_of": "2027-01-01T11:24:58.319675-05:00",
+  "mark_only": false,
+  "as_of": "2027-01-01T15:23:54.382531-05:00",
   "mode": "auto_book",
   "executed": false,
   "strategy": "equity_daily_ema_trend",
@@ -96,9 +96,7 @@
     }
   ],
   "planned_trades": [],
-  "notes": [
-    "daily_mode_mark_only:outside_eval_window_15:00-16:00"
-  ],
+  "notes": [],
   "governance": {
     "paper_only": true,
     "auto_book_under_standing_order": true,
